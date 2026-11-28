@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-11-27T15:25:45.169Z",
+  "lastUpdated": "2026-11-28T14:24:59.530Z",
   "puzzles": [
+    {
+      "id": 1988,
+      "printDate": "2026-11-28",
+      "status": "published",
+      "solution": "d29venk=",
+      "hint1": "This word contains a double letter.",
+      "hint2": "The word starts with W and has 2 vowels.",
+      "hint3": "W _ O _ Y"
+    },
     {
       "id": 1987,
       "printDate": "2026-11-27",
