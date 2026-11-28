@@ -1,6 +1,24 @@
 {
-  "lastUpdated": "2026-11-27T15:29:00.221Z",
+  "lastUpdated": "2026-11-28T14:27:16.697Z",
   "puzzles": [
+    {
+      "id": 1201,
+      "printDate": "2026-11-28",
+      "status": "published",
+      "clue": "Feeling nostalgic",
+      "hint": "Think about what all these words have in common with the theme",
+      "theme": "TiBJIE4gRSBUIEkgRSBTIFMgSCBPIFc=",
+      "spangram": "TklORVRJRVNTSE9X",
+      "spangramDirection": "horizontal",
+      "spangramLetterCount": 12,
+      "themeWords": [
+        "QkxPU1NPTQ==",
+        "Q0hBUk1FRA==",
+        "RkVMSUNJVFk=",
+        "RlJJRU5EUw==",
+        "UlVHUkFUUw=="
+      ]
+    },
     {
       "id": 1198,
       "printDate": "2026-11-27",
