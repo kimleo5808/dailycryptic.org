@@ -1,6 +1,18 @@
 {
-  "lastUpdated": "2026-11-27T17:39:02.508Z",
+  "lastUpdated": "2026-11-28T16:23:56.570Z",
   "puzzles": [
+    {
+      "id": 2916,
+      "printDate": "2026-11-28",
+      "status": "published",
+      "sides": [
+        "LIN",
+        "MDP",
+        "AUO",
+        "BRT"
+      ],
+      "solution": "WyJBTUJVTEFOVCIsIlRPUlBJRCJd"
+    },
     {
       "id": 2915,
       "printDate": "2026-11-27",
