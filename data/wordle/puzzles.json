@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-11-28T14:24:59.530Z",
+  "lastUpdated": "2026-11-29T14:27:12.378Z",
   "puzzles": [
+    {
+      "id": 1989,
+      "printDate": "2026-11-29",
+      "status": "published",
+      "solution": "cGVvbnk=",
+      "hint1": "This word ends with a common suffix.",
+      "hint2": "The word starts with P and has 2 vowels.",
+      "hint3": "P _ O _ Y"
+    },
     {
       "id": 1988,
       "printDate": "2026-11-28",
