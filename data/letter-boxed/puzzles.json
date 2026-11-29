@@ -1,6 +1,18 @@
 {
-  "lastUpdated": "2026-11-28T16:23:56.570Z",
+  "lastUpdated": "2026-11-29T16:30:16.570Z",
   "puzzles": [
+    {
+      "id": 2917,
+      "printDate": "2026-11-29",
+      "status": "published",
+      "sides": [
+        "AGV",
+        "UEN",
+        "QIL",
+        "RYK"
+      ],
+      "solution": "WyJRVUlWRVJJTkdMWSIsIllBSyJd"
+    },
     {
       "id": 2916,
       "printDate": "2026-11-28",
