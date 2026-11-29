@@ -1,6 +1,582 @@
 {
-  "lastUpdated": "2026-11-28T16:20:28.178Z",
+  "lastUpdated": "2026-11-29T16:27:54.538Z",
   "puzzles": [
+    {
+      "id": 1582,
+      "printDate": "2026-11-29",
+      "status": "published",
+      "editor": "Ian Livengood",
+      "tiers": {
+        "easy": {
+          "id": 1582,
+          "dominoes": [
+            [
+              0,
+              2
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "regions": [
+            {
+              "type": "sum",
+              "indices": [
+                [
+                  4,
+                  0
+                ],
+                [
+                  3,
+                  0
+                ]
+              ],
+              "target": 3
+            },
+            {
+              "type": "less",
+              "indices": [
+                [
+                  4,
+                  1
+                ]
+              ],
+              "target": 5
+            },
+            {
+              "type": "sum",
+              "indices": [
+                [
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  3
+                ],
+                [
+                  1,
+                  3
+                ]
+              ],
+              "target": 13
+            },
+            {
+              "type": "sum",
+              "indices": [
+                [
+                  2,
+                  2
+                ],
+                [
+                  2,
+                  3
+                ]
+              ],
+              "target": 7
+            },
+            {
+              "type": "empty",
+              "indices": [
+                [
+                  2,
+                  0
+                ]
+              ]
+            },
+            {
+              "type": "empty",
+              "indices": [
+                [
+                  2,
+                  1
+                ]
+              ]
+            }
+          ],
+          "solution": "W1tbNCwwXSxbNCwxXV0sW1swLDJdLFswLDNdXSxbWzIsMF0sWzMsMF1dLFtbMSwzXSxbMiwzXV0sW1syLDFdLFsyLDJdXV0="
+        },
+        "medium": {
+          "id": 1592,
+          "dominoes": [
+            [
+              5,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          "regions": [
+            {
+              "type": "equals",
+              "indices": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  3,
+                  0
+                ]
+              ]
+            },
+            {
+              "type": "equals",
+              "indices": [
+                [
+                  2,
+                  2
+                ],
+                [
+                  2,
+                  1
+                ]
+              ]
+            },
+            {
+              "type": "sum",
+              "indices": [
+                [
+                  0,
+                  3
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  1,
+                  4
+                ]
+              ],
+              "target": 11
+            },
+            {
+              "type": "sum",
+              "indices": [
+                [
+                  2,
+                  3
+                ],
+                [
+                  2,
+                  4
+                ]
+              ],
+              "target": 11
+            },
+            {
+              "type": "sum",
+              "indices": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "target": 8
+            },
+            {
+              "type": "sum",
+              "indices": [
+                [
+                  3,
+                  2
+                ]
+              ],
+              "target": 2
+            },
+            {
+              "type": "sum",
+              "indices": [
+                [
+                  0,
+                  4
+                ]
+              ],
+              "target": 2
+            },
+            {
+              "type": "sum",
+              "indices": [
+                [
+                  2,
+                  0
+                ]
+              ],
+              "target": 4
+            }
+          ],
+          "solution": "W1tbMSwyXSxbMSwzXV0sW1swLDNdLFswLDRdXSxbWzIsMl0sWzIsM11dLFtbMywxXSxbMywyXV0sW1sxLDFdLFsyLDFdXSxbWzEsNF0sWzIsNF1dLFtbMiwwXSxbMywwXV1d"
+        },
+        "hard": {
+          "id": 1554,
+          "dominoes": [
+            [
+              5,
+              3
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              5,
+              4
+            ]
+          ],
+          "regions": [
+            {
+              "type": "sum",
+              "indices": [
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ]
+              ],
+              "target": 6
+            },
+            {
+              "type": "sum",
+              "indices": [
+                [
+                  2,
+                  2
+                ]
+              ],
+              "target": 6
+            },
+            {
+              "type": "sum",
+              "indices": [
+                [
+                  3,
+                  0
+                ],
+                [
+                  4,
+                  0
+                ]
+              ],
+              "target": 7
+            },
+            {
+              "type": "greater",
+              "indices": [
+                [
+                  3,
+                  2
+                ],
+                [
+                  4,
+                  1
+                ],
+                [
+                  4,
+                  2
+                ]
+              ],
+              "target": 10
+            },
+            {
+              "type": "greater",
+              "indices": [
+                [
+                  3,
+                  4
+                ]
+              ],
+              "target": 2
+            },
+            {
+              "type": "sum",
+              "indices": [
+                [
+                  3,
+                  5
+                ]
+              ],
+              "target": 2
+            },
+            {
+              "type": "sum",
+              "indices": [
+                [
+                  4,
+                  5
+                ]
+              ],
+              "target": 1
+            },
+            {
+              "type": "sum",
+              "indices": [
+                [
+                  6,
+                  0
+                ]
+              ],
+              "target": 1
+            },
+            {
+              "type": "less",
+              "indices": [
+                [
+                  6,
+                  4
+                ]
+              ],
+              "target": 4
+            },
+            {
+              "type": "less",
+              "indices": [
+                [
+                  6,
+                  7
+                ]
+              ],
+              "target": 3
+            },
+            {
+              "type": "greater",
+              "indices": [
+                [
+                  7,
+                  0
+                ]
+              ],
+              "target": 0
+            },
+            {
+              "type": "unequal",
+              "indices": [
+                [
+                  7,
+                  1
+                ],
+                [
+                  7,
+                  2
+                ]
+              ]
+            },
+            {
+              "type": "equals",
+              "indices": [
+                [
+                  7,
+                  4
+                ],
+                [
+                  7,
+                  5
+                ],
+                [
+                  8,
+                  4
+                ],
+                [
+                  8,
+                  5
+                ]
+              ]
+            },
+            {
+              "type": "sum",
+              "indices": [
+                [
+                  7,
+                  7
+                ]
+              ],
+              "target": 3
+            },
+            {
+              "type": "sum",
+              "indices": [
+                [
+                  8,
+                  0
+                ]
+              ],
+              "target": 3
+            },
+            {
+              "type": "equals",
+              "indices": [
+                [
+                  8,
+                  2
+                ],
+                [
+                  9,
+                  2
+                ]
+              ]
+            },
+            {
+              "type": "greater",
+              "indices": [
+                [
+                  8,
+                  6
+                ],
+                [
+                  9,
+                  6
+                ]
+              ],
+              "target": 3
+            },
+            {
+              "type": "greater",
+              "indices": [
+                [
+                  8,
+                  7
+                ]
+              ],
+              "target": 3
+            },
+            {
+              "type": "less",
+              "indices": [
+                [
+                  9,
+                  0
+                ]
+              ],
+              "target": 4
+            },
+            {
+              "type": "sum",
+              "indices": [
+                [
+                  9,
+                  4
+                ]
+              ],
+              "target": 3
+            },
+            {
+              "type": "sum",
+              "indices": [
+                [
+                  9,
+                  7
+                ]
+              ],
+              "target": 2
+            },
+            {
+              "type": "empty",
+              "indices": [
+                [
+                  4,
+                  4
+                ]
+              ]
+            }
+          ],
+          "solution": "W1tbOCw3XSxbOCw2XV0sW1s2LDddLFs3LDddXSxbWzIsMl0sWzMsMl1dLFtbNCw1XSxbNCw0XV0sW1szLDVdLFszLDRdXSxbWzksNl0sWzksN11dLFtbNyw1XSxbOCw1XV0sW1s5LDRdLFs4LDRdXSxbWzgsMl0sWzksMl1dLFtbOCwwXSxbOSwwXV0sW1sxLDJdLFswLDJdXSxbWzcsMF0sWzYsMF1dLFtbNiw0XSxbNyw0XV0sW1s3LDFdLFs3LDJdXSxbWzMsMF0sWzQsMF1dLFtbNCwxXSxbNCwyXV1d"
+        }
+      }
+    },
     {
       "id": 1579,
       "printDate": "2026-11-28",
