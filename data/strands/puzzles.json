@@ -1,6 +1,26 @@
 {
-  "lastUpdated": "2026-11-28T14:27:16.697Z",
+  "lastUpdated": "2026-11-29T14:29:07.034Z",
   "puzzles": [
+    {
+      "id": 1202,
+      "printDate": "2026-11-29",
+      "status": "published",
+      "clue": "Breakfast in a bowl",
+      "hint": "The theme connects quite a few words — think broadly about the category",
+      "theme": "TSBVIEUgUyBMIEk=",
+      "spangram": "TVVFU0xJ",
+      "spangramDirection": "horizontal",
+      "spangramLetterCount": 6,
+      "themeWords": [
+        "QUxNT05EUw==",
+        "QkFSTEVZ",
+        "QlJBTg==",
+        "Q09DT05VVA==",
+        "T0FUUw==",
+        "UEVQSVRBUw==",
+        "UkFJU0lOUw=="
+      ]
+    },
     {
       "id": 1201,
       "printDate": "2026-11-28",
