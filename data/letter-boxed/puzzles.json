@@ -1,6 +1,18 @@
 {
-  "lastUpdated": "2026-11-29T16:30:16.570Z",
+  "lastUpdated": "2026-11-30T20:30:00.008Z",
   "puzzles": [
+    {
+      "id": 2918,
+      "printDate": "2026-11-30",
+      "status": "published",
+      "sides": [
+        "KOT",
+        "MIF",
+        "ELN",
+        "DRC"
+      ],
+      "solution": "WyJGTElDS0VSRUQiLCJERU1PTElUSU9OIl0="
+    },
     {
       "id": 2917,
       "printDate": "2026-11-29",
