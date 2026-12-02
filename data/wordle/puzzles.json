@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-11-30T17:15:04.617Z",
+  "lastUpdated": "2026-12-02T00:07:20.744Z",
   "puzzles": [
+    {
+      "id": 1992,
+      "printDate": "2026-12-02",
+      "status": "published",
+      "solution": "ZG9ya3k=",
+      "hint1": "Think of something that starts with a sturdy sound.",
+      "hint2": "The word starts with D and has 1 vowel.",
+      "hint3": "D _ R _ Y"
+    },
     {
       "id": 1990,
       "printDate": "2026-11-30",
