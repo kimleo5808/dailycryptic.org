@@ -1,6 +1,18 @@
 {
-  "lastUpdated": "2026-11-30T20:30:00.008Z",
+  "lastUpdated": "2026-12-02T04:58:43.586Z",
   "puzzles": [
+    {
+      "id": 2919,
+      "printDate": "2026-12-01",
+      "status": "published",
+      "sides": [
+        "LTF",
+        "XUP",
+        "OSR",
+        "ZBI"
+      ],
+      "solution": "WyJCT1hGVUxTIiwiU1BSSVRaIl0="
+    },
     {
       "id": 2918,
       "printDate": "2026-11-30",
