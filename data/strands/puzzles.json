@@ -1,6 +1,25 @@
 {
-  "lastUpdated": "2026-11-30T17:18:44.306Z",
+  "lastUpdated": "2026-12-02T00:11:06.932Z",
   "puzzles": [
+    {
+      "id": 1205,
+      "printDate": "2026-12-02",
+      "status": "published",
+      "clue": "Dairy I ask?",
+      "hint": "Think about what all these words have in common with the theme",
+      "theme": "QyBIIEUgRSBTIEUgTSBBIEsgSSBOIEc=",
+      "spangram": "Q0hFRVNFTUFLSU5H",
+      "spangramDirection": "horizontal",
+      "spangramLetterCount": 12,
+      "themeWords": [
+        "Q1VMVFVSRQ==",
+        "TU9MRA==",
+        "TVVTTElO",
+        "UFJFU1M=",
+        "UkVOTkVU",
+        "U1RSQUlORVI="
+      ]
+    },
     {
       "id": 1203,
       "printDate": "2026-11-30",
