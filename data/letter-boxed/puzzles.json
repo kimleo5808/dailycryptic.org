@@ -1,6 +1,18 @@
 {
-  "lastUpdated": "2026-12-02T04:58:43.586Z",
+  "lastUpdated": "2026-12-03T09:25:21.808Z",
   "puzzles": [
+    {
+      "id": 2921,
+      "printDate": "2026-12-03",
+      "status": "published",
+      "sides": [
+        "RHY",
+        "BMT",
+        "AIO",
+        "UNL"
+      ],
+      "solution": "WyJCQVJJVU0iLCJNT05USExZIl0="
+    },
     {
       "id": 2919,
       "printDate": "2026-12-01",
