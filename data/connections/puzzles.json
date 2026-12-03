@@ -1,6 +1,57 @@
 {
-  "lastUpdated": "2026-12-02T00:04:58.366Z",
+  "lastUpdated": "2026-12-03T05:22:50.893Z",
   "puzzles": [
+    {
+      "id": 1271,
+      "printDate": "2026-12-03",
+      "status": "published",
+      "groups": [
+        {
+          "color": "yellow",
+          "name": "V0FZUyBUTyBQUkVQQVJFIEFOIEVHRw==",
+          "hint": "These words all belong to the same category",
+          "words": [
+            "U0NSQU1CTEU=",
+            "RlJZ",
+            "REVWSUw=",
+            "Qk9JTA=="
+          ]
+        },
+        {
+          "color": "green",
+          "name": "S0lORFMgT0YgRE9HUywgSU5GT1JNQUxMWQ==",
+          "hint": "Think about different dogs, informally",
+          "words": [
+            "RE9PRExF",
+            "UElU",
+            "Q0hPVw==",
+            "TEFC"
+          ]
+        },
+        {
+          "color": "blue",
+          "name": "U0VFTiBPTiBBIFUuUy4gRE9MTEFSIEJJTEw=",
+          "hint": "Think about where you might read these words",
+          "words": [
+            "V0FTSElOR1RPTg==",
+            "RVlF",
+            "UFlSQU1JRA==",
+            "RUFHTEU="
+          ]
+        },
+        {
+          "color": "purple",
+          "name": "U1RBVEUgQU5BR1JBTVM=",
+          "hint": "These words all belong to the same category",
+          "words": [
+            "U0FXIE5PVEhJTkc=",
+            "UkFOIE1BRExZ",
+            "QU5JTUU=",
+            "VEFYRVM="
+          ]
+        }
+      ]
+    },
     {
       "id": 1270,
       "printDate": "2026-12-02",
