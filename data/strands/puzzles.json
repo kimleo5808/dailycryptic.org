@@ -1,6 +1,24 @@
 {
-  "lastUpdated": "2026-12-03T05:27:56.242Z",
+  "lastUpdated": "2026-12-04T06:15:27.800Z",
   "puzzles": [
+    {
+      "id": 1207,
+      "printDate": "2026-12-04",
+      "status": "published",
+      "clue": "Artful storytelling",
+      "hint": "Think about what all these words have in common with the theme",
+      "theme": "RyBSIEEgUCBIIEkgQyBOIE8gViBFIEw=",
+      "spangram": "R1JBUEhJQ05PVkVM",
+      "spangramDirection": "vertical",
+      "spangramLetterCount": 12,
+      "themeWords": [
+        "Q0FQVElPTg==",
+        "RlJBTUU=",
+        "SUxMVVNUUkFUSU9O",
+        "UEFORUxT",
+        "U1BMQVNI"
+      ]
+    },
     {
       "id": 1215,
       "printDate": "2026-12-03",
