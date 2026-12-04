@@ -1,6 +1,18 @@
 {
-  "lastUpdated": "2026-12-03T09:25:21.808Z",
+  "lastUpdated": "2026-12-04T16:23:52.626Z",
   "puzzles": [
+    {
+      "id": 2922,
+      "printDate": "2026-12-04",
+      "status": "published",
+      "sides": [
+        "DER",
+        "OAS",
+        "GZF",
+        "NIL"
+      ],
+      "solution": "WyJGQU5HSVJMUyIsIlNMRUFaT0lEIl0="
+    },
     {
       "id": 2921,
       "printDate": "2026-12-03",
