@@ -1,6 +1,18 @@
 {
-  "lastUpdated": "2026-12-04T16:23:52.626Z",
+  "lastUpdated": "2026-12-05T16:34:37.297Z",
   "puzzles": [
+    {
+      "id": 2923,
+      "printDate": "2026-12-05",
+      "status": "published",
+      "sides": [
+        "QSE",
+        "NRC",
+        "TML",
+        "OBU"
+      ],
+      "solution": "WyJDVU1CRVJTT01FIiwiRUxPUVVFTlQiXQ=="
+    },
     {
       "id": 2922,
       "printDate": "2026-12-04",
