@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-04T06:11:20.737Z",
+  "lastUpdated": "2026-12-05T14:36:10.475Z",
   "puzzles": [
+    {
+      "id": 1995,
+      "printDate": "2026-12-05",
+      "status": "published",
+      "solution": "Y3Jlc3M=",
+      "hint1": "This word contains a double letter.",
+      "hint2": "The word starts with C and has 1 vowel.",
+      "hint3": "C _ E _ S"
+    },
     {
       "id": 1994,
       "printDate": "2026-12-04",
