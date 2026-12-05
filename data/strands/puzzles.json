@@ -1,6 +1,26 @@
 {
-  "lastUpdated": "2026-12-04T06:15:27.800Z",
+  "lastUpdated": "2026-12-05T14:38:31.386Z",
   "puzzles": [
+    {
+      "id": 1211,
+      "printDate": "2026-12-05",
+      "status": "published",
+      "clue": "Carry-all",
+      "hint": "The theme connects quite a few words — think broadly about the category",
+      "theme": "SyBFIEUgUCBPIE4gVCBSIFUgQyBLIEkgTiBH",
+      "spangram": "S0VFUE9OVFJVQ0tJTkc=",
+      "spangramDirection": "horizontal",
+      "spangramLetterCount": 14,
+      "themeWords": [
+        "RFVNUA==",
+        "RklSRQ==",
+        "Rk9PRA==",
+        "R0FSQkFHRQ==",
+        "UEFORUw=",
+        "UElDS1VQ",
+        "U0VNSQ=="
+      ]
+    },
     {
       "id": 1207,
       "printDate": "2026-12-04",
