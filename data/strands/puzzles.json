@@ -1,6 +1,24 @@
 {
-  "lastUpdated": "2026-12-05T14:38:31.386Z",
+  "lastUpdated": "2026-12-06T14:38:19.376Z",
   "puzzles": [
+    {
+      "id": 1212,
+      "printDate": "2026-12-06",
+      "status": "published",
+      "clue": "Power boost",
+      "hint": "Think about what all these words have in common with the theme",
+      "theme": "VSBQIFcgQSBSIEQgTSBPIEIgSSBMIEkgVCBZ",
+      "spangram": "VVBXQVJETU9CSUxJVFk=",
+      "spangramDirection": "horizontal",
+      "spangramLetterCount": 14,
+      "themeWords": [
+        "QURWQU5DRQ==",
+        "RUxFVkFURQ==",
+        "TElGVA==",
+        "UFJPTU9URQ==",
+        "UkVDT01NRU5E"
+      ]
+    },
     {
       "id": 1211,
       "printDate": "2026-12-05",
