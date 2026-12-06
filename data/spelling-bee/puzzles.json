@@ -1,6 +1,50 @@
 {
-  "lastUpdated": "2026-12-05T16:28:58.618Z",
+  "lastUpdated": "2026-12-06T16:30:12.509Z",
   "puzzles": [
+    {
+      "id": 24192,
+      "printDate": "2026-12-06",
+      "status": "published",
+      "centerLetter": "u",
+      "outerLetters": [
+        "a",
+        "d",
+        "m",
+        "o",
+        "p",
+        "r"
+      ],
+      "answers": [
+        "cG9tcGFkb3Vy",
+        "YW1vdXI=",
+        "YXJ1bQ==",
+        "YXVyYQ==",
+        "YXVyb3Jh",
+        "ZG91cg==",
+        "ZHJ1bQ==",
+        "ZHVtZHVt",
+        "ZHVtcA==",
+        "ZHVydW0=",
+        "bWFyYXVk",
+        "bXVkcm9vbQ==",
+        "bXVybXVy",
+        "bXV1bXV1",
+        "cGFyYW1vdXI=",
+        "cG91cg==",
+        "cHJvdWQ=",
+        "cHVtYQ==",
+        "cHVtcA==",
+        "cHVwYQ==",
+        "cHVycg==",
+        "cnVtb3I=",
+        "cnVtcA==",
+        "dXBkbw==",
+        "dXByb2Fy"
+      ],
+      "pangrams": [
+        "cG9tcGFkb3Vy"
+      ]
+    },
     {
       "id": 9863,
       "printDate": "2026-12-05",
