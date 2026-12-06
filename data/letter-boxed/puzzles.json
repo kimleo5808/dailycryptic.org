@@ -1,6 +1,18 @@
 {
-  "lastUpdated": "2026-12-05T16:34:37.297Z",
+  "lastUpdated": "2026-12-06T16:35:12.261Z",
   "puzzles": [
+    {
+      "id": 2924,
+      "printDate": "2026-12-06",
+      "status": "published",
+      "sides": [
+        "YBO",
+        "NJA",
+        "LUV",
+        "RIG"
+      ],
+      "solution": "WyJCSUpPVSIsIlVOVkFSWUlOR0xZIl0="
+    },
     {
       "id": 2923,
       "printDate": "2026-12-05",
