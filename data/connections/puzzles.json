@@ -1,6 +1,57 @@
 {
-  "lastUpdated": "2026-12-06T14:34:44.760Z",
+  "lastUpdated": "2026-12-07T17:21:49.098Z",
   "puzzles": [
+    {
+      "id": 1275,
+      "printDate": "2026-12-07",
+      "status": "published",
+      "groups": [
+        {
+          "color": "yellow",
+          "name": "UklGRkxFIChUSFJPVUdIKQ==",
+          "hint": "Look for what these four words have in common",
+          "words": [
+            "TEVBRg==",
+            "VEhVTUI=",
+            "U0tJTQ==",
+            "RkxJUA=="
+          ]
+        },
+        {
+          "color": "green",
+          "name": "UEFSVFMgT0YgQSBNVVNIUk9PTQ==",
+          "hint": "Think about parts that make up a whole",
+          "words": [
+            "U1RFTQ==",
+            "Q0FQ",
+            "R0lMTFM=",
+            "U1BPUkVT"
+          ]
+        },
+        {
+          "color": "blue",
+          "name": "X19fIExJR0hU",
+          "hint": "Each word can pair with a common word",
+          "words": [
+            "VFJBRkZJQw==",
+            "QlVE",
+            "UElMT1Q=",
+            "VVY="
+          ]
+        },
+        {
+          "color": "purple",
+          "name": "QklHIENBVFMgTUlOVVMgRklSU1QgTEVUVEVS",
+          "hint": "Look for what these four words have in common",
+          "words": [
+            "SU9O",
+            "QU5USEVS",
+            "VU1B",
+            "SUdFUg=="
+          ]
+        }
+      ]
+    },
     {
       "id": 1274,
       "printDate": "2026-12-06",
