@@ -1,6 +1,26 @@
 {
-  "lastUpdated": "2026-12-06T14:38:19.376Z",
+  "lastUpdated": "2026-12-07T17:26:55.536Z",
   "puzzles": [
+    {
+      "id": 1213,
+      "printDate": "2026-12-07",
+      "status": "published",
+      "clue": "That's not yours!",
+      "hint": "The theme connects quite a few words — think broadly about the category",
+      "theme": "UyBUIEkgQyBLIFkgRiBJIE4gRyBFIFIgUw==",
+      "spangram": "U1RJQ0tZRklOR0VSUw==",
+      "spangramDirection": "vertical",
+      "spangramLetterCount": 13,
+      "themeWords": [
+        "R1JBQg==",
+        "TElGVA==",
+        "UElMRkVS",
+        "UElOQ0g=",
+        "U1RFQUw=",
+        "U1dJUEU=",
+        "VEhJRVZF"
+      ]
+    },
     {
       "id": 1212,
       "printDate": "2026-12-06",
