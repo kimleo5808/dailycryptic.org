@@ -1,12 +1,13 @@
 "use client";
 
 import { useState } from "react";
-import StrandsPuzzleCard from "./StrandsPuzzleCard";
-import type { DecodedStrandsPuzzle } from "@/types/strands";
+import StrandsPuzzleCard, {
+  type StrandsPuzzleSummary,
+} from "./StrandsPuzzleCard";
 
 interface StrandsMonthGroupProps {
   rangeLabel: string;
-  puzzles: DecodedStrandsPuzzle[];
+  puzzles: StrandsPuzzleSummary[];
   latestId?: number;
 }
 

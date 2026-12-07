@@ -155,7 +155,7 @@ export default async function LinkedInCrossclimbAnswerPage({
         </p>
 
         {day ? (
-          <GameSolution game="crossclimb" day={day} dateLabel={dateLabel} />
+          <GameSolution game="crossclimb" day={day} dateLabel={dateLabel} showFreshnessNotice />
         ) : (
           <p className="rounded-2xl border border-border bg-card p-6 text-center text-sm text-muted-foreground">
             Today&apos;s Crossclimb ladder is being verified. Check

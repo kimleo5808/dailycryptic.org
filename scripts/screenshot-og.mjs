@@ -3,7 +3,7 @@ import { fileURLToPath } from 'url';
 import path from 'path';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const htmlPath = path.resolve(__dirname, '../public/images/og-generator.html');
+const htmlPath = path.resolve(__dirname, './templates/og-generator.html');
 const outPath = path.resolve(__dirname, '../public/og.png');
 
 async function run() {

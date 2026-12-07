@@ -14,6 +14,7 @@ import {
   NAV_CTA,
   NAV_DROPDOWNS,
   NAV_STANDALONE_LINKS,
+  NAV_TRAILING_LINKS,
 } from "@/config/nav";
 import { Link as I18nLink } from "@/i18n/routing";
 import { Menu } from "lucide-react";
@@ -43,7 +44,7 @@ export default function MobileMenu() {
 
           {/* Standalone links */}
           <DropdownMenuGroup>
-            {NAV_STANDALONE_LINKS.map((link) => (
+            {[...NAV_STANDALONE_LINKS, ...NAV_TRAILING_LINKS].map((link) => (
               <DropdownMenuItem key={link.href} asChild>
                 <I18nLink href={link.href} prefetch={true} className="w-full cursor-pointer">
                   {link.name}

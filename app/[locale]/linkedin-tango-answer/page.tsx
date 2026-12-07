@@ -155,7 +155,7 @@ export default async function LinkedInTangoAnswerPage({
         </p>
 
         {day ? (
-          <GameSolution game="tango" day={day} dateLabel={dateLabel} />
+          <GameSolution game="tango" day={day} dateLabel={dateLabel} showFreshnessNotice />
         ) : (
           <p className="rounded-2xl border border-border bg-card p-6 text-center text-sm text-muted-foreground">
             Today&apos;s Tango board is being verified. Check back

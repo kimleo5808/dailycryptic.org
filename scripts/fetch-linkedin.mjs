@@ -40,31 +40,72 @@ const SOURCES = [
     name: "fandomwire",
     url: `https://fandomwire.com/all-linkedin-games-solutions-today-${MONTH.toLowerCase()}-${DAY}-${YEAR}/`,
   },
-  { name: "puzznest-queens", url: "https://puzznest.com/linkedin-games/queens-answer-today" },
-  { name: "puzznest-crossclimb", url: "https://puzznest.com/linkedin-games/crossclimb-answer-today" },
-  { name: "puzznest-pinpoint", url: "https://puzznest.com/linkedin-games/pinpoint-answer-today" },
-  { name: "puzznest-tango", url: "https://puzznest.com/linkedin-games/tango-answer-today" },
-  { name: "puzznest-zip", url: "https://puzznest.com/linkedin-games/zip-answer-today" },
+  { name: "puzznest-queens", game: "queens", url: "https://puzznest.com/linkedin-games/queens-answer-today" },
+  { name: "puzznest-crossclimb", game: "crossclimb", url: "https://puzznest.com/linkedin-games/crossclimb-answer-today" },
+  { name: "puzznest-pinpoint", game: "pinpoint", url: "https://puzznest.com/linkedin-games/pinpoint-answer-today" },
+  { name: "puzznest-tango", game: "tango", url: "https://puzznest.com/linkedin-games/tango-answer-today" },
+  { name: "puzznest-zip", game: "zip", url: "https://puzznest.com/linkedin-games/zip-answer-today" },
 ];
+
+function htmlToText(html) {
+  let body = html
+    .replace(/<script[\s\S]*?<\/script>/gi, " ")
+    .replace(/<style[\s\S]*?<\/style>/gi, " ")
+    .replace(/<noscript[\s\S]*?<\/noscript>/gi, " ")
+    .replace(/<svg[\s\S]*?<\/svg>/gi, " ")
+    .replace(/<(?:nav|header|footer|aside)\b[\s\S]*?<\/\s*(?:nav|header|footer|aside)>/gi, " ");
+
+  const mainMatch =
+    body.match(/<article\b[^>]*>([\s\S]*?)<\/article>/i) ??
+    body.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i);
+  if (mainMatch && mainMatch[1].length > 400) {
+    body = mainMatch[1];
+  }
+
+  // Preserve numbering of ordered lists (<ol><li>) so Pinpoint / Crossclimb
+  // clue lists keep explicit item prefixes once tags are stripped.
+  body = body.replace(/<ol\b[^>]*>([\s\S]*?)<\/ol>/gi, (_, inner) => {
+    let idx = 0;
+    return (
+      "\n" +
+      inner.replace(/<li\b[^>]*>([\s\S]*?)<\/li>/gi, (__, li) => {
+        idx += 1;
+        return `\n${idx}. ${li}\n`;
+      }) +
+      "\n"
+    );
+  });
+
+  // Prefix real HTML headings so section slicing ignores inline links and prose.
+  body = body.replace(
+    /<h[1-4]\b[^>]*>([\s\S]*?)<\/h[1-4]>/gi,
+    (_, inner) => `\n## ${inner.replace(/<[^>]+>/g, " ")}\n`
+  );
+
+  return body
+    .replace(/<br\s*\/?>/gi, "\n")
+    .replace(/<\/(p|div|li|h[1-6]|tr)>/gi, "\n")
+    .replace(/<td\b[^>]*>/gi, " ")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/&nbsp;/gi, " ")
+    .replace(/&amp;/gi, "&")
+    .replace(/&#8217;|&rsquo;|&#39;/gi, "'")
+    .replace(/&#8216;|&lsquo;/gi, "'")
+    .replace(/&#8220;|&#8221;|&ldquo;|&rdquo;|&quot;/gi, '"')
+    .replace(/&#8211;|&ndash;/gi, "–")
+    .replace(/&#8212;|&mdash;/gi, "—")
+    .replace(/[ \t]+/g, " ")
+    .replace(/\n[ \t]+/g, "\n")
+    .replace(/\n{3,}/g, "\n\n")
+    .trim();
+}
 
 async function fetchText(url) {
   try {
     const res = await fetch(url, { headers: { "user-agent": UA }, redirect: "follow" });
     if (!res.ok) return null;
     const html = await res.text();
-    // Strip scripts/styles/tags down to readable text.
-    return html
-      .replace(/<script[\s\S]*?<\/script>/gi, " ")
-      .replace(/<style[\s\S]*?<\/style>/gi, " ")
-      .replace(/<br\s*\/?>/gi, "\n")
-      .replace(/<\/(p|div|li|h[1-6]|tr)>/gi, "\n")
-      .replace(/<[^>]+>/g, " ")
-      .replace(/&nbsp;/g, " ")
-      .replace(/&amp;/g, "&")
-      .replace(/&#8217;|&rsquo;/g, "'")
-      .replace(/&quot;/g, '"')
-      .replace(/[ \t]+/g, " ")
-      .replace(/\n{3,}/g, "\n\n");
+    return htmlToText(html);
   } catch {
     return null;
   }
@@ -83,32 +124,48 @@ const GAME_HEADINGS = {
 };
 
 /**
- * Slice the page down to one game's own section.
+ * Return candidate text slices for one game on a multi-game roundup page.
  *
- * Without this, a coordinate list printed for Queens is happily re-parsed as
- * Zip waypoints — the two games use the same "row N, column M" phrasing, so a
- * whole-page regex silently produces a fabricated board.
+ * Returning every matching heading slice (rather than only the first) stops a
+ * top-of-page Table of Contents from masking the real answer section below.
+ * Dedicated single-game pages skip heading slicing altogether.
  */
-function sectionFor(text, game) {
-  const lines = text.split("\n");
-  const starts = [];
-  lines.forEach((line, i) => {
-    for (const [key, re] of Object.entries(GAME_HEADINGS)) {
-      // A heading line mentions the game and little else.
-      if (re.test(line) && line.trim().length < 90) starts.push({ i, key });
-    }
-  });
-  if (starts.length === 0) return null;
-  const mine = starts.filter((s) => s.key === game);
-  if (mine.length === 0) return null;
-  const start = mine[0].i;
-  const next = starts.find((s) => s.i > start && s.key !== game);
-  const slice = lines.slice(start, next ? next.i : lines.length).join("\n");
-  // A section that still names another game is too ambiguous to trust.
-  for (const [key, re] of Object.entries(GAME_HEADINGS)) {
-    if (key !== game && re.test(slice)) return null;
+function sectionsFor(text, game, dedicatedGame) {
+  if (dedicatedGame) {
+    return dedicatedGame === game ? [text] : [];
   }
-  return slice;
+  const lines = text.split("\n");
+  const findStarts = (headingsOnly) => {
+    const out = [];
+    lines.forEach((line, i) => {
+      const trimmed = line.trim();
+      if (headingsOnly && !trimmed.startsWith("## ")) return;
+      if (trimmed.length >= 100) return;
+      const clean = trimmed.replace(/^##\s+/, "");
+      const matched = Object.entries(GAME_HEADINGS).filter(([, re]) => re.test(clean));
+      // Skip combined headings like "All LinkedIn Games: Queens, Tango, Zip..."
+      if (matched.length === 1) out.push({ i, key: matched[0][0] });
+    });
+    return out;
+  };
+
+  let starts = findStarts(true);
+  if (!starts.some((s) => s.key === game)) {
+    starts = findStarts(false);
+  }
+  const mine = starts.filter((s) => s.key === game);
+  if (mine.length === 0) return [];
+
+  const slices = [];
+  for (const entry of mine) {
+    const next = starts.find((s) => s.i > entry.i && s.key !== game);
+    const slice = lines
+      .slice(entry.i, next ? next.i : lines.length)
+      .join("\n")
+      .trim();
+    if (slice.length > 40) slices.push(slice);
+  }
+  return slices;
 }
 
 /** Queens: lines like "Queen 1: Row 3, Column 5" / "Row 3 - Column 5 (purple)". */
@@ -242,45 +299,166 @@ function parseZip(text) {
   };
 }
 
-/** Pinpoint: five clues then a category line. */
+/** Clean a parsed Pinpoint clue or category string. */
+function cleanPinpointText(raw) {
+  return String(raw)
+    .replace(/^##\s+/, "")
+    .replace(/["“”]/g, "")
+    .replace(/^\s*(?:is|are)\s+/i, "")
+    .replace(/\s*[.|]+$/, "")
+    .trim();
+}
+
+/** Pinpoint: four or five clues followed by a category/answer line. */
 function parsePinpoint(text) {
-  const block = text.match(
-    /pinpoint[\s\S]{0,1200}?((?:^\s*\d[.)]\s*.+\n){4,6})[\s\S]{0,400}?(?:category|answer)\s*:?\s*(.+)/im
-  );
-  if (!block) return null;
-  const clues = block[1]
-    .split("\n")
-    .map((l) => l.replace(/^\s*\d[.)]\s*/, "").replace(/["“”]/g, "").trim())
-    .filter(Boolean);
-  const answer = block[2].replace(/["“”]/g, "").trim();
-  if (clues.length < 4 || !answer || answer.length > 120) return null;
-  return { clues, answer };
+  const cleanText = text.replace(/\r/g, "");
+  const patterns = [
+    // Numbered clues ("1. Apple\n2. Banana...") or preserved <ol><li> lists
+    /((?:^\s*\d[.)]\s*[^\n]{1,90}\n){4,5})[\s\S]{0,450}?(?:(?:final\s+)?category|pinpoint\s+answer|answer|connection|theme)\s*(?:is|:|–|—|-)\s*([^\n]+)/im,
+    // Labelled clues ("Clue 1: Apple" / "First clue: Apple")
+    /((?:^\s*(?:clue\s*\d|(?:first|second|third|fourth|fifth)\s+clue)\s*(?::|–|—|-)\s*[^\n]{1,90}\n){4,5})[\s\S]{0,450}?(?:(?:final\s+)?category|pinpoint\s+answer|answer|connection|theme)\s*(?:is|:|–|—|-)\s*([^\n]+)/im,
+    // Bulleted clues ("- Apple\n- Banana...")
+    /((?:^\s*[-•*]\s*[^\n]{1,90}\n){4,5})[\s\S]{0,450}?(?:(?:final\s+)?category|pinpoint\s+answer|answer|connection|theme)\s*(?:is|:|–|—|-)\s*([^\n]+)/im,
+  ];
+
+  for (const re of patterns) {
+    const match = cleanText.match(re);
+    if (!match) continue;
+    const clues = match[1]
+      .split("\n")
+      .map((l) =>
+        cleanPinpointText(
+          l.replace(
+            /^\s*(?:\d[.)]|[-•*]|(?:clue\s*\d|(?:first|second|third|fourth|fifth)\s+clue)\s*(?::|–|—|-))\s*/i,
+            ""
+          )
+        )
+      )
+      .filter((c) => c.length >= 1 && c.length <= 90);
+    const answer = cleanPinpointText(match[2]);
+    if (
+      clues.length < 4 ||
+      clues.length > 5 ||
+      new Set(clues.map((c) => c.toLowerCase())).size !== clues.length
+    ) {
+      continue;
+    }
+    if (!answer || answer.length < 3 || answer.length > 120 || /^https?:/i.test(answer)) {
+      continue;
+    }
+    return { clues, answer };
+  }
+  return null;
+}
+
+function differsByOne(a, b) {
+  if (!a || !b || a.length !== b.length) return false;
+  let diff = 0;
+  for (let i = 0; i < a.length; i += 1) {
+    if (a[i] !== b[i]) {
+      diff += 1;
+      if (diff > 1) return false;
+    }
+  }
+  return diff === 1;
+}
+
+/**
+ * Exact Hamiltonian word-ladder solver for Crossclimb rungs (typically 5 words).
+ * Many roundup articles list the clues in their original scrambled puzzle order;
+ * reordering them only succeeds when a true 1-letter-step ladder exists.
+ */
+function solveWordLadder(words, top, bottom) {
+  if (words.length < 4 || words.length > 8) return null;
+  const used = new Array(words.length).fill(false);
+  const path = [];
+  let fallback = null;
+
+  function dfs() {
+    if (path.length === words.length) {
+      const first = path[0];
+      const last = path[path.length - 1];
+      const matchesEnds =
+        top &&
+        bottom &&
+        ((differsByOne(top, first) && differsByOne(bottom, last)) ||
+          (differsByOne(bottom, first) && differsByOne(top, last)));
+      if (matchesEnds) {
+        return differsByOne(top, first) ? [...path] : [...path].reverse();
+      }
+      if (!fallback) fallback = [...path];
+      return null;
+    }
+    const prev = path[path.length - 1];
+    for (let i = 0; i < words.length; i += 1) {
+      if (used[i]) continue;
+      if (prev && !differsByOne(prev, words[i])) continue;
+      used[i] = true;
+      path.push(words[i]);
+      const exact = dfs();
+      if (exact) return exact;
+      path.pop();
+      used[i] = false;
+    }
+    return null;
+  }
+
+  return dfs() ?? fallback;
 }
 
 /** Crossclimb: clue/answer pairs plus top and bottom words. */
 function parseCrossclimb(text) {
   const rungs = [];
-  const re = /^\s*(?:[-•*]\s*)?["“]?([A-Za-z][^:\n"”]{6,80})["”]?\s*:\s*([A-Za-z]{3,8})\s*$/gm;
+  const re =
+    /^\s*(?:(?:\d+[.)]|[-•*]|row\s*\d+\s*:?)\s*)?["“]?([A-Za-z][^:\n"”–—]{2,90})["”]?\s*(?::|–|—|\s+-\s+)\s*([A-Za-z]{3,8})\s*\.?$/gm;
   let m;
-  const section = text.slice(Math.max(0, text.toLowerCase().indexOf("crossclimb")));
+  const idx = text.toLowerCase().indexOf("crossclimb");
+  const section = idx >= 0 ? text.slice(idx) : text;
   while ((m = re.exec(section)) !== null) {
     const clue = m[1].trim();
     const answer = UP(m[2]);
-    if (/^(top|bottom)\b/i.test(clue)) continue;
+    if (
+      /^(?:(?:top|bottom)\s*(?:row|word|answer|rung|bonus)?|(?:top\s*(?:\+|&|and)\s*bottom.*)|(?:final|compound|bonus)\s*(?:row|word|answer|clue)s?|row\s*\d+|answer|category)$/i.test(
+        clue
+      )
+    ) {
+      continue;
+    }
     if (rungs.some((r) => r.answer === answer)) continue;
     rungs.push({ clue, answer });
     if (rungs.length >= 8) break;
   }
-  const top = section.match(/top\s*(?:row|word)?\s*:?\s*([A-Za-z]{3,8})\b/i);
-  const bottom = section.match(/bottom\s*(?:row|word)?\s*:?\s*([A-Za-z]{3,8})\b/i);
+  const topMatch = section.match(/top\s*(?:row|word|answer|rung)?\s*(?::|–|—|-)\s*([A-Za-z]{3,8})\b/i);
+  const bottomMatch = section.match(/bottom\s*(?:row|word|answer|rung)?\s*(?::|–|—|-)\s*([A-Za-z]{3,8})\b/i);
+  const compoundMatch = section.match(
+    /top\s*(?:\+|&|and)\s*bottom[^:\n]{0,40}(?::|–|—|-)\s*([A-Za-z]{3,8})\s*(?:and|,|\/|\+|&)\s*([A-Za-z]{3,8})\b/i
+  );
+  const top = topMatch ? UP(topMatch[1]) : compoundMatch ? UP(compoundMatch[1]) : "";
+  const bottom = bottomMatch ? UP(bottomMatch[1]) : compoundMatch ? UP(compoundMatch[2]) : "";
+
   if (rungs.length < 4 || !top || !bottom) return null;
-  const len = rungs[0].answer.length;
-  if (rungs.some((r) => r.answer.length !== len)) return null;
+
+  // Group by most common answer length in case a stray line of another length matched.
+  const byLen = new Map();
+  for (const r of rungs) {
+    const len = r.answer.length;
+    byLen.set(len, [...(byLen.get(len) ?? []), r]);
+  }
+  const bestRungs = [...byLen.values()].sort((a, b) => b.length - a.length)[0];
+  if (!bestRungs || bestRungs.length < 4) return null;
+
+  const order = solveWordLadder(
+    bestRungs.map((r) => r.answer),
+    top,
+    bottom
+  );
+  if (!order) return null;
+
   return {
-    rungs,
-    order: rungs.map((r) => r.answer),
-    top: UP(top[1]),
-    bottom: UP(bottom[1]),
+    rungs: bestRungs,
+    order,
+    top,
+    bottom,
   };
 }
 
@@ -396,15 +574,21 @@ for (const source of SOURCES) {
   }
   const found = [];
   for (const [game, spec] of Object.entries(PARSERS)) {
-    const section = sectionFor(text, game);
-    if (!section) continue;
-    let parsed;
-    try {
-      parsed = spec.parse(section);
-    } catch {
-      parsed = null;
+    const candidates = sectionsFor(text, game, source.game);
+    if (candidates.length === 0) continue;
+    let parsed = null;
+    for (const section of candidates) {
+      try {
+        const attempt = spec.parse(section);
+        if (attempt && spec.valid(attempt)) {
+          parsed = attempt;
+          break;
+        }
+      } catch {
+        // Try next candidate heading slice.
+      }
     }
-    if (!parsed || !spec.valid(parsed)) continue;
+    if (!parsed) continue;
     found.push(game);
     results[game] ??= [];
     results[game].push({ source: source.name, value: parsed, key: spec.key(parsed) });

@@ -3,7 +3,7 @@ import { fileURLToPath } from 'url';
 import path from 'path';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const htmlPath = path.resolve(__dirname, '../public/images/cover-generator.html');
+const htmlPath = path.resolve(__dirname, './templates/cover-generator.html');
 const outDir = path.resolve(__dirname, '../public/images');
 
 async function run() {

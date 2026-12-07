@@ -1,12 +1,13 @@
 "use client";
 
 import { useState } from "react";
-import WordlePuzzleCard from "./WordlePuzzleCard";
-import type { DecodedWordlePuzzle } from "@/types/wordle";
+import WordlePuzzleCard, {
+  type WordlePuzzleSummary,
+} from "./WordlePuzzleCard";
 
 interface WordleMonthGroupProps {
   rangeLabel: string;
-  puzzles: DecodedWordlePuzzle[];
+  puzzles: WordlePuzzleSummary[];
   latestDate?: string;
 }
 

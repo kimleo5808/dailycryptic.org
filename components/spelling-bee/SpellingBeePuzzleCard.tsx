@@ -18,6 +18,7 @@ export default function SpellingBeePuzzleCard({
   return (
     <Link
       href={`/spelling-bee-answers/${puzzle.printDate}`}
+      prefetch={false}
       className="group block rounded-xl border border-border bg-card p-4 shadow-sm transition hover:border-[hsl(var(--cta))]/50 hover:shadow-md"
     >
       <div className="flex items-center justify-between">

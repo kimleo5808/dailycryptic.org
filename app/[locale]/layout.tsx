@@ -13,7 +13,6 @@ import "@/styles/globals.css";
 import "@/styles/loading.css";
 import { jetbrainsMono, outfit, plusJakarta } from "@/app/fonts/site";
 
-import { Analytics } from "@vercel/analytics/react";
 import { Metadata, Viewport } from "next";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import {
@@ -99,7 +98,6 @@ export default async function LocaleLayout({
           <></>
         ) : (
           <>
-            <Analytics />
             <GoogleAnalytics />
             <GoogleAdsense />
             <PlausibleAnalytics />

@@ -52,6 +52,47 @@ const QUICK_LINKS = [
   },
 ];
 
+const MORE_PUZZLE_HUBS = [
+  {
+    title: "NYT Daily Hints & Answers",
+    description: "Spoiler-free graded hints and full solutions updated every morning.",
+    links: [
+      { label: "Wordle Answer Today", href: "/wordle-answer-today" },
+      { label: "Connections Hints", href: "/connections-hint-today" },
+      { label: "Strands Hints", href: "/strands-hint-today" },
+      { label: "Spelling Bee Answers", href: "/spelling-bee-answers-today" },
+      { label: "Pips Answers", href: "/pips-answers-today" },
+      { label: "Letter Boxed Answers", href: "/letter-boxed-answers-today" },
+    ],
+  },
+  {
+    title: "LinkedIn Games Answers",
+    description: "Daily boards, step-by-step hints, and solved archives.",
+    links: [
+      { label: "All LinkedIn Answers", href: "/linkedin-games-answers" },
+      { label: "Queens Answer", href: "/linkedin-queens-answer" },
+      { label: "Zip Answer", href: "/linkedin-zip-answer" },
+      { label: "Tango Answer", href: "/linkedin-tango-answer" },
+      { label: "Pinpoint Answer", href: "/linkedin-pinpoint-answer" },
+      { label: "Crossclimb Answer", href: "/linkedin-crossclimb-answer" },
+    ],
+  },
+  {
+    title: "Play Online, Solvers & Guides",
+    description: "Free browser games, word lists, anagram tools, and puzzle strategy posts.",
+    links: [
+      { label: "Wordle Unlimited", href: "/wordle-unlimited" },
+      { label: "Play Quordle", href: "/quordle" },
+      { label: "Play Connections", href: "/connections-game" },
+      { label: "Play Strands", href: "/strands-game" },
+      { label: "Wordle Solver", href: "/wordle-solver" },
+      { label: "5-Letter Words", href: "/5-letter-words" },
+      { label: "Anagram Solver", href: "/anagram-solver" },
+      { label: "Puzzle Blog & Guides", href: "/blog" },
+    ],
+  },
+];
+
 export default async function HomeComponent() {
   const latestPuzzle = await getLatestMinuteCryptic();
   const recentClues = await getRecentMinuteCryptics(7);
@@ -115,6 +156,56 @@ export default async function HomeComponent() {
               </span>
             </Link>
           ))}
+        </div>
+      </section>
+
+      <section className="pb-12">
+        <div className="mx-auto w-full max-w-5xl px-4 sm:px-6 lg:px-8">
+          <div className="flex flex-wrap items-end justify-between gap-2">
+            <div>
+              <h2 className="font-heading text-2xl font-bold text-foreground">
+                More daily puzzle hints, games &amp; tools
+              </h2>
+              <p className="mt-1 text-sm text-muted-foreground">
+                Jump straight to today&apos;s NYT and LinkedIn answer hubs, playable word games, or strategy articles.
+              </p>
+            </div>
+            <Link
+              href="/blog"
+              className="text-sm font-semibold text-primary hover:underline"
+            >
+              Read all blog guides →
+            </Link>
+          </div>
+          <div className="mt-5 grid gap-4 md:grid-cols-3">
+            {MORE_PUZZLE_HUBS.map((group) => (
+              <div
+                key={group.title}
+                className="rounded-2xl border border-border bg-card p-5"
+              >
+                <h3 className="font-heading text-base font-bold text-foreground">
+                  {group.title}
+                </h3>
+                <p className="mt-1 text-xs leading-relaxed text-muted-foreground">
+                  {group.description}
+                </p>
+                <ul className="mt-4 space-y-2 text-sm">
+                  {group.links.map((item) => (
+                    <li key={item.href}>
+                      <Link
+                        href={item.href}
+                        prefetch={false}
+                        className="inline-flex items-center gap-1 font-medium text-primary transition hover:underline"
+                      >
+                        {item.label}
+                        <span aria-hidden="true">→</span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 

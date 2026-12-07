@@ -16,10 +16,13 @@ export default function GameSolution({
   game,
   day,
   dateLabel,
+  showFreshnessNotice = false,
 }: {
   game: LinkedInGameKey;
   day: DecodedLinkedInDay;
   dateLabel: string;
+  /** On "today" routes, display a clear note when the latest verified entry is older than today (UTC). */
+  showFreshnessNotice?: boolean;
 }) {
   const meta = LINKEDIN_GAME_BY_KEY[game];
   const data = day[game];
@@ -32,6 +35,9 @@ export default function GameSolution({
     );
   }
 
+  const todayUtc = new Date().toISOString().split("T")[0];
+  const isStale = showFreshnessNotice && day.date < todayUtc;
+
   const puzzleLabel =
     data.puzzleNumber !== undefined ? `#${data.puzzleNumber}` : dateLabel;
 
@@ -42,6 +48,15 @@ export default function GameSolution({
 
   return (
     <section className="space-y-5 rounded-2xl border border-border bg-card p-5 shadow-sm sm:p-6">
+      {isStale && (
+        <div
+          role="status"
+          className="rounded-xl border border-amber-300/70 bg-amber-50 px-4 py-3 text-xs leading-relaxed text-amber-900 dark:border-amber-700/60 dark:bg-amber-950/40 dark:text-amber-200"
+        >
+          Today&apos;s {meta.name} answer is still being verified. Showing the
+          most recent verified puzzle from <strong>{dateLabel}</strong> below.
+        </div>
+      )}
       <div className="flex flex-wrap items-center justify-between gap-2">
         <h2 className="font-heading text-xl font-bold text-foreground">
           {meta.name} hints for {dateLabel}

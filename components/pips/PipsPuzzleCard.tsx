@@ -20,6 +20,7 @@ export default function PipsPuzzleCard({
   return (
     <Link
       href={`/pips-answers/${puzzle.printDate}`}
+      prefetch={false}
       className="group block rounded-xl border border-border bg-card p-4 shadow-sm transition hover:border-primary/40 hover:shadow-md"
     >
       <div className="flex items-center justify-between">

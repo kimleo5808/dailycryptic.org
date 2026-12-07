@@ -8,8 +8,14 @@ const DOT_COLOR = {
   purple: "bg-purple-400",
 };
 
+export interface ConnectionsPuzzleSummary {
+  id: number;
+  printDate: string;
+  groups: Pick<DecodedConnectionsPuzzle["groups"][number], "color" | "name">[];
+}
+
 interface ConnectionsPuzzleCardProps {
-  puzzle: DecodedConnectionsPuzzle;
+  puzzle: ConnectionsPuzzleSummary;
   isLatest?: boolean;
 }
 
@@ -25,6 +31,7 @@ export default function ConnectionsPuzzleCard({
   return (
     <Link
       href={`/connections-hint/${puzzle.printDate}`}
+      prefetch={false}
       className="group block rounded-xl border border-border bg-card p-4 shadow-sm transition hover:border-primary/40 hover:shadow-md"
     >
       {/* Header */}

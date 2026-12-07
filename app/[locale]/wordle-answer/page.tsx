@@ -80,7 +80,10 @@ export default async function WordleArchivePage({
           <WordleMonthGroup
             key={month.label}
             rangeLabel={month.rangeLabel}
-            puzzles={month.puzzles}
+            puzzles={month.puzzles.map((p) => ({
+              id: p.id,
+              printDate: p.printDate,
+            }))}
             latestDate={latestDate}
           />
         ))}

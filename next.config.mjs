@@ -104,17 +104,33 @@ const nextConfig = {
       },
       {
         source: "/blog/strands-strategies-guide",
-        destination: "/blog/minute-cryptic-strategy-guide",
+        destination: "/blog/strands-spangram-patterns",
         permanent: true,
       },
       {
         source: "/blog/common-strands-patterns",
-        destination: "/blog/common-minute-cryptic-patterns",
+        destination: "/blog/strands-spangram-patterns",
         permanent: true,
       },
       {
         source: "/blog/beginners-guide-strands",
-        destination: "/blog/minute-cryptic-beginner-guide",
+        destination: "/strands-hint-today",
+        permanent: true,
+      },
+      // Previous broken redirect targets (kept so cached 301s never hit 404)
+      {
+        source: "/blog/minute-cryptic-strategy-guide",
+        destination: "/blog/minute-cryptic-tips",
+        permanent: true,
+      },
+      {
+        source: "/blog/common-minute-cryptic-patterns",
+        destination: "/cryptic-clue-types",
+        permanent: true,
+      },
+      {
+        source: "/blog/minute-cryptic-beginner-guide",
+        destination: "/cryptic-crossword-for-beginners",
         permanent: true,
       },
 
@@ -157,17 +173,32 @@ const nextConfig = {
       },
       {
         source: "/en/blog/strands-strategies-guide",
-        destination: "/en/blog/minute-cryptic-strategy-guide",
+        destination: "/en/blog/strands-spangram-patterns",
         permanent: true,
       },
       {
         source: "/en/blog/common-strands-patterns",
-        destination: "/en/blog/common-minute-cryptic-patterns",
+        destination: "/en/blog/strands-spangram-patterns",
         permanent: true,
       },
       {
         source: "/en/blog/beginners-guide-strands",
-        destination: "/en/blog/minute-cryptic-beginner-guide",
+        destination: "/en/strands-hint-today",
+        permanent: true,
+      },
+      {
+        source: "/en/blog/minute-cryptic-strategy-guide",
+        destination: "/en/blog/minute-cryptic-tips",
+        permanent: true,
+      },
+      {
+        source: "/en/blog/common-minute-cryptic-patterns",
+        destination: "/en/cryptic-clue-types",
+        permanent: true,
+      },
+      {
+        source: "/en/blog/minute-cryptic-beginner-guide",
+        destination: "/en/cryptic-crossword-for-beginners",
         permanent: true,
       },
 

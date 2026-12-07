@@ -1,8 +1,10 @@
 import Link from "next/link";
 import type { DecodedWordlePuzzle } from "@/types/wordle";
 
+export type WordlePuzzleSummary = Pick<DecodedWordlePuzzle, "id" | "printDate">;
+
 interface WordlePuzzleCardProps {
-  puzzle: DecodedWordlePuzzle;
+  puzzle: WordlePuzzleSummary;
   isLatest?: boolean;
 }
 
@@ -18,6 +20,7 @@ export default function WordlePuzzleCard({
   return (
     <Link
       href={`/wordle-answer/${puzzle.printDate}`}
+      prefetch={false}
       className="group relative flex flex-col justify-between rounded-xl border border-border bg-card p-4 shadow-sm transition hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md"
     >
       {/* Number badge */}

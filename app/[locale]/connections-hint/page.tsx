@@ -84,7 +84,11 @@ export default async function ConnectionsHintArchivePage({
           <ConnectionsMonthGroup
             key={month.label}
             rangeLabel={month.rangeLabel}
-            puzzles={month.puzzles}
+            puzzles={month.puzzles.map((p) => ({
+              id: p.id,
+              printDate: p.printDate,
+              groups: p.groups.map((g) => ({ color: g.color, name: g.name })),
+            }))}
             latestId={latestId}
           />
         ))}

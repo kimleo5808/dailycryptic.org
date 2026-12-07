@@ -85,7 +85,13 @@ export default async function StrandsHintArchivePage({
           <StrandsMonthGroup
             key={month.label}
             rangeLabel={month.rangeLabel}
-            puzzles={month.puzzles}
+            puzzles={month.puzzles.map((p) => ({
+              id: p.id,
+              printDate: p.printDate,
+              clue: p.clue,
+              spangramDirection: p.spangramDirection,
+              wordCount: p.themeWords.length + 1,
+            }))}
             latestId={latestId}
           />
         ))}

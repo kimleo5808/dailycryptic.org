@@ -105,7 +105,7 @@ export default async function DailySolutionPage({
       <JsonLd
         data={breadcrumbSchema([
           { name: "Home", url: BASE_URL },
-          { name: "Daily Solutions", url: `${BASE_URL}/daily-solution/${date}` },
+          { name: "Daily Solutions", url: `${BASE_URL}/daily-solution` },
           { name: formatDate(date), url: `${BASE_URL}/daily-solution/${date}` },
         ])}
       />

@@ -18,7 +18,10 @@ import {
   JsonLd,
 } from "@/lib/jsonld";
 import { constructMetadata } from "@/lib/metadata";
-import { getTodaysLinkedInDay } from "@/lib/linkedin-data";
+import {
+  getTodaysLinkedInDay,
+  getTodaysLinkedInGame,
+} from "@/lib/linkedin-data";
 import { Metadata } from "next";
 import Link from "next/link";
 
@@ -92,6 +95,21 @@ export default async function LinkedInGamesAnswersPage({
 }) {
   await params;
   const day = await getTodaysLinkedInDay();
+  const latestByGame = Object.fromEntries(
+    await Promise.all(
+      LINKEDIN_GAMES.map(async (game) => [
+        game.key,
+        await getTodaysLinkedInGame(game.key),
+      ])
+    )
+  );
+  const todayUtc = new Date().toISOString().split("T")[0];
+
+  const formatShort = (iso: string) =>
+    new Date(iso + "T12:00:00Z").toLocaleDateString("en-US", {
+      month: "short",
+      day: "numeric",
+    });
 
   const dateLabel = day
     ? new Date(day.date + "T12:00:00Z").toLocaleDateString("en-US", {
@@ -106,13 +124,6 @@ export default async function LinkedInGamesAnswersPage({
         day: "numeric",
         year: "numeric",
       });
-
-  const shortDate = day
-    ? new Date(day.date + "T12:00:00Z").toLocaleDateString("en-US", {
-        month: "short",
-        day: "numeric",
-      })
-    : null;
 
   return (
     <div className="mx-auto w-full max-w-5xl px-4 py-8 sm:px-6 lg:px-8">
@@ -163,7 +174,13 @@ export default async function LinkedInGamesAnswersPage({
         {/* Game tiles — hub links down to every spoke */}
         <div className="grid gap-4 sm:grid-cols-2">
           {LINKEDIN_GAMES.map((game) => {
-            const solved = day?.[game.key] !== undefined;
+            const latest = latestByGame[game.key];
+            const isFreshToday = latest?.date === todayUtc;
+            const statusText = isFreshToday
+              ? `Solved · ${formatShort(latest.date)}`
+              : latest
+                ? `Updating · latest ${formatShort(latest.date)}`
+                : "Updating shortly";
             return (
               <Link
                 key={game.key}
@@ -177,9 +194,7 @@ export default async function LinkedInGamesAnswersPage({
                   {game.tagline}
                 </p>
                 <p className="mt-3 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
-                  {solved && shortDate
-                    ? `Solved · ${shortDate}`
-                    : "Updating shortly"}
+                  {statusText}
                 </p>
                 <p className="mt-3 text-sm font-semibold text-primary">
                   Get hints →

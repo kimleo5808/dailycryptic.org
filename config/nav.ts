@@ -317,6 +317,10 @@ export const NAV_DROPDOWNS: NavDropdownConfig[] = [
   },
 ];
 
+export const NAV_TRAILING_LINKS: NavLink[] = [
+  { name: "Blog", href: "/blog" },
+];
+
 export const NAV_CTA: NavLink = {
   name: "Today's Clue",
   href: "/minute-cryptic-today",

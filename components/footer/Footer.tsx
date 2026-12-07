@@ -12,9 +12,9 @@ export default async function Footer() {
 
   return (
     <footer className="mt-12 w-full border-t border-slate-800 bg-slate-900 text-slate-300">
-      <div className="mx-auto grid max-w-7xl gap-x-5 gap-y-8 px-4 py-12 sm:grid-cols-2 sm:px-6 md:grid-cols-3 lg:grid-cols-[1.6fr_repeat(7,1fr)] lg:px-8 xl:gap-x-6">
+      <div className="mx-auto grid max-w-7xl gap-x-5 gap-y-8 px-4 py-12 sm:grid-cols-2 sm:px-6 md:grid-cols-4 lg:px-8 xl:grid-cols-[1.45fr_repeat(8,1fr)] xl:gap-x-4">
         {/* About column */}
-        <div>
+        <div className="sm:col-span-2 md:col-span-4 xl:col-span-1">
           <h2 className="font-heading text-xl font-bold text-white">
             {siteConfig.name}
           </h2>

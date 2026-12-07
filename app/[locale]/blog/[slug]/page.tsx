@@ -184,6 +184,8 @@ export default async function BlogPage({ params }: { params: Params }) {
   );
 }
 
+export const dynamicParams = false;
+
 export async function generateStaticParams() {
   let posts = (await getPosts()).posts;
 

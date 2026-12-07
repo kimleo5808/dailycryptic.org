@@ -150,6 +150,7 @@ export default async function DailySolutionIndexPage({
                   <Link
                     key={puzzle.id}
                     href={`/daily-solution/${puzzle.printDate}`}
+                    prefetch={false}
                     className="group rounded-xl border border-border bg-card p-5 transition-all hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md"
                   >
                     <div className="flex items-center justify-between">

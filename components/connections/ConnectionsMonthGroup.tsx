@@ -1,12 +1,13 @@
 "use client";
 
 import { useState } from "react";
-import ConnectionsPuzzleCard from "./ConnectionsPuzzleCard";
-import type { DecodedConnectionsPuzzle } from "@/types/connections";
+import ConnectionsPuzzleCard, {
+  type ConnectionsPuzzleSummary,
+} from "./ConnectionsPuzzleCard";
 
 interface ConnectionsMonthGroupProps {
   rangeLabel: string;
-  puzzles: DecodedConnectionsPuzzle[];
+  puzzles: ConnectionsPuzzleSummary[];
   latestId?: number;
 }
 

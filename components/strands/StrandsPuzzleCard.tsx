@@ -1,8 +1,16 @@
 import Link from "next/link";
 import type { DecodedStrandsPuzzle } from "@/types/strands";
 
+export interface StrandsPuzzleSummary {
+  id: number;
+  printDate: string;
+  clue: string;
+  spangramDirection: DecodedStrandsPuzzle["spangramDirection"];
+  wordCount: number;
+}
+
 interface StrandsPuzzleCardProps {
-  puzzle: DecodedStrandsPuzzle;
+  puzzle: StrandsPuzzleSummary | DecodedStrandsPuzzle;
   isLatest?: boolean;
 }
 
@@ -23,11 +31,13 @@ export default function StrandsPuzzleCard({
       ? puzzle.clue.slice(0, 55) + "..."
       : puzzle.clue;
 
-  const wordCount = puzzle.themeWords.length + 1; // +1 for spangram
+  const wordCount =
+    "wordCount" in puzzle ? puzzle.wordCount : puzzle.themeWords.length + 1; // +1 for spangram
 
   return (
     <Link
       href={`/strands-hint/${puzzle.printDate}`}
+      prefetch={false}
       className="group block rounded-xl border border-border bg-card p-4 shadow-sm transition hover:-translate-y-0.5 hover:border-amber-400/50 hover:shadow-md"
     >
       {/* Header */}
