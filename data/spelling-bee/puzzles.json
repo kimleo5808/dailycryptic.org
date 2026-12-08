@@ -1,6 +1,62 @@
 {
-  "lastUpdated": "2026-12-07T20:55:51.934Z",
+  "lastUpdated": "2026-12-08T19:39:54.152Z",
   "puzzles": [
+    {
+      "id": 22775,
+      "printDate": "2026-12-08",
+      "status": "published",
+      "centerLetter": "b",
+      "outerLetters": [
+        "e",
+        "i",
+        "l",
+        "m",
+        "o",
+        "z"
+      ],
+      "answers": [
+        "aW1tb2JpbGl6ZQ==",
+        "bW9iaWxpemU=",
+        "YmVsaWU=",
+        "YmVsbA==",
+        "YmVsbGU=",
+        "YmV6ZWw=",
+        "YmlibGU=",
+        "YmlsZQ==",
+        "YmlsbA==",
+        "YmlvbWU=",
+        "YmxvYg==",
+        "Ymxvb20=",
+        "Ym9iYmxl",
+        "Ym9pbA==",
+        "Ym9sbA==",
+        "Ym9sbw==",
+        "Ym9tYg==",
+        "Ym9tYmU=",
+        "Ym9vYg==",
+        "Ym9vYm9v",
+        "Ym9vbQ==",
+        "Ym9vemU=",
+        "Ym96bw==",
+        "ZW1iZXp6bGU=",
+        "ZW1ibGVt",
+        "aW1iaWJl",
+        "aW1tb2JpbGU=",
+        "bGliZWw=",
+        "bGliZWxlZQ==",
+        "bGltYg==",
+        "bGltYm8=",
+        "bG9iZQ==",
+        "bG9ibw==",
+        "bW9iaWxl",
+        "b2JvZQ==",
+        "em9tYmll"
+      ],
+      "pangrams": [
+        "aW1tb2JpbGl6ZQ==",
+        "bW9iaWxpemU="
+      ]
+    },
     {
       "id": 23572,
       "printDate": "2026-12-07",
