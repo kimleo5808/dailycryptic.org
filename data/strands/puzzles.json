@@ -1,6 +1,25 @@
 {
-  "lastUpdated": "2026-12-07T17:26:55.536Z",
+  "lastUpdated": "2026-12-08T17:02:44.337Z",
   "puzzles": [
+    {
+      "id": 1214,
+      "printDate": "2026-12-08",
+      "status": "published",
+      "clue": "Working out the kinks",
+      "hint": "Think about what all these words have in common with the theme",
+      "theme": "UyBUIFIgRSBUIEMgSCBHIE8gQSBMIFM=",
+      "spangram": "U1RSRVRDSEdPQUxT",
+      "spangramDirection": "horizontal",
+      "spangramLetterCount": 12,
+      "themeWords": [
+        "QkVORFk=",
+        "RkxFWElCTEU=",
+        "RkxVSUQ=",
+        "TElNQkVS",
+        "UExJQU5U",
+        "U1VQUExF"
+      ]
+    },
     {
       "id": 1213,
       "printDate": "2026-12-07",
