@@ -1,6 +1,57 @@
 {
-  "lastUpdated": "2026-12-07T17:21:49.098Z",
+  "lastUpdated": "2026-12-08T16:58:01.612Z",
   "puzzles": [
+    {
+      "id": 1276,
+      "printDate": "2026-12-08",
+      "status": "published",
+      "groups": [
+        {
+          "color": "yellow",
+          "name": "RVhURU5EIFdJVEggRUZGT1JU",
+          "hint": "Look for what these four words have in common",
+          "words": [
+            "Q1JBTkU=",
+            "U1RSQUlO",
+            "UkVBQ0g=",
+            "U1RSRVRDSA=="
+          ]
+        },
+        {
+          "color": "green",
+          "name": "VEhJTkdTIFdJVEggTlVNQkVSRUQgQlVUVE9OUw==",
+          "hint": "Think about objects or actions that share a trait",
+          "words": [
+            "Q0FMQ1VMQVRPUg==",
+            "RUxFVkFUT1I=",
+            "VEVMRVBIT05F",
+            "QVRN"
+          ]
+        },
+        {
+          "color": "blue",
+          "name": "Q09GRkVFLU1BS0lORyBWRVJCUw==",
+          "hint": "Look for what these four words have in common",
+          "words": [
+            "R1JJTkQ=",
+            "TUVBU1VSRQ==",
+            "QlJFVw==",
+            "UE9VUg=="
+          ]
+        },
+        {
+          "color": "purple",
+          "name": "U1RBUlRJTkcgV0lUSCBUQUJMRVdBUkU=",
+          "hint": "Pay attention to the letters in each word",
+          "words": [
+            "Q1VQSUQ=",
+            "UExBVEVBVQ==",
+            "Rk9SS0xJRlQ=",
+            "U1BPT05FUklTTQ=="
+          ]
+        }
+      ]
+    },
     {
       "id": 1275,
       "printDate": "2026-12-07",
