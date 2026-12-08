@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-07T17:23:15.141Z",
+  "lastUpdated": "2026-12-08T16:58:51.932Z",
   "puzzles": [
+    {
+      "id": 1998,
+      "printDate": "2026-12-08",
+      "status": "published",
+      "solution": "c21va3k=",
+      "hint1": "This word starts with the most common starting letter in Wordle.",
+      "hint2": "The word starts with S and has 1 vowel.",
+      "hint3": "S _ O _ Y"
+    },
     {
       "id": 1997,
       "printDate": "2026-12-07",
