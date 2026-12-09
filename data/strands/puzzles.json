@@ -1,6 +1,24 @@
 {
-  "lastUpdated": "2026-12-08T17:02:44.337Z",
+  "lastUpdated": "2026-12-09T19:17:55.244Z",
   "puzzles": [
+    {
+      "id": 1218,
+      "printDate": "2026-12-09",
+      "status": "published",
+      "clue": "If you play your cards right ...",
+      "hint": "Think about what all these words have in common with the theme",
+      "theme": "TCBPIFMgVCBJIE4gVCBIIEUgUyBIIFUgRiBGIEwgRQ==",
+      "spangram": "TE9TVElOVEhFU0hVRkZMRQ==",
+      "spangramDirection": "vertical",
+      "spangramLetterCount": 16,
+      "themeWords": [
+        "Q1JJQkJBR0U=",
+        "RVVDSFJF",
+        "UlVNTVk=",
+        "U09MSVRBSVJF",
+        "U1BJVA=="
+      ]
+    },
     {
       "id": 1214,
       "printDate": "2026-12-08",
