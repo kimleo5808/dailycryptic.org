@@ -1,6 +1,18 @@
 {
-  "lastUpdated": "2026-12-08T19:46:03.524Z",
+  "lastUpdated": "2026-12-09T22:44:44.832Z",
   "puzzles": [
+    {
+      "id": 2927,
+      "printDate": "2026-12-09",
+      "status": "published",
+      "sides": [
+        "BOP",
+        "CMN",
+        "IUA",
+        "LTH"
+      ],
+      "solution": "WyJCSU9DSElQIiwiUExBVElOVU0iXQ=="
+    },
     {
       "id": 2926,
       "printDate": "2026-12-08",
