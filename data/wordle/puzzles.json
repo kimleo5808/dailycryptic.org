@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-08T16:58:51.932Z",
+  "lastUpdated": "2026-12-09T19:13:25.209Z",
   "puzzles": [
+    {
+      "id": 1999,
+      "printDate": "2026-12-09",
+      "status": "published",
+      "solution": "cXVpZXQ=",
+      "hint1": "This word is vowel-heavy — think about open, flowing sounds.",
+      "hint2": "The word starts with Q and has 3 vowels.",
+      "hint3": "Q _ I _ T"
+    },
     {
       "id": 1998,
       "printDate": "2026-12-08",
