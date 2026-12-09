@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T00:37:45.905Z",
+  "lastUpdated": "2026-12-09T23:23:45.450Z",
   "days": [
     {
       "date": "2026-08-12",
@@ -2254,7 +2254,7 @@
     {
       "date": "2026-12-09",
       "tango": {
-        "solution": "WyJNTVNTTVMiLCJNU1NNU00iLCJTU01NU00iLCJTTU1TTVMiLCJNTVNNU1MiLCJTU01TTU0iXQ==",
+        "solution": "WyJNTVNNU1MiLCJTU01NU00iLCJNTVNTTVMiLCJNU1NNU00iLCJTU01TTU0iLCJTTU1TTVMiXQ==",
         "hints": [
           "RmluZCBhIHJvdyBhbHJlYWR5IGhvbGRpbmcgdHdvIG9mIHRoZSBzYW1lIHN5bWJvbCBpbiBhIHJvdy4=",
           "RWFjaCByb3cgYW5kIGNvbHVtbiBuZWVkcyBhbiBlcXVhbCBjb3VudCBvZiBzdW5zIGFuZCBtb29ucy4=",
