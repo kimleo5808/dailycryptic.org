@@ -13,6 +13,7 @@ import { BASE_URL } from "@/config/site";
 import { Locale, LOCALES } from "@/i18n/routing";
 import { breadcrumbSchema, JsonLd } from "@/lib/jsonld";
 import { constructMetadata } from "@/lib/metadata";
+import { isWithinArchiveIndexWindow } from "@/lib/archive-index";
 import {
   getWordlePuzzleByDate,
   getRawWordlePuzzleByDate,
@@ -93,6 +94,8 @@ export async function generateMetadata({
       "wordle hints",
       "wordle answer",
     ],
+    noIndex: !isWithinArchiveIndexWindow(date),
+    follow: true,
     locale: locale as Locale,
     path: `/wordle-answer/${date}`,
     canonicalUrl: `/wordle-answer/${date}`,

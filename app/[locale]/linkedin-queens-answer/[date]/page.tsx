@@ -17,6 +17,7 @@ import {
   JsonLd,
 } from "@/lib/jsonld";
 import { constructMetadata } from "@/lib/metadata";
+import { isWithinArchiveIndexWindow } from "@/lib/archive-index";
 import {
   getAdjacentLinkedInDays,
   getAllLinkedInDates,
@@ -63,6 +64,7 @@ export async function generateMetadata({
       page: "LinkedInQueensAnswerDate",
       title: "LinkedIn Queens Answer Not Found",
       description: "This LinkedIn Queens puzzle was not found.",
+      noIndex: true,
       locale: locale as Locale,
       path: `/${META.slug}/${date}`,
       canonicalUrl: `/${META.slug}/${date}`,
@@ -84,6 +86,8 @@ export async function generateMetadata({
       `queens answer ${date}`,
       ...META.keywords,
     ],
+    noIndex: !isWithinArchiveIndexWindow(date),
+    follow: true,
     locale: locale as Locale,
     path: `/${META.slug}/${date}`,
     canonicalUrl: `/${META.slug}/${date}`,
@@ -91,7 +95,7 @@ export async function generateMetadata({
 }
 
 export async function generateStaticParams() {
-  const dates = await getAllLinkedInDates("queens");
+  const dates = (await getAllLinkedInDates("queens")).slice(0, 90);
   return LOCALES.flatMap((locale) => dates.map((date) => ({ locale, date })));
 }
 

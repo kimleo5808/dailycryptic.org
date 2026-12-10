@@ -17,6 +17,7 @@ import {
   JsonLd,
 } from "@/lib/jsonld";
 import { constructMetadata } from "@/lib/metadata";
+import { isWithinArchiveIndexWindow } from "@/lib/archive-index";
 import {
   getPipsPuzzleByDate,
   getAllPipsPuzzles,
@@ -79,6 +80,7 @@ export async function generateMetadata({
       page: "PipsAnswersDate",
       title: "Pips Answers Not Found",
       description: "This Pips puzzle was not found.",
+      noIndex: true,
       locale: locale as Locale,
       path: `/pips-answers/${date}`,
       canonicalUrl: `/pips-answers/${date}`,
@@ -101,6 +103,8 @@ export async function generateMetadata({
       "nyt pips solution",
       "pips hard solution",
     ],
+    noIndex: !isWithinArchiveIndexWindow(date),
+    follow: true,
     locale: locale as Locale,
     path: `/pips-answers/${date}`,
     canonicalUrl: `/pips-answers/${date}`,

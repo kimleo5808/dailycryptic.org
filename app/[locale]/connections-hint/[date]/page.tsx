@@ -17,6 +17,7 @@ import {
   JsonLd,
 } from "@/lib/jsonld";
 import { constructMetadata } from "@/lib/metadata";
+import { isWithinArchiveIndexWindow } from "@/lib/archive-index";
 import {
   getConnectionsPuzzleByDate,
   getAllConnectionsPuzzles,
@@ -94,6 +95,7 @@ export async function generateMetadata({
       page: "ConnectionsHintDate",
       title: "Connections Hint Not Found",
       description: "This Connections puzzle was not found.",
+      noIndex: true,
       locale: locale as Locale,
       path: `/connections-hint/${date}`,
       canonicalUrl: `/connections-hint/${date}`,
@@ -116,6 +118,8 @@ export async function generateMetadata({
       `connections #${puzzle.id}`,
       "nyt connections hints",
     ],
+    noIndex: !isWithinArchiveIndexWindow(date),
+    follow: true,
     locale: locale as Locale,
     path: `/connections-hint/${date}`,
     canonicalUrl: `/connections-hint/${date}`,

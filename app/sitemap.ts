@@ -7,6 +7,7 @@ import { getAllSpellingBeePuzzles } from '@/lib/spelling-bee-data'
 import { getAllPipsPuzzles } from '@/lib/pips-data'
 import { getAllLetterBoxedPuzzles } from '@/lib/letter-boxed-data'
 import { getAllWordlePuzzles } from '@/lib/wordle-data'
+import { isWithinArchiveIndexWindow } from '@/lib/archive-index'
 import { MODES, LETTERS, countFor } from '@/lib/word-lists-data'
 import { getAllLinkedInDates } from '@/lib/linkedin-data'
 import { STAT_LIST_SLUGS } from '@/lib/word-stat-lists'
@@ -127,59 +128,71 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.6,
   }))
 
-  // Connections hint pages
+  // Connections hint pages (rolling 90-day index window)
   const allConnections = await getAllConnectionsPuzzles()
-  const connectionsPages = allConnections.map(puzzle => ({
-    url: `${siteUrl}/connections-hint/${puzzle.printDate}`,
-    lastModified: new Date(puzzle.printDate),
-    changeFrequency: 'monthly' as ChangeFrequency,
-    priority: 0.6,
-  }))
+  const connectionsPages = allConnections
+    .filter(puzzle => isWithinArchiveIndexWindow(puzzle.printDate))
+    .map(puzzle => ({
+      url: `${siteUrl}/connections-hint/${puzzle.printDate}`,
+      lastModified: new Date(puzzle.printDate),
+      changeFrequency: 'monthly' as ChangeFrequency,
+      priority: 0.6,
+    }))
 
-  // Strands hint pages
+  // Strands hint pages (rolling 90-day index window)
   const allStrands = await getAllStrandsPuzzles()
-  const strandsPages = allStrands.map(puzzle => ({
-    url: `${siteUrl}/strands-hint/${puzzle.printDate}`,
-    lastModified: new Date(puzzle.printDate),
-    changeFrequency: 'monthly' as ChangeFrequency,
-    priority: 0.6,
-  }))
+  const strandsPages = allStrands
+    .filter(puzzle => isWithinArchiveIndexWindow(puzzle.printDate))
+    .map(puzzle => ({
+      url: `${siteUrl}/strands-hint/${puzzle.printDate}`,
+      lastModified: new Date(puzzle.printDate),
+      changeFrequency: 'monthly' as ChangeFrequency,
+      priority: 0.6,
+    }))
 
-  // Spelling Bee answer pages
+  // Spelling Bee answer pages (rolling 90-day index window)
   const allSpellingBee = await getAllSpellingBeePuzzles()
-  const spellingBeePages = allSpellingBee.map(puzzle => ({
-    url: `${siteUrl}/spelling-bee-answers/${puzzle.printDate}`,
-    lastModified: new Date(puzzle.printDate),
-    changeFrequency: 'monthly' as ChangeFrequency,
-    priority: 0.6,
-  }))
+  const spellingBeePages = allSpellingBee
+    .filter(puzzle => isWithinArchiveIndexWindow(puzzle.printDate))
+    .map(puzzle => ({
+      url: `${siteUrl}/spelling-bee-answers/${puzzle.printDate}`,
+      lastModified: new Date(puzzle.printDate),
+      changeFrequency: 'monthly' as ChangeFrequency,
+      priority: 0.6,
+    }))
 
-  // Pips answer pages
+  // Pips answer pages (rolling 90-day index window)
   const allPips = await getAllPipsPuzzles()
-  const pipsPages = allPips.map(puzzle => ({
-    url: `${siteUrl}/pips-answers/${puzzle.printDate}`,
-    lastModified: new Date(puzzle.printDate),
-    changeFrequency: 'monthly' as ChangeFrequency,
-    priority: 0.6,
-  }))
+  const pipsPages = allPips
+    .filter(puzzle => isWithinArchiveIndexWindow(puzzle.printDate))
+    .map(puzzle => ({
+      url: `${siteUrl}/pips-answers/${puzzle.printDate}`,
+      lastModified: new Date(puzzle.printDate),
+      changeFrequency: 'monthly' as ChangeFrequency,
+      priority: 0.6,
+    }))
 
-  // Letter Boxed answer pages
+  // Letter Boxed answer pages (rolling 90-day index window)
   const allLetterBoxed = await getAllLetterBoxedPuzzles()
-  const letterBoxedPages = allLetterBoxed.map(puzzle => ({
-    url: `${siteUrl}/letter-boxed-answers/${puzzle.printDate}`,
-    lastModified: new Date(puzzle.printDate),
-    changeFrequency: 'monthly' as ChangeFrequency,
-    priority: 0.6,
-  }))
+  const letterBoxedPages = allLetterBoxed
+    .filter(puzzle => isWithinArchiveIndexWindow(puzzle.printDate))
+    .map(puzzle => ({
+      url: `${siteUrl}/letter-boxed-answers/${puzzle.printDate}`,
+      lastModified: new Date(puzzle.printDate),
+      changeFrequency: 'monthly' as ChangeFrequency,
+      priority: 0.6,
+    }))
 
-  // Wordle answer pages
+  // Wordle answer pages (rolling 90-day index window)
   const allWordle = await getAllWordlePuzzles()
-  const wordlePages = allWordle.map(puzzle => ({
-    url: `${siteUrl}/wordle-answer/${puzzle.printDate}`,
-    lastModified: new Date(puzzle.printDate),
-    changeFrequency: 'monthly' as ChangeFrequency,
-    priority: 0.6,
-  }))
+  const wordlePages = allWordle
+    .filter(puzzle => isWithinArchiveIndexWindow(puzzle.printDate))
+    .map(puzzle => ({
+      url: `${siteUrl}/wordle-answer/${puzzle.printDate}`,
+      lastModified: new Date(puzzle.printDate),
+      changeFrequency: 'monthly' as ChangeFrequency,
+      priority: 0.6,
+    }))
 
   // Blog post pages
   const { posts } = await getPosts(DEFAULT_LOCALE)
@@ -218,11 +231,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.6,
   }))
 
-  // LinkedIn game archive pages (one per game per covered date)
+  // LinkedIn game archive pages (rolling 90-day index window)
   const linkedinArchivePages = (
     await Promise.all(
       LINKEDIN_GAMES.map(async game => {
-        const dates = await getAllLinkedInDates(game.key)
+        const dates = (await getAllLinkedInDates(game.key)).filter(date =>
+          isWithinArchiveIndexWindow(date)
+        )
         return dates.map(date => ({
           url: `${siteUrl}/${game.slug}/${date}`,
           lastModified: new Date(date),

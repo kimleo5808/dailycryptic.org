@@ -19,6 +19,7 @@ import {
   JsonLd,
 } from "@/lib/jsonld";
 import { constructMetadata } from "@/lib/metadata";
+import { isWithinArchiveIndexWindow } from "@/lib/archive-index";
 import {
   getStrandsPuzzleByDate,
   getRawStrandsPuzzleByDate,
@@ -82,6 +83,7 @@ export async function generateMetadata({
       page: "StrandsHintDate",
       title: "Strands Hint Not Found",
       description: "This Strands puzzle was not found.",
+      noIndex: true,
       locale: locale as Locale,
       path: `/strands-hint/${date}`,
       canonicalUrl: `/strands-hint/${date}`,
@@ -100,6 +102,8 @@ export async function generateMetadata({
       `strands #${puzzle.id}`,
       "nyt strands hints",
     ],
+    noIndex: !isWithinArchiveIndexWindow(date),
+    follow: true,
     locale: locale as Locale,
     path: `/strands-hint/${date}`,
     canonicalUrl: `/strands-hint/${date}`,

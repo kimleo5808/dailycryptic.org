@@ -16,6 +16,7 @@ import {
   JsonLd,
 } from "@/lib/jsonld";
 import { constructMetadata } from "@/lib/metadata";
+import { isWithinArchiveIndexWindow } from "@/lib/archive-index";
 import {
   getAdjacentLinkedInDays,
   getAllLinkedInDates,
@@ -43,6 +44,7 @@ export async function generateMetadata({
       page: "LinkedInTangoAnswerDate",
       title: "LinkedIn Tango Answer Not Found",
       description: "This LinkedIn Tango puzzle was not found.",
+      noIndex: true,
       locale: locale as Locale,
       path: `/${META.slug}/${date}`,
       canonicalUrl: `/${META.slug}/${date}`,
@@ -65,6 +67,8 @@ export async function generateMetadata({
       "linkedin tango solution",
       "tango puzzle answer",
     ],
+    noIndex: !isWithinArchiveIndexWindow(date),
+    follow: true,
     locale: locale as Locale,
     path: `/${META.slug}/${date}`,
     canonicalUrl: `/${META.slug}/${date}`,

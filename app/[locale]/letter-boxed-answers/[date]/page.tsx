@@ -17,6 +17,7 @@ import {
   JsonLd,
 } from "@/lib/jsonld";
 import { constructMetadata } from "@/lib/metadata";
+import { isWithinArchiveIndexWindow } from "@/lib/archive-index";
 import {
   getLetterBoxedPuzzleByDate,
   getAllLetterBoxedPuzzles,
@@ -80,6 +81,7 @@ export async function generateMetadata({
       page: "LetterBoxedAnswersDate",
       title: "Letter Boxed Answer Not Found",
       description: "This Letter Boxed puzzle was not found.",
+      noIndex: true,
       locale: locale as Locale,
       path: `/letter-boxed-answers/${date}`,
       canonicalUrl: `/letter-boxed-answers/${date}`,
@@ -102,6 +104,8 @@ export async function generateMetadata({
       "nyt letter boxed solution",
       "letter boxed two word solution",
     ],
+    noIndex: !isWithinArchiveIndexWindow(date),
+    follow: true,
     locale: locale as Locale,
     path: `/letter-boxed-answers/${date}`,
     canonicalUrl: `/letter-boxed-answers/${date}`,

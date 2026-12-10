@@ -20,6 +20,7 @@ import {
   JsonLd,
 } from "@/lib/jsonld";
 import { constructMetadata } from "@/lib/metadata";
+import { isWithinArchiveIndexWindow } from "@/lib/archive-index";
 import {
   getSpellingBeePuzzleByDate,
   getAllSpellingBeePuzzles,
@@ -82,6 +83,7 @@ export async function generateMetadata({
       page: "SpellingBeeAnswersDate",
       title: "Spelling Bee Answers Not Found",
       description: "This Spelling Bee puzzle was not found.",
+      noIndex: true,
       locale: locale as Locale,
       path: `/spelling-bee-answers/${date}`,
       canonicalUrl: `/spelling-bee-answers/${date}`,
@@ -104,6 +106,8 @@ export async function generateMetadata({
       "nyt spelling bee answers",
       "spelling bee pangram",
     ],
+    noIndex: !isWithinArchiveIndexWindow(date),
+    follow: true,
     locale: locale as Locale,
     path: `/spelling-bee-answers/${date}`,
     canonicalUrl: `/spelling-bee-answers/${date}`,

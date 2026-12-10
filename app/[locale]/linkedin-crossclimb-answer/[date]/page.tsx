@@ -15,6 +15,7 @@ import {
   JsonLd,
 } from "@/lib/jsonld";
 import { constructMetadata } from "@/lib/metadata";
+import { isWithinArchiveIndexWindow } from "@/lib/archive-index";
 import {
   getAdjacentLinkedInDays,
   getAllLinkedInDates,
@@ -41,6 +42,7 @@ export async function generateMetadata({
       page: "LinkedInCrossclimbDate",
       title: "Crossclimb Answer Not Found",
       description: "This LinkedIn Crossclimb puzzle was not found.",
+      noIndex: true,
       locale: locale as Locale,
       path: `/${META.slug}/${date}`,
       canonicalUrl: `/${META.slug}/${date}`,
@@ -63,6 +65,8 @@ export async function generateMetadata({
       "crossclimb ladder answer",
       "crossclimb clues today",
     ],
+    noIndex: !isWithinArchiveIndexWindow(date),
+    follow: true,
     locale: locale as Locale,
     path: `/${META.slug}/${date}`,
     canonicalUrl: `/${META.slug}/${date}`,
