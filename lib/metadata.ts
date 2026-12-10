@@ -13,6 +13,7 @@ type MetadataProps = {
   locale: Locale
   path?: string
   canonicalUrl?: string
+  esAlternatePath?: string
 }
 
 export async function constructMetadata({
@@ -25,6 +26,7 @@ export async function constructMetadata({
   locale,
   path,
   canonicalUrl,
+  esAlternatePath,
 }: MetadataProps): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: 'Home' })
 
@@ -64,6 +66,9 @@ export async function constructMetadata({
     return acc
   }, {} as Record<string, string>)
   alternateLanguages['x-default'] = `${siteConfig.url}${normalizedCanonicalPath}`
+  if (esAlternatePath) {
+    alternateLanguages['es'] = `${siteConfig.url}${esAlternatePath}`
+  }
 
   return {
     title: finalTitle,

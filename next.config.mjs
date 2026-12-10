@@ -202,13 +202,12 @@ const nextConfig = {
         permanent: true,
       },
 
-      // Locale aliases: Spanish routes to default English content
-      { source: "/es", destination: "/", permanent: true },
-      { source: "/es/hints", destination: "/minute-cryptic", permanent: true },
-      { source: "/es/answers", destination: "/minute-cryptic", permanent: true },
-      { source: "/es/archive", destination: "/minute-cryptic", permanent: true },
-      { source: "/es/archive/:date", destination: "/minute-cryptic/:date", permanent: true },
-      { source: "/es/faq", destination: "/minute-cryptic-faq", permanent: true },
+      // Legacy Spanish aliases -> native Spanish Críptico hub
+      { source: "/es/hints", destination: "/es/archivo", permanent: true },
+      { source: "/es/answers", destination: "/es/archivo", permanent: true },
+      { source: "/es/archive", destination: "/es/archivo", permanent: true },
+      { source: "/es/archive/:date", destination: "/es/archivo/:date", permanent: true },
+      { source: "/es/faq", destination: "/es/como-jugar", permanent: true },
       { source: "/es/about", destination: "/about", permanent: true },
       { source: "/es/contact", destination: "/contact", permanent: true },
       { source: "/es/privacy", destination: "/privacy-policy", permanent: true },
@@ -292,7 +291,7 @@ const nextConfig = {
         },
         {
           source:
-            "/:path((?!en(?:/|$)|api(?:/|$)|_next(?:/|$)|_vercel(?:/|$)|.*\\..*).*)",
+            "/:path((?!en(?:/|$)|es(?:/|$)|api(?:/|$)|_next(?:/|$)|_vercel(?:/|$)|.*\\..*).*)",
           destination: "/en/:path",
         },
       ],

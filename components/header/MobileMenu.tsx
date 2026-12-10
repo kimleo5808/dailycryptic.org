@@ -18,10 +18,20 @@ import {
 } from "@/config/nav";
 import { Link as I18nLink } from "@/i18n/routing";
 import { Menu } from "lucide-react";
+import Link from "next/link";
 
 export default function MobileMenu() {
   return (
-    <div className="flex items-center gap-1 md:hidden">
+    <div className="flex items-center gap-1.5 md:hidden">
+      <Link
+        href="/es"
+        hrefLang="es"
+        prefetch={false}
+        className="rounded-md border border-slate-700 px-2 py-1 text-xs font-semibold text-slate-200 hover:bg-slate-800 hover:text-white"
+        title="Críptico del Día en Español"
+      >
+        ES
+      </Link>
       <ThemeToggle />
       <DropdownMenu>
         <DropdownMenuTrigger className="p-2 text-slate-300 hover:text-white">

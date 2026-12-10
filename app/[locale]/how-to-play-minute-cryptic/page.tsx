@@ -165,6 +165,7 @@ export async function generateMetadata({
     locale: locale as Locale,
     path: `/how-to-play-minute-cryptic`,
     canonicalUrl: `/how-to-play-minute-cryptic`,
+    esAlternatePath: `/es/como-jugar`,
   });
 }
 

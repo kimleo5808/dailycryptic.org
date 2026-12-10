@@ -40,6 +40,7 @@ export async function generateMetadata({
     locale: locale as Locale,
     path: `/`,
     canonicalUrl: `/`,
+    esAlternatePath: `/es`,
   });
 }
 

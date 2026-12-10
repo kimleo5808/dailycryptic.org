@@ -1,5 +1,6 @@
 import { siteConfig } from '@/config/site'
 import { getAllMinuteCryptics } from '@/lib/minute-cryptic-data'
+import { getAllCripticoEs } from '@/lib/criptico-es-data'
 import { getAllConnectionsPuzzles } from '@/lib/connections-data'
 import { getAllStrandsPuzzles } from '@/lib/strands-data'
 import { getAllSpellingBeePuzzles } from '@/lib/spelling-bee-data'
@@ -232,8 +233,46 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     )
   ).flat()
 
+  // Spanish Críptico vertical hub (native Spanish routes)
+  const spanishHubPages: MetadataRoute.Sitemap = [
+    {
+      url: `${siteUrl}/es`,
+      lastModified: new Date(),
+      changeFrequency: 'daily',
+      priority: 0.95,
+    },
+    {
+      url: `${siteUrl}/es/ilimitado`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly',
+      priority: 0.9,
+    },
+    {
+      url: `${siteUrl}/es/archivo`,
+      lastModified: new Date(),
+      changeFrequency: 'daily',
+      priority: 0.85,
+    },
+    {
+      url: `${siteUrl}/es/como-jugar`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+  ]
+
+  const allCripticoEs = await getAllCripticoEs()
+  const spanishArchivePages: MetadataRoute.Sitemap = allCripticoEs.map(puzzle => ({
+    url: `${siteUrl}/es/archivo/${puzzle.printDate}`,
+    lastModified: new Date(puzzle.printDate),
+    changeFrequency: 'monthly',
+    priority: 0.6,
+  }))
+
   return [
     ...pages,
+    ...spanishHubPages,
+    ...spanishArchivePages,
     ...wordListPages,
     ...statListPages,
     ...linkedinArchivePages,

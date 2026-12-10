@@ -46,5 +46,8 @@ jobs:
       - name: Validate minute cryptic data
         run: pnpm run validate:minute-cryptic
 
+      - name: Validate Spanish cryptic data
+        run: pnpm run validate:criptico-es
+
       - name: Build and deploy with OpenNext
         run: pnpm run deploy

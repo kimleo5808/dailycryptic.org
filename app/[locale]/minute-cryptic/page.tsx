@@ -86,6 +86,7 @@ export async function generateMetadata({
     locale: locale as Locale,
     path: `/minute-cryptic`,
     canonicalUrl: `/minute-cryptic`,
+    esAlternatePath: `/es/archivo`,
   });
 }
 

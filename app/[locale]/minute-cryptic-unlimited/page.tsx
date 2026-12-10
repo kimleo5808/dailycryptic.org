@@ -72,6 +72,7 @@ export async function generateMetadata({
     ],
     locale: locale as Locale,
     path: "/minute-cryptic-unlimited",
+    esAlternatePath: "/es/ilimitado",
   });
 }
 

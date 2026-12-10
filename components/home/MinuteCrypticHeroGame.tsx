@@ -10,18 +10,38 @@ type MinuteCrypticHeroGameProps = {
   dateLabel: string;
   printDate?: string;
   hints: [string, string, string, string];
+  locale?: "en" | "es";
 };
 
 type FeedbackState = "idle" | "correct" | "incorrect";
 
-const KEY_ROWS = [
+const KEY_ROWS_EN = [
   ["Q", "W", "E", "R", "T", "Y", "U", "I", "O", "P"],
   ["A", "S", "D", "F", "G", "H", "J", "K", "L"],
   ["Z", "X", "C", "V", "B", "N", "M"],
 ];
 
-function normalizeAnswer(value: string) {
-  return value.toUpperCase().replace(/[^A-Z]/g, "");
+const KEY_ROWS_ES = [
+  ["Q", "W", "E", "R", "T", "Y", "U", "I", "O", "P"],
+  ["A", "S", "D", "F", "G", "H", "J", "K", "L", "Ñ"],
+  ["Z", "X", "C", "V", "B", "N", "M"],
+];
+
+function normalizeAnswer(value: string, locale: "en" | "es" = "en") {
+  const upper = value
+    .toUpperCase()
+    .replace(/[ÁÀÄÂ]/g, "A")
+    .replace(/[ÉÈËÊ]/g, "E")
+    .replace(/[ÍÌÏÎ]/g, "I")
+    .replace(/[ÓÒÖÔ]/g, "O")
+    .replace(/[ÚÙÜÛ]/g, "U");
+  return locale === "es"
+    ? upper.replace(/[^A-ZÑ]/g, "")
+    : upper.replace(/[^A-Z]/g, "");
+}
+
+function isValidKeyChar(char: string, locale: "en" | "es") {
+  return locale === "es" ? /^[A-ZÑ]$/.test(char) : /^[A-Z]$/.test(char);
 }
 
 export default function MinuteCrypticHeroGame({
@@ -30,13 +50,17 @@ export default function MinuteCrypticHeroGame({
   dateLabel,
   printDate,
   hints,
+  locale = "en",
 }: MinuteCrypticHeroGameProps) {
-  const expected = useMemo(() => normalizeAnswer(answer), [answer]);
+  const isEs = locale === "es";
+  const keyRows = isEs ? KEY_ROWS_ES : KEY_ROWS_EN;
+  const expected = useMemo(() => normalizeAnswer(answer, locale), [answer, locale]);
   const expectedLength = expected.length;
   const displayDate = useMemo(() => {
+    if (isEs) return dateLabel;
     const parsed = dayjs(printDate || dateLabel);
     return parsed.isValid() ? parsed.format("D MMMM YYYY") : dateLabel;
-  }, [printDate, dateLabel]);
+  }, [printDate, dateLabel, isEs]);
   const maxHintLevel = hints.filter(Boolean).length;
 
   const [guess, setGuess] = useState("");
@@ -75,14 +99,15 @@ export default function MinuteCrypticHeroGame({
   const handleInput = useCallback(
     (char: string) => {
       if (solved) return;
-      if (!/^[A-Z]$/.test(char)) return;
+      const normalized = normalizeAnswer(char, locale);
+      if (normalized.length !== 1 || !isValidKeyChar(normalized, locale)) return;
       if (guess.length >= expectedLength) return;
 
-      setGuess((prev) => prev + char);
+      setGuess((prev) => prev + normalized);
       setFeedback("idle");
       setMessage("");
     },
-    [guess.length, expectedLength, solved]
+    [guess.length, expectedLength, solved, locale]
   );
 
   const handleDelete = useCallback(() => {
@@ -96,7 +121,11 @@ export default function MinuteCrypticHeroGame({
     if (solved) return;
 
     if (guess.length !== expectedLength) {
-      triggerIncorrectFeedback(`Answer should be ${expectedLength} letters.`);
+      triggerIncorrectFeedback(
+        isEs
+          ? `La respuesta debe tener ${expectedLength} letras.`
+          : `Answer should be ${expectedLength} letters.`
+      );
       return;
     }
 
@@ -104,16 +133,21 @@ export default function MinuteCrypticHeroGame({
       clearFeedbackTimer();
       setFeedback("correct");
       setSolved(true);
-      setMessage("Correct.");
+      setMessage(isEs ? "¡Correcto!" : "Correct.");
       return;
     }
 
-    triggerIncorrectFeedback("Not quite. Check definition and wordplay.");
+    triggerIncorrectFeedback(
+      isEs
+        ? "Aún no. Revisa la definición y el juego de palabras."
+        : "Not quite. Check definition and wordplay."
+    );
   }, [
     clearFeedbackTimer,
     expected,
     expectedLength,
     guess,
+    isEs,
     solved,
     triggerIncorrectFeedback,
   ]);
@@ -127,6 +161,7 @@ export default function MinuteCrypticHeroGame({
 
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
+      if (event.metaKey || event.ctrlKey || event.altKey) return;
       if (event.key === "Backspace") {
         handleDelete();
         return;
@@ -137,14 +172,17 @@ export default function MinuteCrypticHeroGame({
         return;
       }
 
-      if (/^[a-zA-Z]$/.test(event.key)) {
-        handleInput(event.key.toUpperCase());
+      if (event.key.length === 1) {
+        const normalized = normalizeAnswer(event.key, locale);
+        if (normalized.length === 1 && isValidKeyChar(normalized, locale)) {
+          handleInput(normalized);
+        }
       }
     };
 
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, [handleCheck, handleDelete, handleInput]);
+  }, [handleCheck, handleDelete, handleInput, locale]);
 
   const currentHint = revealedHintLevel > 0 ? hints[revealedHintLevel - 1] : "";
   const stepCount = maxHintLevel + 1;
@@ -220,7 +258,9 @@ export default function MinuteCrypticHeroGame({
             ))}
           </div>
           <p className="mt-2 text-xs font-semibold italic text-slate-700/65">
-            par {currentStep} of {stepCount}
+            {isEs
+              ? `paso ${currentStep} de ${stepCount}`
+              : `par ${currentStep} of ${stepCount}`}
           </p>
 
           <div className="mt-5 flex flex-wrap items-center justify-center gap-4">
@@ -231,7 +271,7 @@ export default function MinuteCrypticHeroGame({
               className="inline-flex h-12 min-w-[128px] items-center justify-center gap-2 rounded-full border-2 border-slate-900 bg-amber-400 px-6 text-base font-bold text-slate-900 shadow-[3px_3px_0_0_rgba(15,23,42,0.35)] transition-all hover:translate-y-[1px] hover:shadow-[2px_2px_0_0_rgba(15,23,42,0.35)] disabled:cursor-not-allowed disabled:opacity-55"
             >
               <HelpCircle className="h-4 w-4" />
-              hints
+              {isEs ? "pistas" : "hints"}
             </button>
             <button
               type="button"
@@ -240,7 +280,7 @@ export default function MinuteCrypticHeroGame({
               className="inline-flex h-12 min-w-[128px] items-center justify-center gap-2 rounded-full border-2 border-slate-900 bg-sky-500 px-6 text-base font-bold text-white shadow-[3px_3px_0_0_rgba(15,23,42,0.35)] transition-all hover:translate-y-[1px] hover:shadow-[2px_2px_0_0_rgba(15,23,42,0.35)] disabled:cursor-not-allowed disabled:opacity-55"
             >
               <Check className="h-4 w-4" />
-              check
+              {isEs ? "comprobar" : "check"}
             </button>
           </div>
 
@@ -256,12 +296,14 @@ export default function MinuteCrypticHeroGame({
             {currentHint ? (
               <>
                 <p className="font-semibold text-slate-900">
-                  Hint {revealedHintLevel}
+                  {isEs ? `Pista ${revealedHintLevel}` : `Hint ${revealedHintLevel}`}
                 </p>
                 <p className="mt-1">{currentHint}</p>
               </>
             ) : (
-              <p className="text-slate-500">Hint will appear here.</p>
+              <p className="text-slate-500">
+                {isEs ? "La pista aparecerá aquí." : "Hint will appear here."}
+              </p>
             )}
           </div>
         </div>
@@ -269,7 +311,7 @@ export default function MinuteCrypticHeroGame({
         <div className="mt-5 pb-1">
           <div className="mx-auto w-full max-w-[520px] select-none rounded-2xl bg-white/15 p-2.5">
             <div className="space-y-2">
-              {KEY_ROWS.map((row, rowIndex) => (
+              {keyRows.map((row, rowIndex) => (
                 <div key={rowIndex} className="flex justify-center gap-1.5">
                   {row.map((key) => (
                     <button
@@ -287,7 +329,7 @@ export default function MinuteCrypticHeroGame({
                       type="button"
                       onClick={handleDelete}
                       disabled={solved}
-                      aria-label="Delete one letter"
+                      aria-label={isEs ? "Borrar una letra" : "Delete one letter"}
                       className="inline-flex h-11 w-10 items-center justify-center rounded-md border border-slate-300 bg-slate-100 text-slate-700 transition active:scale-[0.97] disabled:cursor-not-allowed disabled:opacity-50 sm:w-12 md:w-14"
                     >
                       <Delete className="h-5 w-5" />

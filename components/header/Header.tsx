@@ -5,6 +5,7 @@ import { NAV_CTA } from "@/config/nav";
 import { siteConfig } from "@/config/site";
 import { Link as I18nLink } from "@/i18n/routing";
 import Image from "next/image";
+import Link from "next/link";
 
 const Header = () => {
   return (
@@ -37,8 +38,17 @@ const Header = () => {
         {/* Spacer */}
         <div className="flex-1" />
 
-        {/* Desktop: CTA + ThemeToggle */}
+        {/* Desktop: ES switch + CTA + ThemeToggle */}
         <div className="hidden items-center gap-3 md:flex">
+          <Link
+            href="/es"
+            hrefLang="es"
+            prefetch={false}
+            className="rounded-md border border-slate-700 px-2.5 py-1.5 text-xs font-semibold text-slate-200 transition hover:border-slate-500 hover:bg-slate-800 hover:text-white"
+            title="Críptico del Día en Español"
+          >
+            ES
+          </Link>
           <I18nLink
             href={NAV_CTA.href}
             prefetch={true}

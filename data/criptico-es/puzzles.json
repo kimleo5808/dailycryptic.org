@@ -1,0 +1,1535 @@
+{
+  "lastUpdated": "2026-12-10T10:40:11.917Z",
+  "puzzles": [
+    {
+      "id": 1,
+      "printDate": "2026-10-27",
+      "publishDate": "2026-10-27",
+      "status": "published",
+      "clue": "Cereal mezclado en un grito (5)",
+      "answer": "VFJJR08=",
+      "clueType": "anagram",
+      "difficulty": "easy",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXN0w6EgYWwgcHJpbmNpcGlvOiDCq0NlcmVhbMK7Lg==",
+        "RXMgdW4gYW5hZ3JhbWEgc2XDsWFsYWRvIHBvciDCq21lemNsYWRvwrsu",
+        "UmVvcmRlbmEgbGFzIDUgbGV0cmFzIGRlIMKrZ3JpdG/Cuy4=",
+        "RW1waWV6YSBwb3IgVCB5IHNpcnZlIHBhcmEgaGFjZXIgaGFyaW5hLg=="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrQ2VyZWFswrsgKFRSSUdPKS4gQW5hZ3JhbWEgKMKrbWV6Y2xhZG/CuykgZGUgR1JJVE8g4oaSIFRSSUdPLg=="
+    },
+    {
+      "id": 2,
+      "printDate": "2026-10-28",
+      "publishDate": "2026-10-28",
+      "status": "published",
+      "clue": "Mueble oculto donde se come sal (4)",
+      "answer": "TUVTQQ==",
+      "clueType": "hidden-word",
+      "difficulty": "easy",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtNdWVibGXCuy4=",
+        "wqtPY3VsdG/CuyBpbmRpY2EgcXVlIGxhIHJlc3B1ZXN0YSBlc3TDoSBlc2NvbmRpZGEgZW50cmUgbGFzIHBhbGFicmFzIGRlIGxhIHBpc3RhLg==",
+        "TWlyYSBsYXMgbGV0cmFzIHNlZ3VpZGFzIGVuIMKrY29NRSBTQWzCuy4=",
+        "RW1waWV6YSBwb3IgTSB5IHNlIHJvZGVhIGRlIHNpbGxhcy4="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrTXVlYmxlwrsgKE1FU0EpLiBQYWxhYnJhIG9jdWx0YSBlbiDCq2NvW01FIFNBXWzCuyDihpIgTUVTQS4="
+    },
+    {
+      "id": 3,
+      "printDate": "2026-10-29",
+      "publishDate": "2026-10-29",
+      "status": "published",
+      "clue": "Asiento del parque o entidad financiera (5)",
+      "answer": "QkFOQ08=",
+      "clueType": "double-definition",
+      "difficulty": "easy",
+      "hintLevels": [
+        "RXN0YSBwaXN0YSB0aWVuZSBkb3MgZGVmaW5pY2lvbmVzIGRpcmVjdGFzIGRlIGxhIG1pc21hIHBhbGFicmEu",
+        "UHJpbWVyYSBkZWZpbmljacOzbjogYXNpZW50byBww7pibGljbyBlbiB1bmEgcGxhemEgbyBwYXJxdWUu",
+        "U2VndW5kYSBkZWZpbmljacOzbjogbHVnYXIgZG9uZGUgc2UgZ3VhcmRhIGRpbmVyby4=",
+        "RW1waWV6YSBwb3IgQiB5IHRpZW5lIGNpbmNvIGxldHJhcy4="
+      ],
+      "explanation": "RG9ibGUgZGVmaW5pY2nDs246IHVuIEJBTkNPIGVzIHRhbnRvIHVuIGFzaWVudG8gZGUgcGFycXVlIGNvbW8gdW5hIGVudGlkYWQgZmluYW5jaWVyYS4="
+    },
+    {
+      "id": 4,
+      "printDate": "2026-10-30",
+      "publishDate": "2026-10-30",
+      "status": "published",
+      "clue": "Cariño profundo cuando Roma da la vuelta (4)",
+      "answer": "QU1PUg==",
+      "clueType": "reversal",
+      "difficulty": "easy",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtDYXJpw7FvIHByb2Z1bmRvwrsu",
+        "wqtEYSBsYSB2dWVsdGHCuyBpbmRpY2EgdW5hIGludmVyc2nDs24gKGxlZXIgYWwgcmV2w6lzKS4=",
+        "TGVlIMKrUm9tYcK7IGRlIGRlcmVjaGEgYSBpenF1aWVyZGEu",
+        "RW1waWV6YSBwb3IgQSB5IGVzIGVsIHNlbnRpbWllbnRvIG9wdWVzdG8gYWwgb2Rpby4="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrQ2FyacOxbyBwcm9mdW5kb8K7IChBTU9SKS4gSW52ZXJzacOzbiAowqtkYSBsYSB2dWVsdGHCuykgZGUgUk9NQSDihpIgQU1PUi4="
+    },
+    {
+      "id": 5,
+      "printDate": "2026-10-31",
+      "publishDate": "2026-10-31",
+      "status": "published",
+      "clue": "Compañero fiel en iniciales: algunas mañanas inspiran grandes obras (5)",
+      "answer": "QU1JR08=",
+      "clueType": "charade",
+      "difficulty": "easy",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtDb21wYcOxZXJvIGZpZWzCuy4=",
+        "wqtJbmljaWFsZXPCuyBpbmRpY2EgdG9tYXIgbGEgcHJpbWVyYSBsZXRyYSBkZSBjYWRhIHBhbGFicmEgc2lndWllbnRlLg==",
+        "VG9tYSBsYSBwcmltZXJhIGxldHJhIGRlIMKrQWxndW5hcyBNYcOxYW5hcyBJbnNwaXJhbiBHcmFuZGVzIE9icmFzwrsu",
+        "RW1waWV6YSBwb3IgQSB5IGVzIGFsZ3VpZW4gY2VyY2FubyBkZSBjb25maWFuemEu"
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrQ29tcGHDsWVybyBmaWVswrsgKEFNSUdPKS4gSW5pY2lhbGVzIGRlIEFsZ3VuYXMgTWHDsWFuYXMgSW5zcGlyYW4gR3JhbmRlcyBPYnJhcyDihpIgQS1NLUktRy1PLg=="
+    },
+    {
+      "id": 6,
+      "printDate": "2026-11-01",
+      "publishDate": "2026-11-01",
+      "status": "published",
+      "clue": "Fruta de un ramo revuelto (4)",
+      "answer": "TU9SQQ==",
+      "clueType": "anagram",
+      "difficulty": "easy",
+      "hintLevels": [
+        "QnVzY2EgdW5hIGZydXRhIGRlIGN1YXRybyBsZXRyYXMu",
+        "wqtSZXZ1ZWx0b8K7IGluZGljYSB1biBhbmFncmFtYS4=",
+        "UmVvcmRlbmEgbGFzIGxldHJhcyBkZSDCq3JhbW/Cuy4=",
+        "RW1waWV6YSBwb3IgTSB5IGVzIHVuIGZydXRvIGRlbCBib3NxdWUu"
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrRnJ1dGHCuyAoTU9SQSkuIEFuYWdyYW1hICjCq3JldnVlbHRvwrspIGRlIFJBTU8g4oaSIE1PUkEu"
+    },
+    {
+      "id": 7,
+      "printDate": "2026-11-02",
+      "publishDate": "2026-11-02",
+      "status": "published",
+      "clue": "Ferrocarril que cruza entre nubes (4)",
+      "answer": "VFJFTg==",
+      "clueType": "hidden-word",
+      "difficulty": "easy",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtGZXJyb2NhcnJpbMK7Lg==",
+        "RXMgdW5hIHBhbGFicmEgb2N1bHRhIGRlbnRybyBkZSBsYSBwcm9waWEgZnJhc2Uu",
+        "RsOtamF0ZSBlbiBsYXMgbGV0cmFzIHNlZ3VpZGFzIGRlIMKrZW5UUkUgTnViZXPCuy4=",
+        "RW1waWV6YSBwb3IgVCB5IGNpcmN1bGEgc29icmUgcmllbGVzLg=="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrRmVycm9jYXJyaWzCuyAoVFJFTikuIFBhbGFicmEgb2N1bHRhIGVuIMKrZW5bVFJFIE5ddWJlc8K7IOKGkiBUUkVOLg=="
+    },
+    {
+      "id": 8,
+      "printDate": "2026-11-03",
+      "publishDate": "2026-11-03",
+      "status": "published",
+      "clue": "Fuego vivo y animal andino (5)",
+      "answer": "TExBTUE=",
+      "clueType": "double-definition",
+      "difficulty": "easy",
+      "hintLevels": [
+        "U2UgdHJhdGEgZGUgdW5hIGRvYmxlIGRlZmluaWNpw7NuLg==",
+        "UHJpbWVyYSBwaXN0YTogbGVuZ3VhIGRlIGZ1ZWdvLg==",
+        "U2VndW5kYSBwaXN0YTogY2Ftw6lsaWRvIHTDrXBpY28gZGUgbG9zIEFuZGVzLg==",
+        "RW1waWV6YSBwb3IgTCAoZG9ibGUgTCku"
+      ],
+      "explanation": "RG9ibGUgZGVmaW5pY2nDs246IExMQU1BIGRlc2lnbmEgdW5hIGxlbmd1YSBkZSBmdWVnbyB5IHRhbWJpw6luIGFsIGFuaW1hbCBhbmRpbm8u"
+    },
+    {
+      "id": 9,
+      "printDate": "2026-11-04",
+      "publishDate": "2026-11-04",
+      "status": "published",
+      "clue": "Ser vivo visto en una lámina al revés (6)",
+      "answer": "QU5JTUFM",
+      "clueType": "reversal",
+      "difficulty": "medium",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtTZXIgdml2b8K7Lg==",
+        "wqtBbCByZXbDqXPCuyBzZcOxYWxhIHVuYSBpbnZlcnNpw7NuIGNvbXBsZXRhIGRlIGxldHJhcy4=",
+        "RXNjcmliZSDCq2zDoW1pbmHCuyBlbXBlemFuZG8gcG9yIGxhIMO6bHRpbWEgbGV0cmEu",
+        "RW1waWV6YSBwb3IgQSB5IGNvbXByZW5kZSBmYXVuYSBkZSB0b2RvIHRpcG8u"
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrU2VyIHZpdm/CuyAoQU5JTUFMKS4gSW52ZXJzacOzbiAowqthbCByZXbDqXPCuykgZGUgTMOBTUlOQSDihpIgQU5JTUFMLg=="
+    },
+    {
+      "id": 10,
+      "printDate": "2026-11-05",
+      "publishDate": "2026-11-05",
+      "status": "published",
+      "clue": "Volumen impreso con iniciales: lecturas inteligentes brindan riqueza oculta (5)",
+      "answer": "TElCUk8=",
+      "clueType": "charade",
+      "difficulty": "easy",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtWb2x1bWVuIGltcHJlc2/Cuy4=",
+        "wqtJbmljaWFsZXPCuyBzZcOxYWxhIHVuIGFjcsOzc3RpY28u",
+        "SnVudGEgbGEgcHJpbWVyYSBsZXRyYSBkZSDCq0xlY3R1cmFzIEludGVsaWdlbnRlcyBCcmluZGFuIFJpcXVlemEgT2N1bHRhwrsu",
+        "RW1waWV6YSBwb3IgTCB5IHNlIGxlZSBlbiBiaWJsaW90ZWNhcy4="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrVm9sdW1lbiBpbXByZXNvwrsgKExJQlJPKS4gSW5pY2lhbGVzIGRlIExlY3R1cmFzIEludGVsaWdlbnRlcyBCcmluZGFuIFJpcXVlemEgT2N1bHRhIOKGkiBMLUktQi1SLU8u"
+    },
+    {
+      "id": 11,
+      "printDate": "2026-11-06",
+      "publishDate": "2026-11-06",
+      "status": "published",
+      "clue": "Flor hecha con aros desordenados (4)",
+      "answer": "Uk9TQQ==",
+      "clueType": "anagram",
+      "difficulty": "easy",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtGbG9ywrsu",
+        "wqtEZXNvcmRlbmFkb3PCuyBpbmRpY2EgdW4gYW5hZ3JhbWEu",
+        "UmVvcmRlbmEgbGFzIGxldHJhcyBkZSDCq2Fyb3PCuy4=",
+        "RW1waWV6YSBwb3IgUiB5IHN1ZWxlIHRlbmVyIGVzcGluYXMu"
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrRmxvcsK7IChST1NBKS4gQW5hZ3JhbWEgKMKrZGVzb3JkZW5hZG9zwrspIGRlIEFST1Mg4oaSIFJPU0Eu"
+    },
+    {
+      "id": 12,
+      "printDate": "2026-11-07",
+      "publishDate": "2026-11-07",
+      "status": "published",
+      "clue": "Vivienda escondida: nunca sabes dónde (4)",
+      "answer": "Q0FTQQ==",
+      "clueType": "hidden-word",
+      "difficulty": "easy",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtWaXZpZW5kYcK7Lg==",
+        "wqtFc2NvbmRpZGHCuyBpbmRpY2EgdW5hIHBhbGFicmEgb2N1bHRhIGVuIGxhIHBpc3RhLg==",
+        "QnVzY2EgY3VhdHJvIGxldHJhcyBzZWd1aWRhcyBkZW50cm8gZGUgwqtudW5DQSBTQWJlc8K7Lg==",
+        "RW1waWV6YSBwb3IgQyB5IGVzIHNpbsOzbmltbyBkZSBob2dhci4="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrVml2aWVuZGHCuyAoQ0FTQSkuIFBhbGFicmEgb2N1bHRhIGVuIMKrbnVuW0NBIFNBXWJlc8K7IOKGkiBDQVNBLg=="
+    },
+    {
+      "id": 13,
+      "printDate": "2026-11-08",
+      "publishDate": "2026-11-08",
+      "status": "published",
+      "clue": "Juguete infantil y articulación del brazo (6)",
+      "answer": "TVXDkUVDQQ==",
+      "clueType": "double-definition",
+      "difficulty": "medium",
+      "hintLevels": [
+        "RXMgdW5hIGRvYmxlIGRlZmluaWNpw7NuIGNvbiB1bmEgbGV0cmEgbXV5IGVzcGHDsW9sYS4=",
+        "UHJpbWVyYSBkZWZpbmljacOzbjogZmlndXJhIGNvbiBsYSBxdWUganVlZ2FuIGxvcyBuacOxb3Mu",
+        "U2VndW5kYSBkZWZpbmljacOzbjogdW5pw7NuIGVudHJlIGxhIG1hbm8geSBlbCBhbnRlYnJhem8u",
+        "RW1waWV6YSBwb3IgTSBlIGluY2x1eWUgbGEgbGV0cmEgw5Eu"
+      ],
+      "explanation": "RG9ibGUgZGVmaW5pY2nDs246IE1Vw5FFQ0EgZXMgdW4ganVndWV0ZSBpbmZhbnRpbCB5IHRhbWJpw6luIGxhIGFydGljdWxhY2nDs24gcXVlIHVuZSBsYSBtYW5vIGNvbiBlbCBicmF6by4="
+    },
+    {
+      "id": 14,
+      "printDate": "2026-11-09",
+      "publishDate": "2026-11-09",
+      "status": "published",
+      "clue": "Grano blanco que aparece si zorra retrocede (5)",
+      "answer": "QVJST1o=",
+      "clueType": "reversal",
+      "difficulty": "easy",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtHcmFubyBibGFuY2/Cuy4=",
+        "wqtSZXRyb2NlZGXCuyBpbmRpY2EgbGVlciB1bmEgcGFsYWJyYSBhbCByZXbDqXMu",
+        "SW52aWVydGUgbGFzIGxldHJhcyBkZSDCq3pvcnJhwrsu",
+        "RW1waWV6YSBwb3IgQSB5IGVzIGJhc2UgZGUgbGEgcGFlbGxhIHkgZWwgc3VzaGku"
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrR3Jhbm8gYmxhbmNvwrsgKEFSUk9aKS4gSW52ZXJzacOzbiAowqtyZXRyb2NlZGXCuykgZGUgWk9SUkEg4oaSIEFSUk9aLg=="
+    },
+    {
+      "id": 15,
+      "printDate": "2026-11-10",
+      "publishDate": "2026-11-10",
+      "status": "published",
+      "clue": "Calor ardiente por principios: flamas unidas encienden grandes ollas (5)",
+      "answer": "RlVFR08=",
+      "clueType": "charade",
+      "difficulty": "medium",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtDYWxvciBhcmRpZW50ZcK7Lg==",
+        "wqtQcmluY2lwaW9zwrsgaW5kaWNhIHRvbWFyIGxhIGxldHJhIGluaWNpYWwgZGUgY2FkYSBwYWxhYnJhLg==",
+        "RXh0cmFlIGxhIHByaW1lcmEgbGV0cmEgZGUgwqtGbGFtYXMgVW5pZGFzIEVuY2llbmRlbiBHcmFuZGVzIE9sbGFzwrsu",
+        "RW1waWV6YSBwb3IgRiB5IHByb2R1Y2UgbGxhbWFzIHkgYnJhc2FzLg=="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrQ2Fsb3IgYXJkaWVudGXCuyAoRlVFR08pLiBQcmluY2lwaW9zIGRlIEZsYW1hcyBVbmlkYXMgRW5jaWVuZGVuIEdyYW5kZXMgT2xsYXMg4oaSIEYtVS1FLUctTy4="
+    },
+    {
+      "id": 16,
+      "printDate": "2026-11-11",
+      "publishDate": "2026-11-11",
+      "status": "published",
+      "clue": "Cofre antiguo en una cara alterada (4)",
+      "answer": "QVJDQQ==",
+      "clueType": "anagram",
+      "difficulty": "easy",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtDb2ZyZSBhbnRpZ3Vvwrsu",
+        "wqtBbHRlcmFkYcK7IGluZGljYSB1biBhbmFncmFtYS4=",
+        "UmVvcmRlbmEgbGFzIGN1YXRybyBsZXRyYXMgZGUgwqtjYXJhwrsu",
+        "RW1waWV6YSBwb3IgQSwgY29tbyBsYSBkZSBOb8OpLg=="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrQ29mcmUgYW50aWd1b8K7IChBUkNBKS4gQW5hZ3JhbWEgKMKrYWx0ZXJhZGHCuykgZGUgQ0FSQSDihpIgQVJDQS4="
+    },
+    {
+      "id": 17,
+      "printDate": "2026-11-12",
+      "publishDate": "2026-11-12",
+      "status": "published",
+      "clue": "Anfibio que aparece para nada (4)",
+      "answer": "UkFOQQ==",
+      "clueType": "hidden-word",
+      "difficulty": "easy",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtBbmZpYmlvwrsu",
+        "TGEgcmVzcHVlc3RhIGVzdMOhIGVzY29uZGlkYSBkZSBmb3JtYSBjb250aW51YSBlbiBsYSBmcmFzZS4=",
+        "TWlyYSBlbnRyZSDCq3BhUkEgTkFkYcK7Lg==",
+        "RW1waWV6YSBwb3IgUiB5IGNyb2EgZW4gZWwgZXN0YW5xdWUu"
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrQW5maWJpb8K7IChSQU5BKS4gUGFsYWJyYSBvY3VsdGEgZW4gwqtwYVtSQSBOQV1kYcK7IOKGkiBSQU5BLg=="
+    },
+    {
+      "id": 18,
+      "printDate": "2026-11-13",
+      "publishDate": "2026-11-13",
+      "status": "published",
+      "clue": "Tallo azucarado o vara para pescar (4)",
+      "answer": "Q0HDkUE=",
+      "clueType": "double-definition",
+      "difficulty": "medium",
+      "hintLevels": [
+        "RG9zIHNpZ25pZmljYWRvcyBkaXN0aW50b3MgcGFyYSB1bmEgbWlzbWEgcGFsYWJyYSBkZSA0IGxldHJhcy4=",
+        "UHJpbWVyYSBwaXN0YTogcGxhbnRhIGRlIGxhIHF1ZSBzZSBleHRyYWUgYXrDumNhci4=",
+        "U2VndW5kYSBwaXN0YTogdXRlbnNpbGlvIGxhcmdvIHVzYWRvIGVuIGxhIHBlc2NhLg==",
+        "RW1waWV6YSBwb3IgQyBlIGluY2x1eWUgbGEgbGV0cmEgw5Eu"
+      ],
+      "explanation": "RG9ibGUgZGVmaW5pY2nDs246IENBw5FBIGVzIHRhbnRvIGVsIHRhbGxvIGF6dWNhcmFkbyBjb21vIGxhIHZhcmEgdXNhZGEgcGFyYSBwZXNjYXIu"
+    },
+    {
+      "id": 19,
+      "printDate": "2026-11-14",
+      "publishDate": "2026-11-14",
+      "status": "published",
+      "clue": "Roedor urbano tras atar en sentido inverso (4)",
+      "answer": "UkFUQQ==",
+      "clueType": "reversal",
+      "difficulty": "easy",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtSb2Vkb3IgdXJiYW5vwrsu",
+        "wqtFbiBzZW50aWRvIGludmVyc2/CuyBpbmRpY2EgaW52ZXJ0aXIgbGFzIGxldHJhcy4=",
+        "TGVlIMKrYXRhcsK7IGRlIGF0csOhcyBoYWNpYSBhZGVsYW50ZS4=",
+        "RW1waWV6YSBwb3IgUiB5IHNlIHBhcmVjZSBhIHVuIHJhdMOzbiBncmFuZGUu"
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrUm9lZG9yIHVyYmFub8K7IChSQVRBKS4gSW52ZXJzacOzbiAowqtlbiBzZW50aWRvIGludmVyc2/CuykgZGUgQVRBUiDihpIgUkFUQS4="
+    },
+    {
+      "id": 20,
+      "printDate": "2026-11-15",
+      "publishDate": "2026-11-15",
+      "status": "published",
+      "clue": "Cubierta ligera del ave en iniciales: pájaros libres usan muchas alas (5)",
+      "answer": "UExVTUE=",
+      "clueType": "charade",
+      "difficulty": "medium",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtDdWJpZXJ0YSBsaWdlcmEgZGVsIGF2ZcK7Lg==",
+        "wqtJbmljaWFsZXPCuyBpbmRpY2EgdG9tYXIgbGEgcHJpbWVyYSBsZXRyYSBkZSBsYXMgcGFsYWJyYXMgZmluYWxlcy4=",
+        "VG9tYSBsYXMgaW5pY2lhbGVzIGRlIMKrUMOhamFyb3MgTGlicmVzIFVzYW4gTXVjaGFzIEFsYXPCuy4=",
+        "RW1waWV6YSBwb3IgUCB5IHRhbWJpw6luIHNlcnbDrWEgcGFyYSBlc2NyaWJpciBjb24gdGludGEu"
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrQ3ViaWVydGEgbGlnZXJhIGRlbCBhdmXCuyAoUExVTUEpLiBJbmljaWFsZXMgZGUgUMOhamFyb3MgTGlicmVzIFVzYW4gTXVjaGFzIEFsYXMg4oaSIFAtTC1VLU0tQS4="
+    },
+    {
+      "id": 21,
+      "printDate": "2026-11-16",
+      "publishDate": "2026-11-16",
+      "status": "published",
+      "clue": "Movimiento del mar agitado, sola (4)",
+      "answer": "T0xBUw==",
+      "clueType": "anagram",
+      "difficulty": "easy",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXN0w6EgYWwgaW5pY2lvOiBhbGdvIHF1ZSBzZSBtdWV2ZSBlbiBlbCBtYXIu",
+        "wqtBZ2l0YWRvwrsgc2XDsWFsYSB1biBhbmFncmFtYS4=",
+        "UmVvcmRlbmEgbGFzIGxldHJhcyBkZSDCq3NvbGHCuy4=",
+        "RW1waWV6YSBwb3IgTyB5IHJvbXBlbiBlbiBsYSBvcmlsbGEu"
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrTW92aW1pZW50byBkZWwgbWFywrsgKE9MQVMpLiBBbmFncmFtYSAowqthZ2l0YWRvwrspIGRlIFNPTEEg4oaSIE9MQVMu"
+    },
+    {
+      "id": 22,
+      "printDate": "2026-11-17",
+      "publishDate": "2026-11-17",
+      "status": "published",
+      "clue": "Torre costera dentro de un sofá rojo (4)",
+      "answer": "RkFSTw==",
+      "clueType": "hidden-word",
+      "difficulty": "easy",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtUb3JyZSBjb3N0ZXJhwrsu",
+        "wqtEZW50cm8gZGXCuyBzZcOxYWxhIHVuYSBwYWxhYnJhIG9jdWx0YS4=",
+        "Q29tYmluYSBlbCBmaW5hbCBkZSDCq3NvRsOBwrsgeSBlbCBpbmljaW8gZGUgwqtST2pvwrsu",
+        "RW1waWV6YSBwb3IgRiB5IGd1w61hIGEgbG9zIGJhcmNvcyBjb24gc3UgbHV6Lg=="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrVG9ycmUgY29zdGVyYcK7IChGQVJPKS4gUGFsYWJyYSBvY3VsdGEgZW4gwqtzb1tGw4EgUk9dam/CuyDihpIgRkFSTy4="
+    },
+    {
+      "id": 23,
+      "printDate": "2026-11-18",
+      "publishDate": "2026-11-18",
+      "status": "published",
+      "clue": "Herramienta dentada y cadena montañosa (6)",
+      "answer": "U0lFUlJB",
+      "clueType": "double-definition",
+      "difficulty": "easy",
+      "hintLevels": [
+        "QnVzY2EgdW5hIHBhbGFicmEgY29uIGRvcyBzaWduaWZpY2Fkb3MgbXV5IGNvbXVuZXMu",
+        "UHJpbWVyYSBkZWZpbmljacOzbjogdXRlbnNpbGlvIHBhcmEgY29ydGFyIG1hZGVyYS4=",
+        "U2VndW5kYSBkZWZpbmljacOzbjogY29yZGlsbGVyYSBvIGNvbmp1bnRvIGRlIG1vbnRhw7Fhcy4=",
+        "RW1waWV6YSBwb3IgUyB5IHRpZW5lIHNlaXMgbGV0cmFzLg=="
+      ],
+      "explanation": "RG9ibGUgZGVmaW5pY2nDs246IFNJRVJSQSBlcyB1bmEgaGVycmFtaWVudGEgcGFyYSBjb3J0YXIgeSB0YW1iacOpbiB1bmEgY2FkZW5hIGRlIG1vbnRhw7Fhcy4="
+    },
+    {
+      "id": 24,
+      "printDate": "2026-11-19",
+      "publishDate": "2026-11-19",
+      "status": "published",
+      "clue": "Salón amplio al girar alas (4)",
+      "answer": "U0FMQQ==",
+      "clueType": "reversal",
+      "difficulty": "easy",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtTYWzDs24gYW1wbGlvwrsu",
+        "wqtBbCBnaXJhcsK7IGluZGljYSBsZWVyIHVuYSBwYWxhYnJhIGFsIHJldsOpcy4=",
+        "SW52aWVydGUgwqthbGFzwrsu",
+        "RW1waWV6YSBwb3IgUyB5IGVzIHVuYSBoYWJpdGFjacOzbiBkZSBsYSBjYXNhIG8gY2luZS4="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrU2Fsw7NuIGFtcGxpb8K7IChTQUxBKS4gSW52ZXJzacOzbiAowqthbCBnaXJhcsK7KSBkZSBBTEFTIOKGkiBTQUxBLg=="
+    },
+    {
+      "id": 25,
+      "printDate": "2026-11-20",
+      "publishDate": "2026-11-20",
+      "status": "published",
+      "clue": "Abre puertas según iniciales: largas líneas abren varias entradas (5)",
+      "answer": "TExBVkU=",
+      "clueType": "charade",
+      "difficulty": "medium",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtBYnJlIHB1ZXJ0YXPCuy4=",
+        "wqtJbmljaWFsZXPCuyBzZcOxYWxhIHRvbWFyIGxhIHByaW1lcmEgbGV0cmEgZGUgY2FkYSBwYWxhYnJhLg==",
+        "TGVlIGxhIHByaW1lcmEgbGV0cmEgZGUgwqtMYXJnYXMgTMOtbmVhcyBBYnJlbiBWYXJpYXMgRW50cmFkYXPCuy4=",
+        "RW1waWV6YSBwb3IgTCAoZG9ibGUgTCkgeSBlbmNhamEgZW4gbGEgY2VycmFkdXJhLg=="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrQWJyZSBwdWVydGFzwrsgKExMQVZFKS4gSW5pY2lhbGVzIGRlIExhcmdhcyBMw61uZWFzIEFicmVuIFZhcmlhcyBFbnRyYWRhcyDihpIgTC1MLUEtVi1FLg=="
+    },
+    {
+      "id": 26,
+      "printDate": "2026-11-21",
+      "publishDate": "2026-11-21",
+      "status": "published",
+      "clue": "Embarcación confundida con cobra (5)",
+      "answer": "QkFSQ08=",
+      "clueType": "anagram",
+      "difficulty": "easy",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtFbWJhcmNhY2nDs27Cuy4=",
+        "wqtDb25mdW5kaWRhwrsgaW5kaWNhIHVuIGFuYWdyYW1hLg==",
+        "UmVvcmRlbmEgbGFzIGNpbmNvIGxldHJhcyBkZSDCq2NvYnJhwrsu",
+        "RW1waWV6YSBwb3IgQiB5IG5hdmVnYSBwb3IgZWwgYWd1YS4="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrRW1iYXJjYWNpw7NuwrsgKEJBUkNPKS4gQW5hZ3JhbWEgKMKrY29uZnVuZGlkYcK7KSBkZSBDT0JSQSDihpIgQkFSQ08u"
+    },
+    {
+      "id": 27,
+      "printDate": "2026-11-22",
+      "publishDate": "2026-11-22",
+      "status": "published",
+      "clue": "Lecho que se oculta en busca mañana (4)",
+      "answer": "Q0FNQQ==",
+      "clueType": "hidden-word",
+      "difficulty": "easy",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtMZWNob8K7Lg==",
+        "wqtTZSBvY3VsdGEgZW7CuyBpbmRpY2EgdW5hIHBhbGFicmEgZXNjb25kaWRhLg==",
+        "VW5lIGVsIGZpbmFsIGRlIMKrYnVzQ0HCuyBjb24gZWwgcHJpbmNpcGlvIGRlIMKrTUHDsWFuYcK7Lg==",
+        "RW1waWV6YSBwb3IgQyB5IHNpcnZlIHBhcmEgZG9ybWlyLg=="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrTGVjaG/CuyAoQ0FNQSkuIFBhbGFicmEgb2N1bHRhIGVuIMKrYnVzW0NBIE1BXcOxYW5hwrsg4oaSIENBTUEu"
+    },
+    {
+      "id": 28,
+      "printDate": "2026-11-23",
+      "publishDate": "2026-11-23",
+      "status": "published",
+      "clue": "Parte verde del árbol o página de cuaderno (4)",
+      "answer": "SE9KQQ==",
+      "clueType": "double-definition",
+      "difficulty": "easy",
+      "hintLevels": [
+        "RXMgdW5hIGRvYmxlIGRlZmluaWNpw7NuIG11eSBkaXJlY3RhLg==",
+        "UHJpbWVyYSBwaXN0YTogbG8gcXVlIGNhZSBkZSBsb3Mgw6FyYm9sZXMgZW4gb3Rvw7FvLg==",
+        "U2VndW5kYSBwaXN0YTogbMOhbWluYSBkZSBwYXBlbCBkZSB1biBsaWJybyBvIGN1YWRlcm5vLg==",
+        "RW1waWV6YSBwb3IgSC4="
+      ],
+      "explanation": "RG9ibGUgZGVmaW5pY2nDs246IEhPSkEgc2UgcmVmaWVyZSB0YW50byBhIGxhIGzDoW1pbmEgdmVnZXRhbCBkZSB1biDDoXJib2wgY29tbyBhIHVuYSBww6FnaW5hIGRlIHBhcGVsLg=="
+    },
+    {
+      "id": 29,
+      "printDate": "2026-11-24",
+      "publishDate": "2026-11-24",
+      "status": "published",
+      "clue": "Querer con devoción al voltear una rama (4)",
+      "answer": "QU1BUg==",
+      "clueType": "reversal",
+      "difficulty": "easy",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtRdWVyZXIgY29uIGRldm9jacOzbsK7Lg==",
+        "wqtBbCB2b2x0ZWFywrsgaW5kaWNhIHVuYSBpbnZlcnNpw7NuLg==",
+        "TGVlIMKrcmFtYcK7IGRlc2RlIGVsIGZpbmFsIGhhc3RhIGVsIHByaW5jaXBpby4=",
+        "RW1waWV6YSBwb3IgQSB5IGVzIHVuIHZlcmJvIGVuIGluZmluaXRpdm8u"
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrUXVlcmVyIGNvbiBkZXZvY2nDs27CuyAoQU1BUikuIEludmVyc2nDs24gKMKrYWwgdm9sdGVhcsK7KSBkZSBSQU1BIOKGkiBBTUFSLg=="
+    },
+    {
+      "id": 30,
+      "printDate": "2026-11-25",
+      "publishDate": "2026-11-25",
+      "status": "published",
+      "clue": "Planta leñosa en principios: altas ramas buscan oscura luz (5)",
+      "answer": "QVJCT0w=",
+      "clueType": "charade",
+      "difficulty": "medium",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtQbGFudGEgbGXDsW9zYcK7Lg==",
+        "wqtQcmluY2lwaW9zwrsgaW5kaWNhIHRvbWFyIGxhIGluaWNpYWwgZGUgY2FkYSBwYWxhYnJhIHNpZ3VpZW50ZS4=",
+        "SnVudGEgbGFzIHByaW1lcmFzIGxldHJhcyBkZSDCq0FsdGFzIFJhbWFzIEJ1c2NhbiBPc2N1cmEgTHV6wrsu",
+        "RW1waWV6YSBwb3IgQSB5IHRpZW5lIHRyb25jbywgcmFtYXMgeSBob2phcy4="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrUGxhbnRhIGxlw7Fvc2HCuyAow4FSQk9MKS4gUHJpbmNpcGlvcyBkZSBBbHRhcyBSYW1hcyBCdXNjYW4gT3NjdXJhIEx1eiDihpIgQS1SLUItTy1MLg=="
+    },
+    {
+      "id": 31,
+      "printDate": "2026-11-26",
+      "publishDate": "2026-11-26",
+      "status": "published",
+      "clue": "Aroma mezclado de loro (4)",
+      "answer": "T0xPUg==",
+      "clueType": "anagram",
+      "difficulty": "easy",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtBcm9tYcK7Lg==",
+        "wqtNZXpjbGFkb8K7IHNlw7FhbGEgdW4gYW5hZ3JhbWEu",
+        "UmVvcmRlbmEgbGFzIGxldHJhcyBkZSDCq2xvcm/Cuy4=",
+        "RW1waWV6YSBwb3IgTyB5IHNlIHBlcmNpYmUgY29uIGxhIG5hcml6Lg=="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrQXJvbWHCuyAoT0xPUikuIEFuYWdyYW1hICjCq21lemNsYWRvwrspIGRlIExPUk8g4oaSIE9MT1Iu"
+    },
+    {
+      "id": 32,
+      "printDate": "2026-11-27",
+      "publishDate": "2026-11-27",
+      "status": "published",
+      "clue": "Tierra rodeada de mar en un país largo (4)",
+      "answer": "SVNMQQ==",
+      "clueType": "hidden-word",
+      "difficulty": "easy",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtUaWVycmEgcm9kZWFkYSBkZSBtYXLCuy4=",
+        "wqtFbsK7IHNlw7FhbGEgdW5hIHBhbGFicmEgb2N1bHRhIGRlbnRybyBkZSBsYSBmcmFzZS4=",
+        "QnVzY2EgbGFzIGxldHJhcyBzZWd1aWRhcyBlbiDCq3Bhw41TIExBcmdvwrsu",
+        "RW1waWV6YSBwb3IgSSB5IGVzdMOhIHJvZGVhZGEgZGUgYWd1YSBwb3IgdG9kYXMgcGFydGVzLg=="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrVGllcnJhIHJvZGVhZGEgZGUgbWFywrsgKElTTEEpLiBQYWxhYnJhIG9jdWx0YSBlbiDCq3BhW8ONUyBMQV1yZ2/CuyDihpIgSVNMQS4="
+    },
+    {
+      "id": 33,
+      "printDate": "2026-11-28",
+      "publishDate": "2026-11-28",
+      "status": "published",
+      "clue": "Pieza metálica de carpintero y especia aromática (5)",
+      "answer": "Q0xBVk8=",
+      "clueType": "double-definition",
+      "difficulty": "medium",
+      "hintLevels": [
+        "RG9ibGUgZGVmaW5pY2nDs246IGNhcnBpbnRlcsOtYSBwb3IgdW4gbGFkbywgY29jaW5hIHBvciBlbCBvdHJvLg==",
+        "UHJpbWVyYSBwaXN0YTogc2UgZ29scGVhIGNvbiB1biBtYXJ0aWxsby4=",
+        "U2VndW5kYSBwaXN0YTogZXNwZWNpYSBsbGFtYWRhIMKrZGUgb2xvcsK7Lg==",
+        "RW1waWV6YSBwb3IgQy4="
+      ],
+      "explanation": "RG9ibGUgZGVmaW5pY2nDs246IENMQVZPIGVzIGxhIHBpZXphIHF1ZSBzZSBtYXJ0aWxsYSBlbiBsYSBtYWRlcmEgeSB0YW1iacOpbiB1bmEgZXNwZWNpYSBjdWxpbmFyaWEu"
+    },
+    {
+      "id": 34,
+      "printDate": "2026-11-29",
+      "publishDate": "2026-11-29",
+      "status": "published",
+      "clue": "Casualidad pura si la raza se invierte (4)",
+      "answer": "QVpBUg==",
+      "clueType": "reversal",
+      "difficulty": "medium",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtDYXN1YWxpZGFkIHB1cmHCuy4=",
+        "wqtTZSBpbnZpZXJ0ZcK7IGluZGljYSBsZWVyIGFsIHJldsOpcy4=",
+        "RGFsZSBsYSB2dWVsdGEgYSDCq3JhemHCuy4=",
+        "RW1waWV6YSBwb3IgQSB5IHJpZ2UgbG9zIGp1ZWdvcyBkZSBkYWRvcy4="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrQ2FzdWFsaWRhZCBwdXJhwrsgKEFaQVIpLiBJbnZlcnNpw7NuICjCq3NlIGludmllcnRlwrspIGRlIFJBWkEg4oaSIEFaQVIu"
+    },
+    {
+      "id": 35,
+      "printDate": "2026-11-30",
+      "publishDate": "2026-11-30",
+      "status": "published",
+      "clue": "Galería cultural en iniciales: muchas urnas suelen exhibir obras (5)",
+      "answer": "TVVTRU8=",
+      "clueType": "charade",
+      "difficulty": "medium",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtHYWxlcsOtYSBjdWx0dXJhbMK7Lg==",
+        "wqtJbmljaWFsZXPCuyBzZcOxYWxhIHVuIGFjcsOzc3RpY28u",
+        "VG9tYSBsYSBwcmltZXJhIGxldHJhIGRlIMKrTXVjaGFzIFVybmFzIFN1ZWxlbiBFeGhpYmlyIE9icmFzwrsu",
+        "RW1waWV6YSBwb3IgTSB5IGd1YXJkYSBjdWFkcm9zIHkgZXNjdWx0dXJhcy4="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrR2FsZXLDrWEgY3VsdHVyYWzCuyAoTVVTRU8pLiBJbmljaWFsZXMgZGUgTXVjaGFzIFVybmFzIFN1ZWxlbiBFeGhpYmlyIE9icmFzIOKGkiBNLVUtUy1FLU8u"
+    },
+    {
+      "id": 36,
+      "printDate": "2026-12-01",
+      "publishDate": "2026-12-01",
+      "status": "published",
+      "clue": "Arrecife marino con calor trastocado (5)",
+      "answer": "Q09SQUw=",
+      "clueType": "anagram",
+      "difficulty": "medium",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXN0w6EgYWwgcHJpbmNpcGlvOiDCq0FycmVjaWZlIG1hcmlub8K7Lg==",
+        "wqtUcmFzdG9jYWRvwrsgaW5kaWNhIHVuIGFuYWdyYW1hLg==",
+        "UmVvcmRlbmEgbGFzIGNpbmNvIGxldHJhcyBkZSDCq2NhbG9ywrsu",
+        "RW1waWV6YSBwb3IgQyB5IGZvcm1hIGFycmVjaWZlcyB0cm9waWNhbGVzLg=="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrQXJyZWNpZmUgbWFyaW5vwrsgKENPUkFMKS4gQW5hZ3JhbWEgKMKrdHJhc3RvY2Fkb8K7KSBkZSBDQUxPUiDihpIgQ09SQUwu"
+    },
+    {
+      "id": 37,
+      "printDate": "2026-12-02",
+      "publishDate": "2026-12-02",
+      "status": "published",
+      "clue": "Extremidad escondida en suma notas (4)",
+      "answer": "TUFOTw==",
+      "clueType": "hidden-word",
+      "difficulty": "easy",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtFeHRyZW1pZGFkwrsu",
+        "wqtFc2NvbmRpZGEgZW7CuyBpbmRpY2EgdW5hIHBhbGFicmEgb2N1bHRhLg==",
+        "TWlyYSBlbCBjcnVjZSBlbnRyZSDCq3N1TUHCuyB5IMKrTk90YXPCuy4=",
+        "RW1waWV6YSBwb3IgTSB5IHRpZW5lIGNpbmNvIGRlZG9zLg=="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrRXh0cmVtaWRhZMK7IChNQU5PKS4gUGFsYWJyYSBvY3VsdGEgZW4gwqtzdVtNQSBOT110YXPCuyDihpIgTUFOTy4="
+    },
+    {
+      "id": 38,
+      "printDate": "2026-12-03",
+      "publishDate": "2026-12-03",
+      "status": "published",
+      "clue": "Instrumento de percusión y pila recargable (7)",
+      "answer": "QkFURVJJQQ==",
+      "clueType": "double-definition",
+      "difficulty": "medium",
+      "hintLevels": [
+        "RG9zIHNpZ25pZmljYWRvcyBtdXkgYWN0dWFsZXMgcGFyYSBsYSBtaXNtYSBwYWxhYnJhLg==",
+        "UHJpbWVyYSBwaXN0YTogY29uanVudG8gZGUgdGFtYm9yZXMgeSBwbGF0aWxsb3Mu",
+        "U2VndW5kYSBwaXN0YTogY29tcG9uZW50ZSBxdWUgZGEgZW5lcmfDrWEgYWwgY2VsdWxhciBvIGFsIGF1dG8u",
+        "RW1waWV6YSBwb3IgQi4="
+      ],
+      "explanation": "RG9ibGUgZGVmaW5pY2nDs246IEJBVEVSw41BIGVzIHVuIGluc3RydW1lbnRvIG11c2ljYWwgZGUgcGVyY3VzacOzbiB5IHRhbWJpw6luIHVuYSBmdWVudGUgZGUgZW5lcmfDrWEgZWzDqWN0cmljYS4="
+    },
+    {
+      "id": 39,
+      "printDate": "2026-12-04",
+      "publishDate": "2026-12-04",
+      "status": "published",
+      "clue": "Vacío absoluto cuando Adán vuelve atrás (4)",
+      "answer": "TkFEQQ==",
+      "clueType": "reversal",
+      "difficulty": "medium",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtWYWPDrW8gYWJzb2x1dG/Cuy4=",
+        "wqtWdWVsdmUgYXRyw6FzwrsgaW5kaWNhIHVuYSBpbnZlcnNpw7NuLg==",
+        "TGVlIMKrQWTDoW7CuyBkZSBkZXJlY2hhIGEgaXpxdWllcmRhLg==",
+        "RW1waWV6YSBwb3IgTiB5IGVxdWl2YWxlIGEgY2VybyBvIG5pbmd1bmEgY29zYS4="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrVmFjw61vIGFic29sdXRvwrsgKE5BREEpLiBJbnZlcnNpw7NuICjCq3Z1ZWx2ZSBhdHLDoXPCuykgZGUgQUTDgU4g4oaSIE5BREEu"
+    },
+    {
+      "id": 40,
+      "printDate": "2026-12-05",
+      "publishDate": "2026-12-05",
+      "status": "published",
+      "clue": "Urbe poblada por iniciales: calles iluminadas unen distintos ámbitos diarios (6)",
+      "answer": "Q0lVREFE",
+      "clueType": "charade",
+      "difficulty": "hard",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtVcmJlIHBvYmxhZGHCuy4=",
+        "wqtJbmljaWFsZXPCuyBpbmRpY2EgdG9tYXIgbGEgcHJpbWVyYSBsZXRyYSBkZSBjYWRhIHBhbGFicmEgc2lndWllbnRlLg==",
+        "VW5lIGxhIGluaWNpYWwgZGUgwqtDYWxsZXMgSWx1bWluYWRhcyBVbmVuIERpc3RpbnRvcyDDgW1iaXRvcyBEaWFyaW9zwrsu",
+        "RW1waWV6YSBwb3IgQyB5IHRpZW5lIGJhcnJpb3MgeSBhdmVuaWRhcy4="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrVXJiZSBwb2JsYWRhwrsgKENJVURBRCkuIEluaWNpYWxlcyBkZSBDYWxsZXMgSWx1bWluYWRhcyBVbmVuIERpc3RpbnRvcyDDgW1iaXRvcyBEaWFyaW9zIOKGkiBDLUktVS1ELUEtRC4="
+    },
+    {
+      "id": 41,
+      "printDate": "2026-12-06",
+      "publishDate": "2026-12-06",
+      "status": "published",
+      "clue": "Fruta roja en una frase rota (5)",
+      "answer": "RlJFU0E=",
+      "clueType": "anagram",
+      "difficulty": "easy",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtGcnV0YSByb2phwrsu",
+        "wqtSb3Rhwrsgc2XDsWFsYSB1biBhbmFncmFtYS4=",
+        "UmVvcmRlbmEgbGFzIGxldHJhcyBkZSDCq2ZyYXNlwrsu",
+        "RW1waWV6YSBwb3IgRiB5IHRhbWJpw6luIHNlIGxsYW1hIGZydXRpbGxhIGVuIFN1ZGFtw6lyaWNhLg=="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrRnJ1dGEgcm9qYcK7IChGUkVTQSkuIEFuYWdyYW1hICjCq3JvdGHCuykgZGUgRlJBU0Ug4oaSIEZSRVNBLg=="
+    },
+    {
+      "id": 42,
+      "printDate": "2026-12-07",
+      "publishDate": "2026-12-07",
+      "status": "published",
+      "clue": "Cabello que asoma en un golpe loco (4)",
+      "answer": "UEVMTw==",
+      "clueType": "hidden-word",
+      "difficulty": "easy",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtDYWJlbGxvwrsu",
+        "wqtBc29tYSBlbsK7IGluZGljYSB1bmEgcGFsYWJyYSBvY3VsdGEu",
+        "VW5lIGxhcyBsZXRyYXMgZGUgwqtnb2xQRSBMT2Nvwrsu",
+        "RW1waWV6YSBwb3IgUCB5IGNyZWNlIGVuIGxhIGNhYmV6YS4="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrQ2FiZWxsb8K7IChQRUxPKS4gUGFsYWJyYSBvY3VsdGEgZW4gwqtnb2xbUEUgTE9dY2/CuyDihpIgUEVMTy4="
+    },
+    {
+      "id": 43,
+      "printDate": "2026-12-08",
+      "publishDate": "2026-12-08",
+      "status": "published",
+      "clue": "Astro luminoso o celebridad famosa (8)",
+      "answer": "RVNUUkVMTEE=",
+      "clueType": "double-definition",
+      "difficulty": "easy",
+      "hintLevels": [
+        "RXMgdW5hIGRvYmxlIGRlZmluaWNpw7NuIGRlIG9jaG8gbGV0cmFzLg==",
+        "UHJpbWVyYSBwaXN0YTogcHVudG8gYnJpbGxhbnRlIGVuIGVsIGNpZWxvIG5vY3R1cm5vLg==",
+        "U2VndW5kYSBwaXN0YTogYXJ0aXN0YSBtdXkgcmVjb25vY2lkbyBkZWwgY2luZSBvIGRlcG9ydGUu",
+        "RW1waWV6YSBwb3IgRS4="
+      ],
+      "explanation": "RG9ibGUgZGVmaW5pY2nDs246IEVTVFJFTExBIGVzIHVuIGN1ZXJwbyBjZWxlc3RlIGx1bWlub3NvIHkgdGFtYmnDqW4gdW5hIGZpZ3VyYSBjw6lsZWJyZS4="
+    },
+    {
+      "id": 44,
+      "printDate": "2026-12-09",
+      "publishDate": "2026-12-09",
+      "status": "published",
+      "clue": "Pastel hecho tras un trato revuelto (5)",
+      "answer": "VE9SVEE=",
+      "clueType": "anagram",
+      "difficulty": "easy",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtQYXN0ZWzCuy4=",
+        "wqtSZXZ1ZWx0b8K7IGluZGljYSB1biBhbmFncmFtYS4=",
+        "UmVvcmRlbmEgbGFzIGNpbmNvIGxldHJhcyBkZSDCq3RyYXRvwrsu",
+        "RW1waWV6YSBwb3IgVCB5IHNlIHNpcnZlIGVuIGN1bXBsZWHDsW9zLg=="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrUGFzdGVswrsgKFRPUlRBKS4gQW5hZ3JhbWEgKMKrcmV2dWVsdG/CuykgZGUgVFJBVE8g4oaSIFRPUlRBLg=="
+    },
+    {
+      "id": 45,
+      "printDate": "2026-12-10",
+      "publishDate": "2026-12-10",
+      "status": "published",
+      "clue": "Pala de bote oculta si corre mojado (4)",
+      "answer": "UkVNTw==",
+      "clueType": "hidden-word",
+      "difficulty": "medium",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtQYWxhIGRlIGJvdGXCuy4=",
+        "wqtPY3VsdGHCuyBpbmRpY2EgcXVlIGxhcyBsZXRyYXMgZXN0w6FuIHNlZ3VpZGFzIGVuIGxhIHBpc3RhLg==",
+        "RsOtamF0ZSBlbiDCq2NvclJFIE1PamFkb8K7Lg==",
+        "RW1waWV6YSBwb3IgUiB5IHNlIHVzYSBwYXJhIGltcHVsc2FyIHVuYSBiYXJjYS4="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrUGFsYSBkZSBib3RlwrsgKFJFTU8pLiBQYWxhYnJhIG9jdWx0YSBlbiDCq2NvcltSRSBNT11qYWRvwrsg4oaSIFJFTU8u"
+    },
+    {
+      "id": 46,
+      "printDate": "2026-12-11",
+      "publishDate": "2026-12-11",
+      "status": "scheduled",
+      "clue": "Emisora de sonido y hueso del antebrazo (5)",
+      "answer": "UkFESU8=",
+      "clueType": "double-definition",
+      "difficulty": "medium",
+      "hintLevels": [
+        "RG9zIHNpZ25pZmljYWRvcyBkZSBjaW5jbyBsZXRyYXM6IGNvbXVuaWNhY2nDs24geSBhbmF0b23DrWEu",
+        "UHJpbWVyYSBwaXN0YTogbWVkaW8gZG9uZGUgZXNjdWNoYXMgbcO6c2ljYSB5IG5vdGljaWFzLg==",
+        "U2VndW5kYSBwaXN0YTogaHVlc28gcGFyYWxlbG8gYWwgY8O6Yml0byAobyBtaXRhZCBkZWwgZGnDoW1ldHJvKS4=",
+        "RW1waWV6YSBwb3IgUi4="
+      ],
+      "explanation": "RG9ibGUgZGVmaW5pY2nDs246IFJBRElPIGRlc2lnbmEgZWwgbWVkaW8gZGUgcmFkaW9kaWZ1c2nDs24geSB0YW1iacOpbiB1biBodWVzbyBkZWwgYW50ZWJyYXpvLg=="
+    },
+    {
+      "id": 47,
+      "printDate": "2026-12-12",
+      "publishDate": "2026-12-12",
+      "status": "scheduled",
+      "clue": "Objeto misterioso en el cielo por vino alterado (4)",
+      "answer": "T1ZOSQ==",
+      "clueType": "anagram",
+      "difficulty": "medium",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtPYmpldG8gbWlzdGVyaW9zbyBlbiBlbCBjaWVsb8K7Lg==",
+        "wqtBbHRlcmFkb8K7IGluZGljYSB1biBhbmFncmFtYS4=",
+        "UmVvcmRlbmEgbGFzIGN1YXRybyBsZXRyYXMgZGUgwqt2aW5vwrsu",
+        "RW1waWV6YSBwb3IgTzsgc29uIGxhcyBzaWdsYXMgZGUgb2JqZXRvIHZvbGFkb3Igbm8gaWRlbnRpZmljYWRvLg=="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrT2JqZXRvIG1pc3Rlcmlvc28gZW4gZWwgY2llbG/CuyAoT1ZOSSkuIEFuYWdyYW1hICjCq2FsdGVyYWRvwrspIGRlIFZJTk8g4oaSIE9WTkku"
+    },
+    {
+      "id": 48,
+      "printDate": "2026-12-13",
+      "publishDate": "2026-12-13",
+      "status": "scheduled",
+      "clue": "Calzado alto en un lobo tarde (4)",
+      "answer": "Qk9UQQ==",
+      "clueType": "hidden-word",
+      "difficulty": "medium",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtDYWx6YWRvIGFsdG/Cuy4=",
+        "wqtFbsK7IHNlw7FhbGEgdW5hIHBhbGFicmEgb2N1bHRhLg==",
+        "TWlyYSBlbnRyZSDCq2xvQk/CuyB5IMKrVEFyZGXCuy4=",
+        "RW1waWV6YSBwb3IgQiB5IGN1YnJlIGVsIHBpZSB5IGVsIHRvYmlsbG8u"
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrQ2FsemFkbyBhbHRvwrsgKEJPVEEpLiBQYWxhYnJhIG9jdWx0YSBlbiDCq2xvW0JPIFRBXXJkZcK7IOKGkiBCT1RBLg=="
+    },
+    {
+      "id": 49,
+      "printDate": "2026-12-14",
+      "publishDate": "2026-12-14",
+      "status": "scheduled",
+      "clue": "Aderezo para comidas y ritmo bailable caribeño (5)",
+      "answer": "U0FMU0E=",
+      "clueType": "double-definition",
+      "difficulty": "easy",
+      "hintLevels": [
+        "RXMgdW5hIGRvYmxlIGRlZmluaWNpw7NuOiBnYXN0cm9ub23DrWEgeSBtw7pzaWNhLg==",
+        "UHJpbWVyYSBwaXN0YTogYWNvbXBhw7FhbWllbnRvIGzDrXF1aWRvIGRlIHVuIHBsYXRvLg==",
+        "U2VndW5kYSBwaXN0YTogZ8OpbmVybyBtdXNpY2FsIGJhaWxhYmxlIG11eSBwb3B1bGFyIGVuIEFtw6lyaWNhIExhdGluYS4=",
+        "RW1waWV6YSBwb3IgUy4="
+      ],
+      "explanation": "RG9ibGUgZGVmaW5pY2nDs246IFNBTFNBIGVzIHRhbnRvIHVuIGNvbmRpbWVudG8gY3VsaW5hcmlvIGNvbW8gZWwgZmFtb3NvIGfDqW5lcm8gbXVzaWNhbCBiYWlsYWJsZS4="
+    },
+    {
+      "id": 50,
+      "printDate": "2026-12-15",
+      "publishDate": "2026-12-15",
+      "status": "scheduled",
+      "clue": "Felino doméstico bajo toga desordenada (4)",
+      "answer": "R0FUTw==",
+      "clueType": "anagram",
+      "difficulty": "easy",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtGZWxpbm8gZG9tw6lzdGljb8K7Lg==",
+        "wqtEZXNvcmRlbmFkYcK7IGluZGljYSB1biBhbmFncmFtYS4=",
+        "UmVvcmRlbmEgbGFzIGN1YXRybyBsZXRyYXMgZGUgwqt0b2dhwrsu",
+        "RW1waWV6YSBwb3IgRyB5IG1hw7psbGEu"
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrRmVsaW5vIGRvbcOpc3RpY2/CuyAoR0FUTykuIEFuYWdyYW1hICjCq2Rlc29yZGVuYWRhwrspIGRlIFRPR0Eg4oaSIEdBVE8u"
+    },
+    {
+      "id": 51,
+      "printDate": "2026-12-16",
+      "publishDate": "2026-12-16",
+      "status": "scheduled",
+      "clue": "Satélite nocturno contenido en mil una noches (4)",
+      "answer": "TFVOQQ==",
+      "clueType": "hidden-word",
+      "difficulty": "easy",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtTYXTDqWxpdGUgbm9jdHVybm/Cuy4=",
+        "wqtDb250ZW5pZG8gZW7CuyBpbmRpY2EgdW5hIHBhbGFicmEgb2N1bHRhLg==",
+        "RsOtamF0ZSBlbiBsYXMgbGV0cmFzIHNlZ3VpZGFzIGRlIMKrbWlMIFVOQcK7Lg==",
+        "RW1waWV6YSBwb3IgTCB5IGJyaWxsYSBkZSBub2NoZS4="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrU2F0w6lsaXRlIG5vY3R1cm5vwrsgKExVTkEpLiBQYWxhYnJhIG9jdWx0YSBlbiDCq21pW0wgVU5BXcK7IOKGkiBMVU5BLg=="
+    },
+    {
+      "id": 52,
+      "printDate": "2026-12-17",
+      "publishDate": "2026-12-17",
+      "status": "scheduled",
+      "clue": "Vegetal con raíces o base del pie (6)",
+      "answer": "UExBTlRB",
+      "clueType": "double-definition",
+      "difficulty": "easy",
+      "hintLevels": [
+        "RG9ibGUgZGVmaW5pY2nDs24gZGUgc2VpcyBsZXRyYXMu",
+        "UHJpbWVyYSBwaXN0YTogc2VyIHZpdm8gcXVlIGhhY2UgZm90b3PDrW50ZXNpcy4=",
+        "U2VndW5kYSBwaXN0YTogcGFydGUgaW5mZXJpb3IgZGVsIHBpZSAobyBwaXNvIGRlIHVuIGVkaWZpY2lvKS4=",
+        "RW1waWV6YSBwb3IgUC4="
+      ],
+      "explanation": "RG9ibGUgZGVmaW5pY2nDs246IFBMQU5UQSBzZSByZWZpZXJlIGEgdW4gdmVnZXRhbCB5IHRhbWJpw6luIGEgbGEgcGFydGUgaW5mZXJpb3IgZGVsIHBpZS4="
+    },
+    {
+      "id": 53,
+      "printDate": "2026-12-18",
+      "publishDate": "2026-12-18",
+      "status": "scheduled",
+      "clue": "Parte delantera del buque con ropa agitada (4)",
+      "answer": "UFJPQQ==",
+      "clueType": "anagram",
+      "difficulty": "medium",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXN0w6EgYWwgcHJpbmNpcGlvOiDCq1BhcnRlIGRlbGFudGVyYSBkZWwgYnVxdWXCuy4=",
+        "wqtBZ2l0YWRhwrsgaW5kaWNhIHVuIGFuYWdyYW1hLg==",
+        "UmVvcmRlbmEgbGFzIGxldHJhcyBkZSDCq3JvcGHCuy4=",
+        "RW1waWV6YSBwb3IgUCB5IGVzIGxvIG9wdWVzdG8gYSBsYSBwb3BhLg=="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrUGFydGUgZGVsYW50ZXJhIGRlbCBidXF1ZcK7IChQUk9BKS4gQW5hZ3JhbWEgKMKrYWdpdGFkYcK7KSBkZSBST1BBIOKGkiBQUk9BLg=="
+    },
+    {
+      "id": 54,
+      "printDate": "2026-12-19",
+      "publishDate": "2026-12-19",
+      "status": "scheduled",
+      "clue": "Vaso con pie escondido en poco pan (4)",
+      "answer": "Q09QQQ==",
+      "clueType": "hidden-word",
+      "difficulty": "easy",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtWYXNvIGNvbiBwaWXCuy4=",
+        "wqtFc2NvbmRpZG8gZW7CuyBzZcOxYWxhIHVuYSBwYWxhYnJhIG9jdWx0YS4=",
+        "VW5lIGxhcyBsZXRyYXMgc2VndWlkYXMgZGUgwqtwb0NPIFBBbsK7Lg==",
+        "RW1waWV6YSBwb3IgQyB5IHRhbWJpw6luIGVzIHVuIHRyb2ZlbyBkZXBvcnRpdm8u"
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrVmFzbyBjb24gcGllwrsgKENPUEEpLiBQYWxhYnJhIG9jdWx0YSBlbiDCq3BvW0NPIFBBXW7CuyDihpIgQ09QQS4="
+    },
+    {
+      "id": 55,
+      "printDate": "2026-12-20",
+      "publishDate": "2026-12-20",
+      "status": "scheduled",
+      "clue": "Cima afilada de montaña y boca del ave (4)",
+      "answer": "UElDTw==",
+      "clueType": "double-definition",
+      "difficulty": "easy",
+      "hintLevels": [
+        "UGFsYWJyYSBjb3J0YSBjb24gZG9zIGRlZmluaWNpb25lcyBjbGFyYXMu",
+        "UHJpbWVyYSBwaXN0YTogY3VtYnJlIHB1bnRpYWd1ZGEu",
+        "U2VndW5kYSBwaXN0YTogcGFydGUgZHVyYSBjb24gbGEgcXVlIGNvbWVuIGxvcyBww6FqYXJvcy4=",
+        "RW1waWV6YSBwb3IgUC4="
+      ],
+      "explanation": "RG9ibGUgZGVmaW5pY2nDs246IFBJQ08gZGVzaWduYSB0YW50byBsYSBjdW1icmUgZGUgdW5hIG1vbnRhw7FhIGNvbW8gbGEgYm9jYSBkZSB1biBhdmUu"
+    },
+    {
+      "id": 56,
+      "printDate": "2026-12-21",
+      "publishDate": "2026-12-21",
+      "status": "scheduled",
+      "clue": "Arma blanca que resulta pesada al moverse (6)",
+      "answer": "RVNQQURB",
+      "clueType": "anagram",
+      "difficulty": "medium",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtBcm1hIGJsYW5jYcK7Lg==",
+        "wqtBbCBtb3ZlcnNlwrsgc2XDsWFsYSB1biBhbmFncmFtYS4=",
+        "UmVvcmRlbmEgbGFzIHNlaXMgbGV0cmFzIGRlIMKrcGVzYWRhwrsu",
+        "RW1waWV6YSBwb3IgRSB5IGxhIHVzYW4gbG9zIGVzZ3JpbWlzdGFzLg=="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrQXJtYSBibGFuY2HCuyAoRVNQQURBKS4gQW5hZ3JhbWEgKMKrYWwgbW92ZXJzZcK7KSBkZSBQRVNBREEg4oaSIEVTUEFEQS4="
+    },
+    {
+      "id": 57,
+      "printDate": "2026-12-22",
+      "publishDate": "2026-12-22",
+      "status": "scheduled",
+      "clue": "Bovino bravo oculto tras esto rojo (4)",
+      "answer": "VE9STw==",
+      "clueType": "hidden-word",
+      "difficulty": "easy",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtCb3Zpbm8gYnJhdm/Cuy4=",
+        "wqtPY3VsdG8gdHJhc8K7IHNlw7FhbGEgdW5hIHBhbGFicmEgZXNjb25kaWRhLg==",
+        "QnVzY2EgY3VhdHJvIGxldHJhcyBzZWd1aWRhcyBlbiDCq2VzVE8gUk9qb8K7Lg==",
+        "RW1waWV6YSBwb3IgVCB5IHRpZW5lIGN1ZXJub3Mu"
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrQm92aW5vIGJyYXZvwrsgKFRPUk8pLiBQYWxhYnJhIG9jdWx0YSBlbiDCq2VzW1RPIFJPXWpvwrsg4oaSIFRPUk8u"
+    },
+    {
+      "id": 58,
+      "printDate": "2026-12-23",
+      "publishDate": "2026-12-23",
+      "status": "scheduled",
+      "clue": "Color cálido y fruta cítrica dulce (7)",
+      "answer": "TkFSQU5KQQ==",
+      "clueType": "double-definition",
+      "difficulty": "easy",
+      "hintLevels": [
+        "RG9ibGUgZGVmaW5pY2nDs24gbXV5IGNvbm9jaWRhLg==",
+        "UHJpbWVyYSBwaXN0YTogdG9ubyBlbnRyZSBlbCByb2pvIHkgZWwgYW1hcmlsbG8u",
+        "U2VndW5kYSBwaXN0YTogZnJ1dGEgY29uIGxhIHF1ZSBzZSBwcmVwYXJhIGp1Z28gZW4gZWwgZGVzYXl1bm8u",
+        "RW1waWV6YSBwb3IgTi4="
+      ],
+      "explanation": "RG9ibGUgZGVmaW5pY2nDs246IE5BUkFOSkEgZXMgYWwgbWlzbW8gdGllbXBvIHVuIGNvbG9yIHkgdW5hIGZydXRhIGPDrXRyaWNhLg=="
+    },
+    {
+      "id": 59,
+      "printDate": "2026-12-24",
+      "publishDate": "2026-12-24",
+      "status": "scheduled",
+      "clue": "Idioma oriental en una esponja exprimida (7)",
+      "answer": "SkFQT05FUw==",
+      "clueType": "anagram",
+      "difficulty": "hard",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtJZGlvbWEgb3JpZW50YWzCuy4=",
+        "wqtFeHByaW1pZGHCuyBmdW5jaW9uYSBjb21vIGluZGljYWRvciBkZSBhbmFncmFtYS4=",
+        "UmVvcmRlbmEgbGFzIHNpZXRlIGxldHJhcyBkZSDCq2VzcG9uamHCuy4=",
+        "RW1waWV6YSBwb3IgSiB5IHNlIGhhYmxhIGVuIFRva2lvLg=="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrSWRpb21hIG9yaWVudGFswrsgKEpBUE9Ow4lTKS4gQW5hZ3JhbWEgKMKrZXhwcmltaWRhwrspIGRlIEVTUE9OSkEg4oaSIEpBUE9ORVMu"
+    },
+    {
+      "id": 60,
+      "printDate": "2026-12-25",
+      "publishDate": "2026-12-25",
+      "status": "scheduled",
+      "clue": "Caldo caliente que cabe en vaso para todos (4)",
+      "answer": "U09QQQ==",
+      "clueType": "hidden-word",
+      "difficulty": "easy",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtDYWxkbyBjYWxpZW50ZcK7Lg==",
+        "wqtDYWJlIGVuwrsgaW5kaWNhIHVuYSBwYWxhYnJhIG9jdWx0YS4=",
+        "TWlyYSBlbCBjcnVjZSBlbnRyZSDCq3ZhU0/CuyB5IMKrUEFyYcK7Lg==",
+        "RW1waWV6YSBwb3IgUyB5IHNlIHRvbWEgY29uIGN1Y2hhcmEu"
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrQ2FsZG8gY2FsaWVudGXCuyAoU09QQSkuIFBhbGFicmEgb2N1bHRhIGVuIMKrdmFbU08gUEFdcmHCuyDihpIgU09QQS4="
+    },
+    {
+      "id": 61,
+      "printDate": "2026-12-26",
+      "publishDate": "2026-12-26",
+      "status": "scheduled",
+      "clue": "Mensaje enviado por correo o naipe de baraja (5)",
+      "answer": "Q0FSVEE=",
+      "clueType": "double-definition",
+      "difficulty": "easy",
+      "hintLevels": [
+        "RG9zIGFjZXBjaW9uZXMgY290aWRpYW5hcyBkZSBjaW5jbyBsZXRyYXMu",
+        "UHJpbWVyYSBwaXN0YTogZXNjcml0byBkZW50cm8gZGUgdW4gc29icmUu",
+        "U2VndW5kYSBwaXN0YTogZmljaGEgZGUgY2FydHVsaW5hIHBhcmEganVnYXIgYWwgcMOza2VyIG8gdHJ1Y28u",
+        "RW1waWV6YSBwb3IgQy4="
+      ],
+      "explanation": "RG9ibGUgZGVmaW5pY2nDs246IENBUlRBIGVzIHVuYSBjb3JyZXNwb25kZW5jaWEgZXNjcml0YSB5IHRhbWJpw6luIHVuIG5haXBlIGRlIGJhcmFqYS4="
+    },
+    {
+      "id": 62,
+      "printDate": "2026-12-27",
+      "publishDate": "2026-12-27",
+      "status": "scheduled",
+      "clue": "Charla animada que conserva variación (8)",
+      "answer": "Q09OVkVSU0E=",
+      "clueType": "anagram",
+      "difficulty": "hard",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXN0w6EgYWwgaW5pY2lvOiDCq0NoYXJsYcK7IG8gYWNjacOzbiBkZSBoYWJsYXIu",
+        "wqtWYXJpYWNpw7Nuwrsgc2XDsWFsYSB1biBhbmFncmFtYS4=",
+        "UmVvcmRlbmEgbGFzIG9jaG8gbGV0cmFzIGRlIMKrY29uc2VydmHCuy4=",
+        "RW1waWV6YSBwb3IgQyB5IHZpZW5lIGRlbCB2ZXJibyBjb252ZXJzYXIu"
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrQ2hhcmxhwrsgLyBhY2Npw7NuIGRlIGRpYWxvZ2FyIChDT05WRVJTQSkuIEFuYWdyYW1hICjCq3ZhcmlhY2nDs27CuykgZGUgQ09OU0VSVkEg4oaSIENPTlZFUlNBLg=="
+    },
+    {
+      "id": 63,
+      "printDate": "2026-12-28",
+      "publishDate": "2026-12-28",
+      "status": "scheduled",
+      "clue": "Séptimo arte oculto en bici negra (4)",
+      "answer": "Q0lORQ==",
+      "clueType": "hidden-word",
+      "difficulty": "medium",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtTw6lwdGltbyBhcnRlwrsu",
+        "wqtPY3VsdG8gZW7CuyBzZcOxYWxhIHVuYSBwYWxhYnJhIGVzY29uZGlkYS4=",
+        "RsOtamF0ZSBlbiBsYXMgbGV0cmFzIHNlZ3VpZGFzIGRlIMKrYmlDSSBORWdyYcK7Lg==",
+        "RW1waWV6YSBwb3IgQyB5IGFsbMOtIHNlIHByb3llY3RhbiBwZWzDrWN1bGFzLg=="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrU8OpcHRpbW8gYXJ0ZcK7IChDSU5FKS4gUGFsYWJyYSBvY3VsdGEgZW4gwqtiaVtDSSBORV1ncmHCuyDihpIgQ0lORS4="
+    },
+    {
+      "id": 64,
+      "printDate": "2026-12-29",
+      "publishDate": "2026-12-29",
+      "status": "scheduled",
+      "clue": "Diadema real o parte visible del diente (6)",
+      "answer": "Q09ST05B",
+      "clueType": "double-definition",
+      "difficulty": "medium",
+      "hintLevels": [
+        "RG9ibGUgZGVmaW5pY2nDs246IHJlYWxlemEgeSBvZG9udG9sb2fDrWEu",
+        "UHJpbWVyYSBwaXN0YTogYWRvcm5vIHF1ZSBsbGV2YSB1biBtb25hcmNhIGVuIGxhIGNhYmV6YS4=",
+        "U2VndW5kYSBwaXN0YTogcGFydGUgYmxhbmNhIGRlbCBkaWVudGUgbyBmdW5kYSBkZW50YWwu",
+        "RW1waWV6YSBwb3IgQy4="
+      ],
+      "explanation": "RG9ibGUgZGVmaW5pY2nDs246IENPUk9OQSBlcyBlbCBzw61tYm9sbyByZWFsIGVuIGxhIGNhYmV6YSB5IHRhbWJpw6luIGxhIHBhcnRlIHZpc2libGUgZGUgdW5hIHBpZXphIGRlbnRhbC4="
+    },
+    {
+      "id": 65,
+      "printDate": "2026-12-30",
+      "publishDate": "2026-12-30",
+      "status": "scheduled",
+      "clue": "Cítrico de Argentina revuelta (9)",
+      "answer": "VEFOR0VSSU5B",
+      "clueType": "anagram",
+      "difficulty": "hard",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtDw610cmljb8K7Lg==",
+        "wqtSZXZ1ZWx0YcK7IGluZGljYSB1biBhbmFncmFtYS4=",
+        "UmVvcmRlbmEgbGFzIG51ZXZlIGxldHJhcyBkZSDCq0FyZ2VudGluYcK7Lg==",
+        "RW1waWV6YSBwb3IgVCB5IHNlIHBhcmVjZSBtdWNobyBhIGxhIG1hbmRhcmluYS4="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrQ8OtdHJpY2/CuyAoVEFOR0VSSU5BKS4gQW5hZ3JhbWEgKMKrcmV2dWVsdGHCuykgZGUgQVJHRU5USU5BIOKGkiBUQU5HRVJJTkEu"
+    },
+    {
+      "id": 66,
+      "printDate": "2026-12-31",
+      "publishDate": "2026-12-31",
+      "status": "scheduled",
+      "clue": "Masa de agua dulce que encierra el habla gordo (4)",
+      "answer": "TEFHTw==",
+      "clueType": "hidden-word",
+      "difficulty": "medium",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtNYXNhIGRlIGFndWEgZHVsY2XCuy4=",
+        "wqtFbmNpZXJyYcK7IHNlw7FhbGEgdW5hIHBhbGFicmEgb2N1bHRhLg==",
+        "TWlyYSBlbCBjcnVjZSBlbnRyZSDCq2hhYkxBwrsgeSDCq0dPcmRvwrsu",
+        "RW1waWV6YSBwb3IgTCB5IGVzIG3DoXMgZ3JhbmRlIHF1ZSB1bmEgbGFndW5hLg=="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrTWFzYSBkZSBhZ3VhIGR1bGNlwrsgKExBR08pLiBQYWxhYnJhIG9jdWx0YSBlbiDCq2hhYltMQSBHT11yZG/CuyDihpIgTEFHTy4="
+    },
+    {
+      "id": 67,
+      "printDate": "2027-01-01",
+      "publishDate": "2027-01-01",
+      "status": "scheduled",
+      "clue": "País sudamericano nacido de un acuerdo roto (7)",
+      "answer": "RUNVQURPUg==",
+      "clueType": "anagram",
+      "difficulty": "medium",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtQYcOtcyBzdWRhbWVyaWNhbm/Cuy4=",
+        "wqtSb3Rvwrsgc2XDsWFsYSB1biBhbmFncmFtYS4=",
+        "UmVvcmRlbmEgbGFzIHNpZXRlIGxldHJhcyBkZSDCq2FjdWVyZG/Cuy4=",
+        "RW1waWV6YSBwb3IgRSB5IHN1IGNhcGl0YWwgZXMgUXVpdG8u"
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrUGHDrXMgc3VkYW1lcmljYW5vwrsgKEVDVUFET1IpLiBBbmFncmFtYSAowqtyb3RvwrspIGRlIEFDVUVSRE8g4oaSIEVDVUFET1Iu"
+    },
+    {
+      "id": 68,
+      "printDate": "2027-01-02",
+      "publishDate": "2027-01-02",
+      "status": "scheduled",
+      "clue": "Vehículo de dos ruedas en como todos (4)",
+      "answer": "TU9UTw==",
+      "clueType": "hidden-word",
+      "difficulty": "easy",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtWZWjDrWN1bG8gZGUgZG9zIHJ1ZWRhc8K7Lg==",
+        "wqtFbsK7IGluZGljYSB1bmEgcGFsYWJyYSBvY3VsdGEgZW4gbGEgZnJhc2Uu",
+        "TWlyYSBsYXMgbGV0cmFzIHNlZ3VpZGFzIGVuIMKrY29NTyBUT2Rvc8K7Lg==",
+        "RW1waWV6YSBwb3IgTSB5IGVzIGZvcm1hIGNvcnRhIGRlIG1vdG9jaWNsZXRhLg=="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrVmVow61jdWxvIGRlIGRvcyBydWVkYXPCuyAoTU9UTykuIFBhbGFicmEgb2N1bHRhIGVuIMKrY29bTU8gVE9dZG9zwrsg4oaSIE1PVE8u"
+    },
+    {
+      "id": 69,
+      "printDate": "2027-01-03",
+      "publishDate": "2027-01-03",
+      "status": "scheduled",
+      "clue": "Oculta tras un rescate caótico (7)",
+      "answer": "U0VDUkVUQQ==",
+      "clueType": "anagram",
+      "difficulty": "medium",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXN0w6EgYWwgcHJpbmNpcGlvOiDCq09jdWx0YcK7Lg==",
+        "wqtDYcOzdGljb8K7IGluZGljYSB1biBhbmFncmFtYS4=",
+        "UmVvcmRlbmEgbGFzIHNpZXRlIGxldHJhcyBkZSDCq3Jlc2NhdGXCuy4=",
+        "RW1waWV6YSBwb3IgUyB5IGRlc2NyaWJlIGFsZ28gY29uZmlkZW5jaWFsLg=="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrT2N1bHRhwrsgKFNFQ1JFVEEpLiBBbmFncmFtYSAowqtjYcOzdGljb8K7KSBkZSBSRVNDQVRFIOKGkiBTRUNSRVRBLg=="
+    },
+    {
+      "id": 70,
+      "printDate": "2027-01-04",
+      "publishDate": "2027-01-04",
+      "status": "scheduled",
+      "clue": "Lona náutica oculta en nave larga (4)",
+      "answer": "VkVMQQ==",
+      "clueType": "hidden-word",
+      "difficulty": "medium",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtMb25hIG7DoXV0aWNhwrsu",
+        "wqtPY3VsdGEgZW7CuyBpbmRpY2EgdW5hIHBhbGFicmEgZXNjb25kaWRhLg==",
+        "VW5lIGVsIGZpbmFsIGRlIMKrbmFWRcK7IHkgZWwgcHJpbmNpcGlvIGRlIMKrTEFyZ2HCuy4=",
+        "RW1waWV6YSBwb3IgViB5IHRhbWJpw6luIGlsdW1pbmEgY29uIGNlcmEu"
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrTG9uYSBuw6F1dGljYcK7IChWRUxBKS4gUGFsYWJyYSBvY3VsdGEgZW4gwqtuYVtWRSBMQV1yZ2HCuyDihpIgVkVMQS4="
+    },
+    {
+      "id": 71,
+      "printDate": "2027-01-05",
+      "publishDate": "2027-01-05",
+      "status": "scheduled",
+      "clue": "Suerte futura con sentido alterado (7)",
+      "answer": "REVTVElOTw==",
+      "clueType": "anagram",
+      "difficulty": "medium",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtTdWVydGUgZnV0dXJhwrsu",
+        "wqtBbHRlcmFkb8K7IHNlw7FhbGEgdW4gYW5hZ3JhbWEu",
+        "UmVvcmRlbmEgbGFzIHNpZXRlIGxldHJhcyBkZSDCq3NlbnRpZG/Cuy4=",
+        "RW1waWV6YSBwb3IgRCB5IHRhbWJpw6luIHNpZ25pZmljYSBtZXRhIGRlIHVuIHZpYWplLg=="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrU3VlcnRlIGZ1dHVyYcK7IChERVNUSU5PKS4gQW5hZ3JhbWEgKMKrYWx0ZXJhZG/CuykgZGUgU0VOVElETyDihpIgREVTVElOTy4="
+    },
+    {
+      "id": 72,
+      "printDate": "2027-01-06",
+      "publishDate": "2027-01-06",
+      "status": "scheduled",
+      "clue": "Vapor del cielo escondido en menú belga (4)",
+      "answer": "TlVCRQ==",
+      "clueType": "hidden-word",
+      "difficulty": "medium",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtWYXBvciBkZWwgY2llbG/Cuy4=",
+        "wqtFc2NvbmRpZG8gZW7CuyBzZcOxYWxhIHVuYSBwYWxhYnJhIG9jdWx0YS4=",
+        "QnVzY2EgY3VhdHJvIGxldHJhcyBzZWd1aWRhcyBlbiDCq21lTsOaIEJFbGdhwrsu",
+        "RW1waWV6YSBwb3IgTiB5IHRyYWUgbGEgbGx1dmlhLg=="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrVmFwb3IgZGVsIGNpZWxvwrsgKE5VQkUpLiBQYWxhYnJhIG9jdWx0YSBlbiDCq21lW07DmiBCRV1sZ2HCuyDihpIgTlVCRS4="
+    },
+    {
+      "id": 73,
+      "printDate": "2027-01-07",
+      "publishDate": "2027-01-07",
+      "status": "scheduled",
+      "clue": "Utensilio de cocina con rentas mezcladas (6)",
+      "answer": "U0FSVEVO",
+      "clueType": "anagram",
+      "difficulty": "medium",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtVdGVuc2lsaW8gZGUgY29jaW5hwrsu",
+        "wqtNZXpjbGFkYXPCuyBpbmRpY2EgdW4gYW5hZ3JhbWEu",
+        "UmVvcmRlbmEgbGFzIHNlaXMgbGV0cmFzIGRlIMKrcmVudGFzwrsu",
+        "RW1waWV6YSBwb3IgUyB5IHNpcnZlIHBhcmEgZnJlw61yLg=="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrVXRlbnNpbGlvIGRlIGNvY2luYcK7IChTQVJUw4lOKS4gQW5hZ3JhbWEgKMKrbWV6Y2xhZGFzwrspIGRlIFJFTlRBUyDihpIgU0FSVEVOLg=="
+    },
+    {
+      "id": 74,
+      "printDate": "2027-01-08",
+      "publishDate": "2027-01-08",
+      "status": "scheduled",
+      "clue": "Vivienda construida con armado distinto (6)",
+      "answer": "TU9SQURB",
+      "clueType": "anagram",
+      "difficulty": "hard",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtWaXZpZW5kYcK7Lg==",
+        "wqtEaXN0aW50b8K7IGluZGljYSB1biBhbmFncmFtYS4=",
+        "UmVvcmRlbmEgbGFzIHNlaXMgbGV0cmFzIGRlIMKrYXJtYWRvwrsu",
+        "RW1waWV6YSBwb3IgTSB5IGVzIHNpbsOzbmltbyBsaXRlcmFyaW8gZGUgaG9nYXIu"
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrVml2aWVuZGHCuyAoTU9SQURBKS4gQW5hZ3JhbWEgKMKrZGlzdGludG/CuykgZGUgQVJNQURPIOKGkiBNT1JBREEu"
+    },
+    {
+      "id": 75,
+      "printDate": "2027-01-09",
+      "publishDate": "2027-01-09",
+      "status": "scheduled",
+      "clue": "Muro levantado por padre confundido (5)",
+      "answer": "UEFSRUQ=",
+      "clueType": "anagram",
+      "difficulty": "easy",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtNdXJvwrsu",
+        "wqtDb25mdW5kaWRvwrsgc2XDsWFsYSB1biBhbmFncmFtYS4=",
+        "UmVvcmRlbmEgbGFzIGNpbmNvIGxldHJhcyBkZSDCq3BhZHJlwrsu",
+        "RW1waWV6YSBwb3IgUCB5IGRpdmlkZSBoYWJpdGFjaW9uZXMu"
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrTXVyb8K7IChQQVJFRCkuIEFuYWdyYW1hICjCq2NvbmZ1bmRpZG/CuykgZGUgUEFEUkUg4oaSIFBBUkVELg=="
+    },
+    {
+      "id": 76,
+      "printDate": "2027-01-10",
+      "publishDate": "2027-01-10",
+      "status": "scheduled",
+      "clue": "Entrada facial en un cabo torcido (4)",
+      "answer": "Qk9DQQ==",
+      "clueType": "anagram",
+      "difficulty": "easy",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtFbnRyYWRhIGZhY2lhbMK7Lg==",
+        "wqtUb3JjaWRvwrsgaW5kaWNhIHVuIGFuYWdyYW1hLg==",
+        "UmVvcmRlbmEgbGFzIGN1YXRybyBsZXRyYXMgZGUgwqtjYWJvwrsu",
+        "RW1waWV6YSBwb3IgQiB5IHNpcnZlIHBhcmEgaGFibGFyIHkgY29tZXIu"
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrRW50cmFkYSBmYWNpYWzCuyAoQk9DQSkuIEFuYWdyYW1hICjCq3RvcmNpZG/CuykgZGUgQ0FCTyDihpIgQk9DQS4="
+    },
+    {
+      "id": 77,
+      "printDate": "2027-01-11",
+      "publishDate": "2027-01-11",
+      "status": "scheduled",
+      "clue": "Cubierta de frasco con pata agitada (4)",
+      "answer": "VEFQQQ==",
+      "clueType": "anagram",
+      "difficulty": "easy",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtDdWJpZXJ0YSBkZSBmcmFzY2/Cuy4=",
+        "wqtBZ2l0YWRhwrsgaW5kaWNhIHVuIGFuYWdyYW1hLg==",
+        "UmVvcmRlbmEgbGFzIGN1YXRybyBsZXRyYXMgZGUgwqtwYXRhwrsu",
+        "RW1waWV6YSBwb3IgVCB5IGNpZXJyYSBvbGxhcyBvIGJvdGVsbGFzLg=="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrQ3ViaWVydGEgZGUgZnJhc2NvwrsgKFRBUEEpLiBBbmFncmFtYSAowqthZ2l0YWRhwrspIGRlIFBBVEEg4oaSIFRBUEEu"
+    },
+    {
+      "id": 78,
+      "printDate": "2027-01-12",
+      "publishDate": "2027-01-12",
+      "status": "scheduled",
+      "clue": "Depredador del bosque en un bolo suelto (4)",
+      "answer": "TE9CTw==",
+      "clueType": "anagram",
+      "difficulty": "easy",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtEZXByZWRhZG9yIGRlbCBib3NxdWXCuy4=",
+        "wqtTdWVsdG/CuyBpbmRpY2EgdW4gYW5hZ3JhbWEu",
+        "UmVvcmRlbmEgbGFzIGN1YXRybyBsZXRyYXMgZGUgwqtib2xvwrsu",
+        "RW1waWV6YSBwb3IgTCB5IGHDumxsYSBhIGxhIGx1bmEu"
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrRGVwcmVkYWRvciBkZWwgYm9zcXVlwrsgKExPQk8pLiBBbmFncmFtYSAowqtzdWVsdG/CuykgZGUgQk9MTyDihpIgTE9CTy4="
+    },
+    {
+      "id": 79,
+      "printDate": "2027-01-13",
+      "publishDate": "2027-01-13",
+      "status": "scheduled",
+      "clue": "Res de granja en una cava revuelta (4)",
+      "answer": "VkFDQQ==",
+      "clueType": "anagram",
+      "difficulty": "easy",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtSZXMgZGUgZ3Jhbmphwrsu",
+        "wqtSZXZ1ZWx0YcK7IHNlw7FhbGEgdW4gYW5hZ3JhbWEu",
+        "UmVvcmRlbmEgbGFzIGxldHJhcyBkZSDCq2NhdmHCuy4=",
+        "RW1waWV6YSBwb3IgViB5IGRhIGxlY2hlLg=="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrUmVzIGRlIGdyYW5qYcK7IChWQUNBKS4gQW5hZ3JhbWEgKMKrcmV2dWVsdGHCuykgZGUgQ0FWQSDihpIgVkFDQS4="
+    },
+    {
+      "id": 80,
+      "printDate": "2027-01-14",
+      "publishDate": "2027-01-14",
+      "status": "scheduled",
+      "clue": "Fruto tropical de aspecto magno cambiado (5)",
+      "answer": "TUFOR08=",
+      "clueType": "anagram",
+      "difficulty": "medium",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtGcnV0byB0cm9waWNhbMK7Lg==",
+        "wqtDYW1iaWFkb8K7IGluZGljYSB1biBhbmFncmFtYS4=",
+        "UmVvcmRlbmEgbGFzIGNpbmNvIGxldHJhcyBkZSDCq21hZ25vwrsu",
+        "RW1waWV6YSBwb3IgTSB5IGVzIGR1bGNlIHkgYW1hcmlsbG8gcG9yIGRlbnRyby4="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrRnJ1dG8gdHJvcGljYWzCuyAoTUFOR08pLiBBbmFncmFtYSAowqtjYW1iaWFkb8K7KSBkZSBNQUdOTyDihpIgTUFOR08u"
+    },
+    {
+      "id": 81,
+      "printDate": "2027-01-15",
+      "publishDate": "2027-01-15",
+      "status": "scheduled",
+      "clue": "Firmamento azul en un liceo transformado (5)",
+      "answer": "Q0lFTE8=",
+      "clueType": "anagram",
+      "difficulty": "medium",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtGaXJtYW1lbnRvIGF6dWzCuy4=",
+        "wqtUcmFuc2Zvcm1hZG/CuyBpbmRpY2EgdW4gYW5hZ3JhbWEu",
+        "UmVvcmRlbmEgbGFzIGNpbmNvIGxldHJhcyBkZSDCq2xpY2Vvwrsu",
+        "RW1waWV6YSBwb3IgQyB5IGFsbMOtIGJyaWxsYW4gbGFzIG51YmVzIHkgZXN0cmVsbGFzLg=="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrRmlybWFtZW50byBhenVswrsgKENJRUxPKS4gQW5hZ3JhbWEgKMKrdHJhbnNmb3JtYWRvwrspIGRlIExJQ0VPIOKGkiBDSUVMTy4="
+    },
+    {
+      "id": 82,
+      "printDate": "2027-01-16",
+      "publishDate": "2027-01-16",
+      "status": "scheduled",
+      "clue": "Bosque tropical con velas agitadas (5)",
+      "answer": "U0VMVkE=",
+      "clueType": "anagram",
+      "difficulty": "medium",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtCb3NxdWUgdHJvcGljYWzCuy4=",
+        "wqtBZ2l0YWRhc8K7IHNlw7FhbGEgdW4gYW5hZ3JhbWEu",
+        "UmVvcmRlbmEgbGFzIGNpbmNvIGxldHJhcyBkZSDCq3ZlbGFzwrsu",
+        "RW1waWV6YSBwb3IgUywgY29tbyBsYSBBbWF6w7NuaWNhLg=="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrQm9zcXVlIHRyb3BpY2FswrsgKFNFTFZBKS4gQW5hZ3JhbWEgKMKrYWdpdGFkYXPCuykgZGUgVkVMQVMg4oaSIFNFTFZBLg=="
+    },
+    {
+      "id": 83,
+      "printDate": "2027-01-17",
+      "publishDate": "2027-01-17",
+      "status": "scheduled",
+      "clue": "Litoral marítimo de actos desordenados (5)",
+      "answer": "Q09TVEE=",
+      "clueType": "anagram",
+      "difficulty": "medium",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtMaXRvcmFsIG1hcsOtdGltb8K7Lg==",
+        "wqtEZXNvcmRlbmFkb3PCuyBpbmRpY2EgdW4gYW5hZ3JhbWEu",
+        "UmVvcmRlbmEgbGFzIGNpbmNvIGxldHJhcyBkZSDCq2FjdG9zwrsu",
+        "RW1waWV6YSBwb3IgQyB5IGJvcmRlYSBlbCBvY8OpYW5vLg=="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrTGl0b3JhbCBtYXLDrXRpbW/CuyAoQ09TVEEpLiBBbmFncmFtYSAowqtkZXNvcmRlbmFkb3PCuykgZGUgQUNUT1Mg4oaSIENPU1RBLg=="
+    },
+    {
+      "id": 84,
+      "printDate": "2027-01-18",
+      "publishDate": "2027-01-18",
+      "status": "scheduled",
+      "clue": "Aguacate en el sur, plata mezclada (5)",
+      "answer": "UEFMVEE=",
+      "clueType": "anagram",
+      "difficulty": "medium",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtBZ3VhY2F0ZSBlbiBlbCBzdXLCuy4=",
+        "wqtNZXpjbGFkYcK7IGluZGljYSB1biBhbmFncmFtYS4=",
+        "UmVvcmRlbmEgbGFzIGNpbmNvIGxldHJhcyBkZSDCq3BsYXRhwrsu",
+        "RW1waWV6YSBwb3IgUDsgYXPDrSBzZSBsbGFtYSBhbCBhZ3VhY2F0ZSBlbiBBcmdlbnRpbmEsIENoaWxlIHkgUGVyw7ou"
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrQWd1YWNhdGUgZW4gZWwgc3VywrsgKFBBTFRBKS4gQW5hZ3JhbWEgKMKrbWV6Y2xhZGHCuykgZGUgUExBVEEg4oaSIFBBTFRBLg=="
+    },
+    {
+      "id": 85,
+      "printDate": "2027-01-19",
+      "publishDate": "2027-01-19",
+      "status": "scheduled",
+      "clue": "Aeronave preparada para novia inquieta (5)",
+      "answer": "QVZJT04=",
+      "clueType": "anagram",
+      "difficulty": "easy",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtBZXJvbmF2ZcK7Lg==",
+        "wqtJbnF1aWV0YcK7IGluZGljYSB1biBhbmFncmFtYS4=",
+        "UmVvcmRlbmEgbGFzIGNpbmNvIGxldHJhcyBkZSDCq25vdmlhwrsu",
+        "RW1waWV6YSBwb3IgQSB5IGRlc3BlZ2EgZGVzZGUgdW4gYWVyb3B1ZXJ0by4="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrQWVyb25hdmXCuyAoQVZJw5NOKS4gQW5hZ3JhbWEgKMKraW5xdWlldGHCuykgZGUgTk9WSUEg4oaSIEFWSU9OLg=="
+    },
+    {
+      "id": 86,
+      "printDate": "2027-01-20",
+      "publishDate": "2027-01-20",
+      "status": "scheduled",
+      "clue": "Instrumento de teclas que opina distinto (5)",
+      "answer": "UElBTk8=",
+      "clueType": "anagram",
+      "difficulty": "easy",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtJbnN0cnVtZW50byBkZSB0ZWNsYXPCuy4=",
+        "wqtEaXN0aW50b8K7IHNlw7FhbGEgdW4gYW5hZ3JhbWEu",
+        "UmVvcmRlbmEgbGFzIGNpbmNvIGxldHJhcyBkZSDCq29waW5hwrsu",
+        "RW1waWV6YSBwb3IgUCB5IHRpZW5lIHRlY2xhcyBibGFuY2FzIHkgbmVncmFzLg=="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrSW5zdHJ1bWVudG8gZGUgdGVjbGFzwrsgKFBJQU5PKS4gQW5hZ3JhbWEgKMKrZGlzdGludG/CuykgZGUgT1BJTkEg4oaSIFBJQU5PLg=="
+    },
+    {
+      "id": 87,
+      "printDate": "2027-01-21",
+      "publishDate": "2027-01-21",
+      "status": "scheduled",
+      "clue": "Infusión rioplatense en un tema revuelto (4)",
+      "answer": "TUFURQ==",
+      "clueType": "anagram",
+      "difficulty": "easy",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtJbmZ1c2nDs24gcmlvcGxhdGVuc2XCuy4=",
+        "wqtSZXZ1ZWx0b8K7IGluZGljYSB1biBhbmFncmFtYS4=",
+        "UmVvcmRlbmEgbGFzIGN1YXRybyBsZXRyYXMgZGUgwqt0ZW1hwrsu",
+        "RW1waWV6YSBwb3IgTSB5IHNlIHRvbWEgY29uIGJvbWJpbGxhLg=="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrSW5mdXNpw7NuIHJpb3BsYXRlbnNlwrsgKE1BVEUpLiBBbmFncmFtYSAowqtyZXZ1ZWx0b8K7KSBkZSBURU1BIOKGkiBNQVRFLg=="
+    },
+    {
+      "id": 88,
+      "printDate": "2027-01-22",
+      "publishDate": "2027-01-22",
+      "status": "scheduled",
+      "clue": "Temor nacido de un medio confuso (5)",
+      "answer": "TUlFRE8=",
+      "clueType": "anagram",
+      "difficulty": "medium",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtUZW1vcsK7Lg==",
+        "wqtDb25mdXNvwrsgaW5kaWNhIHVuIGFuYWdyYW1hLg==",
+        "UmVvcmRlbmEgbGFzIGNpbmNvIGxldHJhcyBkZSDCq21lZGlvwrsu",
+        "RW1waWV6YSBwb3IgTSB5IGVzIHNpbsOzbmltbyBkZSBzdXN0byBvIHBhdm9yLg=="
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrVGVtb3LCuyAoTUlFRE8pLiBBbmFncmFtYSAowqtjb25mdXNvwrspIGRlIE1FRElPIOKGkiBNSUVETy4="
+    },
+    {
+      "id": 89,
+      "printDate": "2027-01-23",
+      "publishDate": "2027-01-23",
+      "status": "scheduled",
+      "clue": "Cuarto mes del año, libra alterada (5)",
+      "answer": "QUJSSUw=",
+      "clueType": "anagram",
+      "difficulty": "easy",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtDdWFydG8gbWVzIGRlbCBhw7Fvwrsu",
+        "wqtBbHRlcmFkYcK7IGluZGljYSB1biBhbmFncmFtYS4=",
+        "UmVvcmRlbmEgbGFzIGNpbmNvIGxldHJhcyBkZSDCq2xpYnJhwrsu",
+        "RW1waWV6YSBwb3IgQSB5IHNpZ3VlIGEgbWFyem8u"
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrQ3VhcnRvIG1lcyBkZWwgYcOxb8K7IChBQlJJTCkuIEFuYWdyYW1hICjCq2FsdGVyYWRhwrspIGRlIExJQlJBIOKGkiBBQlJJTC4="
+    },
+    {
+      "id": 90,
+      "printDate": "2027-01-24",
+      "publishDate": "2027-01-24",
+      "status": "scheduled",
+      "clue": "Tranquilidad que clama cambio (5)",
+      "answer": "Q0FMTUE=",
+      "clueType": "anagram",
+      "difficulty": "medium",
+      "hintLevels": [
+        "TGEgZGVmaW5pY2nDs24gZXMgwqtUcmFucXVpbGlkYWTCuy4=",
+        "wqtDYW1iaW/CuyBpbmRpY2EgdW4gYW5hZ3JhbWEu",
+        "UmVvcmRlbmEgbGFzIGNpbmNvIGxldHJhcyBkZSDCq2NsYW1hwrsu",
+        "RW1waWV6YSBwb3IgQyB5IGVzIGxvIG9wdWVzdG8gYWwgbmVydmlvc2lzbW8u"
+      ],
+      "explanation": "RGVmaW5pY2nDs246IMKrVHJhbnF1aWxpZGFkwrsgKENBTE1BKS4gQW5hZ3JhbWEgKMKrY2FtYmlvwrspIGRlIENMQU1BIOKGkiBDQUxNQS4="
+    }
+  ]
+}
