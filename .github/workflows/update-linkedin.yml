@@ -62,4 +62,12 @@ jobs:
           git add data/linkedin/puzzles.json data/linkedin/incoming.json
           DATE=$(date -u +"%Y-%m-%d")
           git commit -m "data: update linkedin games answers for ${DATE}"
-          git push
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin main
+            if git push; then
+              exit 0
+            fi
+            echo "Push attempt $i failed, retrying..."
+            sleep 5
+          done
+          exit 1

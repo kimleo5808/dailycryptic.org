@@ -2,8 +2,8 @@ name: Update Strands Puzzle
 
 on:
   schedule:
-    # Run at 05:30 UTC daily (12:30 AM ET, 30 min after NYT reset)
-    - cron: "30 5 * * *"
+    # Run at 05:36 UTC daily (staggered from Connections/Wordle to avoid push races)
+    - cron: "36 5 * * *"
   workflow_dispatch: # Allow manual trigger
 
 jobs:
@@ -51,4 +51,12 @@ jobs:
           git add data/strands/puzzles.json data/strands/boards.json
           DATE=$(date -u +"%Y-%m-%d")
           git commit -m "data: update strands puzzle for ${DATE}"
-          git push
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin main
+            if git push; then
+              exit 0
+            fi
+            echo "Push attempt $i failed, retrying..."
+            sleep 5
+          done
+          exit 1

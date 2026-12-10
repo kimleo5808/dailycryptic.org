@@ -77,7 +77,8 @@ export async function generateMetadata({
     ],
     locale: locale as Locale,
     path: `/daily-solution/${date}`,
-    canonicalUrl: `/daily-solution/${date}`,
+    // Consolidate ranking signals onto the primary puzzle page to prevent keyword cannibalization.
+    canonicalUrl: `/minute-cryptic/${date}`,
   });
 }
 
