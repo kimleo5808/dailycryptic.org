@@ -304,191 +304,216 @@ export default async function HomeComponent() {
       <section className="border-y border-border bg-muted/30 py-12">
         <div className="mx-auto w-full max-w-4xl px-4 sm:px-6 lg:px-8">
           <h2 className="font-heading text-2xl font-bold text-foreground sm:text-3xl">
-            What Is Minute Cryptic in a Daily Cryptic Format?
+            How a Daily Cryptic Clue Works
           </h2>
           <p className="mt-4 leading-relaxed text-muted-foreground">
-            A minute cryptic is a short daily cryptic challenge designed for
-            consistent practice. You solve one clue at a time, check your
-            answer, and learn from a clear explanation. This format keeps
-            cryptic solving approachable while preserving real clue mechanics.
+            A minute cryptic gives you a single cryptic crossword clue to crack
+            in one short sitting. Every daily cryptic splits cleanly into two
+            halves that point to the same answer: a straight{" "}
+            <strong>definition</strong> (almost always at the start or end) and
+            a <strong>wordplay</strong> instruction that builds the exact
+            letters. The number in parentheses tells you the answer length.
           </p>
           <p className="mt-4 leading-relaxed text-muted-foreground">
-            Whether you are here for a quick answer check or a full unaided
-            solve, this homepage is built to cover three needs: play now, learn
-            the method, and verify with confidence.
-          </p>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            You do not need a full crossword grid to build cryptic skill. A
-            single minute cryptic clue still trains definition reading, wordplay
-            recognition, indicator spotting, and final validation. The smaller
-            format removes friction while keeping the thinking process intact.
-          </p>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            Dailycryptic focuses on a practical daily cryptic habit: solve one
-            minute cryptic clue each day, use hints only when needed, and
-            review explanation quality after each attempt. This creates steady
-            progress for beginners and gives experienced solvers a compact daily
-            workout.
+            Read today&apos;s daily cryptic above once for its surface sentence,
+            then forget the story and look for the split. If you get stuck,
+            open one progressive hint at a time rather than jumping straight to
+            the reveal.
           </p>
 
-          <h3 className="mt-10 font-heading text-xl font-semibold text-foreground">
-            Play Today&apos;s Minute Cryptic
-          </h3>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            Start with the clue in the hero section above. Read it once for
-            natural meaning, then read it again for structure. In most minute
-            cryptic clues, one side acts as definition and the other side
-            provides wordplay instructions.
-          </p>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            When your first attempt feels uncertain, do not jump straight to the
-            final answer. Use the minute cryptic hints panel one level at a
-            time. Progressive hints preserve challenge and make each clue more
-            educational.
-          </p>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            However you arrived, this page gives you a clean solve-first flow:
-            attempt, hint, check, then explanation.
-          </p>
-
-          <h2 className="mt-12 font-heading text-2xl font-bold text-foreground sm:text-3xl">
-            How To Play Minute Cryptic
+          <h2 className="mt-10 font-heading text-2xl font-bold text-foreground sm:text-3xl">
+            Four Classic Clue Types With Worked Examples
           </h2>
-          <h3 className="mt-8 font-heading text-xl font-semibold text-foreground">
-            1. Find the Definition
-          </h3>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            The fastest way to improve at minute cryptic solving is to identify
-            likely definition candidates first. In many clues, the definition is
-            near the beginning or the end. Once you suspect a definition, test
-            whether a candidate answer fits both meaning and letter length.
-          </p>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            A correct minute cryptic solve should never depend on vague guesswork
-            alone. The definition must be fair when revealed, and the wordplay
-            must independently justify the same answer.
+          <p className="mt-3 leading-relaxed text-muted-foreground">
+            Most puzzles in our daily cryptic library rely on a small core of
+            mechanisms. Seeing real clues pulled apart is the quickest way to
+            spot them on your own:
           </p>
 
-          <h3 className="mt-8 font-heading text-xl font-semibold text-foreground">
-            2. Parse Wordplay Like Instructions
-          </h3>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            Treat each minute cryptic clue as a set of operations. Indicators
-            signal what to do, and fodder provides letters or parts to transform.
-            You might need to rearrange letters, insert one part inside another,
-            combine segments, or use a second definition.
-          </p>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            This approach is the foundation of how to play minute cryptic at a
-            higher level. Instead of reading clues as decorative language, you
-            read them as executable structure.
-          </p>
+          <div className="mt-5 overflow-x-auto rounded-xl border border-border bg-card">
+            <table className="w-full min-w-[600px] text-left text-sm">
+              <thead className="border-b border-border bg-muted/50 text-xs uppercase tracking-wide text-muted-foreground">
+                <tr>
+                  <th className="px-4 py-3 font-semibold">Clue Type</th>
+                  <th className="px-4 py-3 font-semibold">Example Clue</th>
+                  <th className="px-4 py-3 font-semibold">How It Parses</th>
+                  <th className="px-4 py-3 font-semibold">Answer</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-border text-muted-foreground">
+                <tr>
+                  <td className="px-4 py-3 font-semibold text-foreground">
+                    Anagram
+                  </td>
+                  <td className="px-4 py-3">
+                    Players from carthorse running loose (9)
+                  </td>
+                  <td className="px-4 py-3">
+                    Definition: <em>Players</em>. &ldquo;Running loose&rdquo;
+                    anagrams <strong>CARTHORSE</strong>.
+                  </td>
+                  <td className="px-4 py-3 font-mono font-bold text-primary">
+                    ORCHESTRA
+                  </td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-3 font-semibold text-foreground">
+                    Container
+                  </td>
+                  <td className="px-4 py-3">
+                    Swift learner held by feet (5)
+                  </td>
+                  <td className="px-4 py-3">
+                    Definition: <em>Swift</em>. <strong>L</strong> (learner)
+                    inside <strong>FEET</strong> → F-L-EET.
+                  </td>
+                  <td className="px-4 py-3 font-mono font-bold text-primary">
+                    FLEET
+                  </td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-3 font-semibold text-foreground">
+                    Charade
+                  </td>
+                  <td className="px-4 py-3">
+                    Freight vehicle leaves in order (5)
+                  </td>
+                  <td className="px-4 py-3">
+                    Definition: <em>Freight</em>. <strong>CAR</strong> (vehicle)
+                    + <strong>GO</strong> (leaves) joined in reading order.
+                  </td>
+                  <td className="px-4 py-3 font-mono font-bold text-primary">
+                    CARGO
+                  </td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-3 font-semibold text-foreground">
+                    Double Definition
+                  </td>
+                  <td className="px-4 py-3">Brand new herb (4)</td>
+                  <td className="px-4 py-3">
+                    Two straight meanings side by side: <em>brand new</em>{" "}
+                    (mint condition) and <em>herb</em>.
+                  </td>
+                  <td className="px-4 py-3 font-mono font-bold text-primary">
+                    MINT
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
 
-          <h3 className="mt-8 font-heading text-xl font-semibold text-foreground">
-            3. Confirm Both Sides Before Checking
-          </h3>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            Before clicking check, confirm two things: the answer matches the
-            definition, and the parse matches the wordplay. If only one side
-            works, keep testing alternatives. This habit prevents most near
-            misses in minute cryptic puzzles.
-          </p>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            Strong minute cryptic practice is not just speed. It is proof. The
-            more often you prove both sides, the faster and more accurate your
-            solving becomes.
-          </p>
-
-          <h2 className="mt-12 font-heading text-2xl font-bold text-foreground sm:text-3xl">
-            Minute Cryptic Hints and Common Clue Types
+          <h2 className="mt-10 font-heading text-2xl font-bold text-foreground sm:text-3xl">
+            Common Indicator Words to Watch For
           </h2>
-          <h3 className="mt-8 font-heading text-xl font-semibold text-foreground">
-            Anagram Clues
-          </h3>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            Anagrams are common in minute cryptic sets because they train
-            indicator awareness quickly. Look for words suggesting change,
-            disorder, or movement. Then verify that fodder letters match answer
-            letters exactly.
+          <p className="mt-3 leading-relaxed text-muted-foreground">
+            Indicators are the verbs and adjectives that tell you what to do
+            with the neighbouring letters. Keep these common signals handy when
+            tackling a daily cryptic:
           </p>
-          <h3 className="mt-8 font-heading text-xl font-semibold text-foreground">
-            Container Clues
-          </h3>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            Container clues place one element inside another. In minute cryptic
-            solving, these clues reward careful structure reading. Position and
-            order matter, so always check the final letter sequence.
-          </p>
-          <h3 className="mt-8 font-heading text-xl font-semibold text-foreground">
-            Charade Clues
-          </h3>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            Charade clues build answers by joining smaller units. They are a core
-            minute cryptic pattern because they reinforce segmentation and
-            abbreviation awareness.
-          </p>
-          <h3 className="mt-8 font-heading text-xl font-semibold text-foreground">
-            Double Definition Clues
-          </h3>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            Double definitions use two meanings for one answer. In a minute
-            cryptic context, these clues are compact but often subtle. If one
-            reading feels obvious, verify the second reading before final check.
-          </p>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            The minute cryptic hints flow is designed to support all these clue
-            types. Use hints as learning prompts, not as instant reveal buttons.
-          </p>
+          <div className="mt-4 grid gap-3 sm:grid-cols-2">
+            <div className="rounded-xl border border-border bg-card p-4">
+              <h3 className="font-heading text-sm font-bold text-foreground">
+                Anagram signals
+              </h3>
+              <p className="mt-1.5 text-sm text-muted-foreground">
+                broken, tangled, wild, running loose, drunk, mixed, reformed,
+                out of order
+              </p>
+            </div>
+            <div className="rounded-xl border border-border bg-card p-4">
+              <h3 className="font-heading text-sm font-bold text-foreground">
+                Container signals
+              </h3>
+              <p className="mt-1.5 text-sm text-muted-foreground">
+                holding, swallowing, inside, around, gripping, wearing,
+                capturing
+              </p>
+            </div>
+            <div className="rounded-xl border border-border bg-card p-4">
+              <h3 className="font-heading text-sm font-bold text-foreground">
+                Hidden-word signals
+              </h3>
+              <p className="mt-1.5 text-sm text-muted-foreground">
+                some of, part of, buried in, concealed by, seen within, held by
+              </p>
+            </div>
+            <div className="rounded-xl border border-border bg-card p-4">
+              <h3 className="font-heading text-sm font-bold text-foreground">
+                Reversal &amp; deletion signals
+              </h3>
+              <p className="mt-1.5 text-sm text-muted-foreground">
+                back, returned, reflected, retreating (reversal); headless,
+                short, losing, stripped (deletion)
+              </p>
+            </div>
+          </div>
 
-          <h2 className="mt-12 font-heading text-2xl font-bold text-foreground sm:text-3xl">
-            Minute Cryptic Answer Today and No-Spoiler Solving
+          <h2 className="mt-10 font-heading text-2xl font-bold text-foreground sm:text-3xl">
+            Three-Step Solving Routine
           </h2>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            Some players just need quick verification of today&apos;s answer,
-            while others want the full solve-first experience. Our structure
-            supports both paths.
-          </p>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            We recommend a no-spoiler sequence: attempt first, open one hint,
-            attempt again, then check answer. This keeps minute cryptic solving
-            rewarding while still making help available.
-          </p>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            For direct daily play, visit{" "}
+          <ol className="mt-4 space-y-3 text-sm leading-relaxed text-muted-foreground">
+            <li>
+              <strong className="text-foreground">
+                1. Test both ends for the definition.
+              </strong>{" "}
+              In almost every cryptic clue, the definition sits at the
+              very beginning or the very end — never buried in the middle.
+            </li>
+            <li>
+              <strong className="text-foreground">
+                2. Count the fodder letters.
+              </strong>{" "}
+              If an indicator hints at an anagram or hidden word, check whether
+              the adjacent letters match the enumeration before guessing.
+            </li>
+            <li>
+              <strong className="text-foreground">
+                3. Prove both halves before submitting.
+              </strong>{" "}
+              A fair clue never leaves spare letters behind. If your guess fits
+              the meaning but not the wordplay, try another angle or open one
+              hint.
+            </li>
+          </ol>
+
+          <p className="mt-5 text-sm leading-relaxed text-muted-foreground">
+            Ready to keep going after today&apos;s solve? Jump into{" "}
             <Link
               href="/minute-cryptic-today"
               className="font-semibold text-primary hover:text-primary/80"
             >
               Minute Cryptic Today
-            </Link>
-            . If you specifically need archive pages with answers and dates, use{" "}
+            </Link>{" "}
+            for the full breakdown, browse past dates in the{" "}
             <Link
               href="/minute-cryptic"
               className="font-semibold text-primary hover:text-primary/80"
             >
               Minute Cryptic Archive
             </Link>
+            , or practice non-stop in{" "}
+            <Link
+              href="/minute-cryptic-unlimited"
+              className="font-semibold text-primary hover:text-primary/80"
+            >
+              Minute Cryptic Unlimited
+            </Link>
+            . Beginners can also review our{" "}
+            <Link
+              href="/how-to-play-minute-cryptic"
+              className="font-semibold text-primary hover:text-primary/80"
+            >
+              solving guide
+            </Link>{" "}
+            and{" "}
+            <Link
+              href="/cryptic-indicators"
+              className="font-semibold text-primary hover:text-primary/80"
+            >
+              indicator list
+            </Link>
             .
-          </p>
-
-          <h2 className="mt-12 font-heading text-2xl font-bold text-foreground sm:text-3xl">
-            Minute Cryptic Archive for Skill Building
-          </h2>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            The minute cryptic archive is where daily progress compounds. One
-            clue a day is effective, but short archive sets create faster pattern
-            recognition. You can catch up on missed dates and practice specific
-            clue types in sequence.
-          </p>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            If your goal is long-term improvement, run archive sessions in small
-            blocks: solve three to five minute cryptic clues, review
-            explanations, and note one recurring mistake.
-          </p>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            If you want continuity — catching up on missed dates or replaying
-            older clues in order — date-based archive access provides exactly
-            that.
           </p>
 
           <h2 className="mt-12 font-heading text-2xl font-bold text-foreground sm:text-3xl">
@@ -497,53 +522,36 @@ export default async function HomeComponent() {
           <div className="mt-6 space-y-3">
             <details className="rounded-xl border border-border bg-card p-4 transition open:bg-primary/5">
               <summary className="cursor-pointer list-none text-sm font-semibold text-foreground">
-                Is minute cryptic free to play?
+                Is minute cryptic free to play here?
               </summary>
               <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                Yes. You can play the daily minute cryptic clue in our daily
-                cryptic format and browse archive entries without creating an
-                account.
+                Yes. Today&apos;s daily cryptic, the full archive, and unlimited
+                practice mode are all free with no sign-up or paywall.
               </p>
             </details>
             <details className="rounded-xl border border-border bg-card p-4 transition open:bg-primary/5">
               <summary className="cursor-pointer list-none text-sm font-semibold text-foreground">
-                Do I need an account for minute cryptic today?
+                How do the progressive hints work?
               </summary>
               <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                No. Daily cryptic play is open. You can attempt, reveal hints,
-                and check answers without sign-up.
+                Every puzzle has four hint levels, moving from broad direction
+                (where the definition sits) to mechanism, structure, and a
+                starting-letter nudge. You reveal one level at a time.
               </p>
             </details>
             <details className="rounded-xl border border-border bg-card p-4 transition open:bg-primary/5">
               <summary className="cursor-pointer list-none text-sm font-semibold text-foreground">
-                How do minute cryptic hints work?
+                What does &ldquo;par&rdquo; mean on the puzzle board?
               </summary>
               <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                Hints are progressive. Reveal one level at a time so you keep
-                the challenge and still get targeted guidance.
+                Par tracks how many hint steps you have used out of the
+                available levels — solving at step 1 means you cracked the clue
+                unaided.
               </p>
             </details>
             <details className="rounded-xl border border-border bg-card p-4 transition open:bg-primary/5">
               <summary className="cursor-pointer list-none text-sm font-semibold text-foreground">
-                What does &quot;par&quot; mean in minute cryptic discussions?
-              </summary>
-              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                It usually refers to an expected benchmark for solve speed or
-                challenge level in a specific format, not a universal rule.
-              </p>
-            </details>
-            <details className="rounded-xl border border-border bg-card p-4 transition open:bg-primary/5">
-              <summary className="cursor-pointer list-none text-sm font-semibold text-foreground">
-                Where can I find minute cryptic answer today?
-              </summary>
-              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                Use the daily puzzle flow first, then reveal answer if needed.
-                You can also browse date pages in the archive for past answers.
-              </p>
-            </details>
-            <details className="rounded-xl border border-border bg-card p-4 transition open:bg-primary/5">
-              <summary className="cursor-pointer list-none text-sm font-semibold text-foreground">
-                Where can I find past minute cryptics?
+                Where can I play past daily cryptic clues?
               </summary>
               <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
                 Open the{" "}
@@ -551,218 +559,29 @@ export default async function HomeComponent() {
                   href="/minute-cryptic"
                   className="font-semibold text-primary hover:text-primary/80"
                 >
-                  archive page
+                  minute cryptic archive
                 </Link>{" "}
-                to access past minute cryptic clues in the daily cryptic
-                archive by date.
+                to browse past dates by month, difficulty, or clue type, or use{" "}
+                <Link
+                  href="/minute-cryptic-unlimited"
+                  className="font-semibold text-primary hover:text-primary/80"
+                >
+                  unlimited mode
+                </Link>{" "}
+                for random back-to-back puzzles.
               </p>
             </details>
             <details className="rounded-xl border border-border bg-card p-4 transition open:bg-primary/5">
               <summary className="cursor-pointer list-none text-sm font-semibold text-foreground">
-                Is minute cryptic the same as a full cryptic crossword?
+                How often are new clues published?
               </summary>
               <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                Not exactly. A minute cryptic usually focuses on one clue,
-                whereas a full cryptic crossword includes a full grid and many
-                interacting answers. The daily cryptic clue logic is still
-                transferable.
-              </p>
-            </details>
-            <details className="rounded-xl border border-border bg-card p-4 transition open:bg-primary/5">
-              <summary className="cursor-pointer list-none text-sm font-semibold text-foreground">
-                How often are new minute cryptic clues published?
-              </summary>
-              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                One new minute cryptic clue is published every day as our daily
-                cryptic.
+                One fresh original daily cryptic clue goes live every morning,
+                complete with progressive hints and a written breakdown of both
+                definition and wordplay.
               </p>
             </details>
           </div>
-
-          <h2 className="mt-12 font-heading text-2xl font-bold text-foreground sm:text-3xl">
-            Why Dailycryptic for Minute Cryptic and Daily Cryptic Players
-          </h2>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            Dailycryptic is built around one clear purpose: publish a reliable
-            minute cryptic and daily cryptic practice experience every day with
-            fair clue construction, progressive help, and transparent
-            explanations.
-          </p>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            If you are looking for a place that helps you both solve and
-            improve, that is the model of this site.
-          </p>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            Start with today&apos;s clue, use hints only when needed, and review
-            the explanation before moving on. Then revisit the archive to build
-            consistency. Short sessions add up quickly.
-          </p>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            For deeper learning, read the{" "}
-            <Link
-              href="/how-to-play-minute-cryptic"
-              className="font-semibold text-primary hover:text-primary/80"
-            >
-              full solving guide
-            </Link>{" "}
-            and the{" "}
-            <Link
-              href="/minute-cryptic-faq"
-              className="font-semibold text-primary hover:text-primary/80"
-            >
-              minute cryptic FAQ
-            </Link>
-            .
-          </p>
-
-          <h2 className="mt-12 font-heading text-2xl font-bold text-foreground sm:text-3xl">
-            Editorial Method and Trust Signals
-          </h2>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            Consistent quality depends on repeatable editorial process. Each
-            published clue follows a simple checklist: natural surface reading,
-            defensible parse, clear definition boundary, and explanation that a
-            new solver can follow without hidden assumptions. We avoid style
-            choices that look clever but create unclear solving paths. The goal
-            is not to produce obscure trick clues. The goal is to produce clues
-            that teach reliable solving behavior while still delivering a fair
-            challenge.
-          </p>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            Explanations are written as learning assets, not decorative notes. A
-            good explanation should show why the answer works, where the
-            definition sits, which operation is being used, and what decision
-            rule would help the player solve similar clues in the future. This
-            practical framing is important because many users arrive with mixed
-            intent: they want a quick win today, but they also want to improve.
-            Editorial clarity bridges those two needs.
-          </p>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            Trust also depends on correction responsiveness. If a user reports an
-            issue, we review clue wording and explanation logic together before
-            deciding whether to patch. Corrections are treated as quality work,
-            not as support noise. Over time, this process creates cleaner
-            archives and reduces repeated ambiguity patterns in future clues. For
-            puzzle projects, this type of disciplined maintenance matters as much
-            as publishing velocity.
-          </p>
-
-          <h2 className="mt-12 font-heading text-2xl font-bold text-foreground sm:text-3xl">
-            14-Day Skill Plan for New Solvers
-          </h2>
-          <h3 className="mt-8 font-heading text-xl font-semibold text-foreground">
-            Week 1: Accuracy Before Speed
-          </h3>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            During the first week, focus on process quality rather than solving
-            time. For each clue, write down one likely definition phrase and one
-            likely operation phrase before typing an answer. This forces you to
-            separate meaning from mechanics. Many beginners improve quickly once
-            they stop treating clues as plain sentences and start treating them
-            as structured prompts.
-          </p>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            Keep a small notebook of operation patterns you encounter: reorder,
-            insert, combine, remove, and dual meaning. You do not need long
-            theory documents. A short personal log is enough. The purpose is to
-            build recall cues for your next solve. Repeated exposure to the same
-            operation vocabulary creates fast recognition, which lowers cognitive
-            load and increases confidence.
-          </p>
-          <h3 className="mt-8 font-heading text-xl font-semibold text-foreground">
-            Week 2: Controlled Help and Archive Blocks
-          </h3>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            In week two, start using help strategically. Attempt first without
-            hints. If stuck, reveal one hint level and retry immediately. Avoid
-            opening multiple levels at once. This keeps your reasoning engaged
-            while reducing frustration. The pattern is simple: attempt, minimal
-            hint, retry, verify.
-          </p>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            Add short archive blocks of three to five clues. After each block,
-            review which mistakes repeat most often. Usually, one issue causes
-            most misses: weak definition targeting, skipped letter check, or
-            early reveal. Fix that one issue first. Targeted correction is far
-            more effective than random extra volume. By day fourteen, most users
-            see cleaner parsing and stronger confidence, even if solve time is
-            still improving.
-          </p>
-
-          <h2 className="mt-12 font-heading text-2xl font-bold text-foreground sm:text-3xl">
-            Practical Solving Heuristics
-          </h2>
-          <h3 className="mt-8 font-heading text-xl font-semibold text-foreground">
-            Heuristic A: Always Verify Letter Economy
-          </h3>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            If a candidate answer requires extra letters not accounted for by the
-            clue, it is usually wrong. Even elegant guesses should fail fast when
-            letter economy does not hold. This one heuristic prevents many near
-            misses and keeps your parsing disciplined.
-          </p>
-          <h3 className="mt-8 font-heading text-xl font-semibold text-foreground">
-            Heuristic B: Treat Surface as Misdirection, Not Instruction
-          </h3>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            Surface text can be smooth and story-like, but solving depends on
-            structural signals. If a clue reads naturally yet the parse is weak,
-            trust structure over narrative. High-quality clue writing often hides
-            mechanism behind fluent language, so this mindset is essential.
-          </p>
-          <h3 className="mt-8 font-heading text-xl font-semibold text-foreground">
-            Heuristic C: Stop After Two Failed Guesses
-          </h3>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            Random third and fourth guesses usually waste time. After two failed
-            attempts, switch mode: identify definition candidate again, mark
-            operation words, then decide whether one hint level is justified.
-            Structured reset is more productive than speculative input.
-          </p>
-
-          <h2 className="mt-12 font-heading text-2xl font-bold text-foreground sm:text-3xl">
-            A Worked Example From the Puzzle Archive
-          </h2>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            Here is how one clue comes apart, using a hard anagram from our
-            archive: &ldquo;Players from carthorse running loose (9)&rdquo;.
-            Start by looking for the definition at either end. &ldquo;Players&rdquo;
-            could mean athletes, actors or musicians, so keep all three in mind
-            for now. Next, find the instruction. &ldquo;Running loose&rdquo;
-            suggests letters breaking free and being rearranged, which marks it
-            as an anagram indicator.
-          </p>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            The fodder sits right beside it: CARTHORSE, nine letters, exactly
-            matching the enumeration. Rearranging C-A-R-T-H-O-R-S-E gives
-            ORCHESTRA, a body of musical players. Both halves now agree: the
-            wordplay uses every letter with nothing spare, and the definition
-            fits fairly once you read &ldquo;players&rdquo; as musicians rather
-            than sportspeople.
-          </p>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            That final check is the habit worth copying in every daily cryptic.
-            The surface sends you to a farmyard while the definition points to
-            a concert hall, and only testing both halves shows which reading
-            the setter intended. If one half needs a stretch, keep looking
-            before you check the puzzle.
-          </p>
-
-          <h2 className="mt-12 font-heading text-2xl font-bold text-foreground sm:text-3xl">
-            Next Action
-          </h2>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            Play one clue now, use one hint only if needed, and complete a full
-            check before reveal. Then open two archive clues and repeat the same
-            process. That small routine gives a strong daily skill return without
-            requiring long sessions.
-          </p>
-          <p className="mt-4 leading-relaxed text-muted-foreground">
-            Over a month, this routine creates visible gains: faster pattern
-            recognition, cleaner answer validation, and better retention of clue
-            mechanics. Treat each solve as structured practice, not just as a
-            quick result, and your consistency will compound.
-          </p>
         </div>
       </section>
     </div>

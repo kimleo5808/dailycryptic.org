@@ -25,23 +25,22 @@ const UNLIMITED_FAQ_ITEMS = [
   {
     question: "Is minute cryptic unlimited really free?",
     answer:
-      "Yes. Minute cryptic unlimited is completely free to play. There are no paywalls, no sign-ups, and no limits on how many puzzles you can solve in a single session.",
+      "Yes. Unlimited mode is completely free to play with no paywalls, no sign-ups, and no cap on how many clues you can solve in one sitting.",
   },
   {
-    question:
-      "How is minute cryptic unlimited different from the daily puzzle?",
+    question: "How is unlimited mode different from the daily puzzle?",
     answer:
-      "The daily puzzle gives you one new clue per day. Minute cryptic unlimited removes that restriction entirely — you can solve puzzle after puzzle without waiting. Both modes use the same clue quality and hint system.",
+      "The daily puzzle gives you one new clue each morning. Unlimited mode removes that wait so you can play through the entire published library back to back using the same progressive hint system.",
   },
   {
-    question: "Does minute cryptic unlimited track my progress?",
+    question: "Does it track my streak and progress?",
     answer:
-      "Yes. Your solve count, current streak, and best streak are saved locally in your browser. You can reset your progress at any time using the reset button in the stats bar.",
+      "Yes. Your total solves, current streak, and best streak are stored locally in your browser, and you can reset them whenever you want a fresh run.",
   },
   {
-    question: "Will I see the same puzzles again in minute cryptic unlimited?",
+    question: "Will I keep seeing the same clues?",
     answer:
-      "Minute cryptic unlimited prioritizes unsolved puzzles first. Once you have completed every available puzzle, it cycles back through the full library so you can practice again.",
+      "No. The picker always serves unsolved puzzles first and only cycles back through older clues once you have finished the full library.",
   },
 ];
 
@@ -100,8 +99,8 @@ export default async function MinuteCrypticUnlimitedPage() {
               Minute Cryptic Unlimited
             </h1>
             <p className="mt-3 text-base text-slate-700 sm:text-lg">
-              Solve as many minute cryptic puzzles as you want. No daily limit —
-              just pick a clue, solve it, and move to the next one.
+              Solve as many cryptic clues as you want — no daily wait, four
+              progressive hints, and instant explanations.
             </p>
           </div>
 
@@ -115,39 +114,26 @@ export default async function MinuteCrypticUnlimitedPage() {
       <section className="py-12">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="font-heading text-2xl font-bold text-foreground sm:text-3xl">
-            What Is Minute Cryptic Unlimited
+            What Is Minute Cryptic Unlimited?
           </h2>
           <p className="mt-4 leading-relaxed text-muted-foreground">
-            Minute cryptic unlimited is a free, browser-based mode that lets you
-            solve cryptic clues without any daily restriction. The standard
-            minute cryptic format delivers one puzzle per day, which is ideal
-            for building a consistent habit. But when you want more practice or
-            simply enjoy the challenge, minute cryptic unlimited opens the full
-            puzzle library so you can play at your own pace.
+            Minute cryptic unlimited opens the full published library of
+            one-clue cryptic puzzles so you can solve back to back without
+            waiting for tomorrow&apos;s release. It keeps the exact format of
+            the daily puzzle — one clue, a letter grid, four progressive hints,
+            and a full parse after every solve — while removing the one-a-day
+            limit.
           </p>
 
           <h3 className="mt-8 font-heading text-xl font-semibold text-foreground">
-            No Daily Limit
+            No Daily Limit, Full Published Library
           </h3>
           <p className="mt-3 leading-relaxed text-muted-foreground">
-            Every puzzle in minute cryptic unlimited uses the same format you
-            already know: a single cryptic clue, a letter grid, progressive
-            hints, and a full explanation after you solve. The difference is
-            simple — once you finish one clue, you tap Next Puzzle and a new
-            minute cryptic unlimited clue appears immediately. There is no
-            waiting, no countdown, and no cap on how many you can complete.
-          </p>
-
-          <h3 className="mt-8 font-heading text-xl font-semibold text-foreground">
-            Full Puzzle Library
-          </h3>
-          <p className="mt-3 leading-relaxed text-muted-foreground">
-            This mode draws from the complete archive of published minute
-            cryptic clues. That means you get a mix of anagrams, charades,
-            containers, and double definitions across easy, medium, and hard
-            difficulty levels. Minute cryptic unlimited is designed for anyone
-            who wants to sharpen their solving skills faster than the one-a-day
-            schedule allows.
+            Once you finish a clue, tap <strong>Next Puzzle</strong> and a fresh
+            unsolved entry loads straight away. The pool spans {puzzles.length}{" "}
+            published clues across easy, medium, and hard difficulty — mixing
+            anagrams, charades, containers, reversals, hidden words, and double
+            definitions so you cannot rely on a single habit.
           </p>
         </div>
       </section>
@@ -156,7 +142,7 @@ export default async function MinuteCrypticUnlimitedPage() {
       <section className="border-y border-border bg-muted/30 py-12">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-center font-heading text-2xl font-bold text-foreground sm:text-3xl">
-            How Minute Cryptic Unlimited Works
+            How Unlimited Mode Works
           </h2>
           <div className="mt-8 grid gap-6 sm:grid-cols-3">
             <div className="rounded-xl border border-border bg-card p-6">
@@ -165,34 +151,32 @@ export default async function MinuteCrypticUnlimitedPage() {
                 Solve and Move On
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                When you load minute cryptic unlimited, a random unsolved puzzle
-                is selected from the library. Read the clue, type your answer,
-                and press Check. If correct, the explanation appears and you move
-                to the next one. If not, try again or use hints.
+                Each round picks a random unsolved clue from the library. Type
+                your guess, press <strong>Check</strong>, and hit{" "}
+                <strong>Next Puzzle</strong> (or press Enter) to keep your
+                session flowing.
               </p>
             </div>
             <div className="rounded-xl border border-border bg-card p-6">
               <Lightbulb className="h-8 w-8 text-primary" />
               <h3 className="mt-4 font-heading text-lg font-semibold text-foreground">
-                Progressive Hints in Unlimited Mode
+                Progressive Hints on Demand
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                Each minute cryptic unlimited puzzle has four hint levels that
-                gradually narrow the solving path. Level one offers a general
-                direction. Level four gives a strong pointer. You control how
-                much help you receive, keeping the challenge intact.
+                Four staged hints let you nudge yourself forward without
+                spoiling the answer: first the definition, then the wordplay
+                device, then structure, and finally a letter clue.
               </p>
             </div>
             <div className="rounded-xl border border-border bg-card p-6">
               <BookOpen className="h-8 w-8 text-primary" />
               <h3 className="mt-4 font-heading text-lg font-semibold text-foreground">
-                Learn from Every Clue
+                Learn From Every Breakdown
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                After solving or revealing the answer, minute cryptic unlimited
-                shows the full clue breakdown: the definition, the wordplay
-                mechanism, and how the letters map to the answer. This feedback
-                loop makes minute cryptic unlimited effective for learning.
+                Whether you crack the clue or click <strong>Reveal</strong>, you
+                immediately see how the definition and wordplay fit together —
+                turning each puzzle into quick pattern training.
               </p>
             </div>
           </div>
@@ -203,7 +187,7 @@ export default async function MinuteCrypticUnlimitedPage() {
       <section className="py-12">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <h2 className="font-heading text-2xl font-bold text-foreground sm:text-3xl">
-            Why Play Minute Cryptic Unlimited
+            Why Solvers Use Minute Cryptic Unlimited
           </h2>
           <div className="mt-8 grid gap-8 lg:grid-cols-2">
             <div>
@@ -211,26 +195,22 @@ export default async function MinuteCrypticUnlimitedPage() {
                 Build Pattern Recognition Faster
               </h3>
               <p className="mt-3 leading-relaxed text-muted-foreground">
-                The daily minute cryptic is a great anchor habit, but one puzzle
-                per day limits how fast you can improve. Minute cryptic unlimited
-                removes that ceiling. Repetition across varied clue types is the
-                fastest way to build pattern recognition. In minute cryptic
-                unlimited, you encounter anagrams, charades, containers, and
-                double definitions in random order, forcing genuine flexibility.
+                One puzzle a day builds a habit, but seeing five or ten clues
+                back to back makes recurring indicator words click much faster.
+                Because clues arrive in random order, you have to spot whether
+                each one is an anagram, container, charade, or double definition
+                cold — just like in a real newspaper grid.
               </p>
             </div>
             <div>
               <h3 className="font-heading text-xl font-semibold text-foreground">
-                Warm Up Before Full Grids
+                Quick Warm-Up Before Full Crosswords
               </h3>
               <p className="mt-3 leading-relaxed text-muted-foreground">
-                If you are preparing for a cryptic crossword competition or
-                warming up before tackling a full grid, minute cryptic unlimited
-                gives you the volume you need. Solve five or ten quick clues to
-                get your brain into cryptic mode, then move to your main puzzle
-                with sharper instincts. Minute cryptic unlimited is also useful
-                for beginners who want to build confidence before attempting
-                longer formats.
+                Many regular solvers run three or four clues in unlimited mode
+                as a warm-up before tackling a full cryptic crossword. Beginners
+                use it the same way: solve a handful of clues, read the parse
+                after each one, and watch your streak climb across sessions.
               </p>
             </div>
           </div>
@@ -244,16 +224,16 @@ export default async function MinuteCrypticUnlimitedPage() {
             Minute Cryptic Unlimited vs Daily Mode
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-center leading-relaxed text-muted-foreground">
-            Both modes share the same puzzle quality, hint system, and
-            explanation format. Think of the daily mode as your anchor and
-            minute cryptic unlimited as your training ground.
+            Both modes share the same clue standards, hint levels, and full
+            explanations. Use the daily puzzle as your morning anchor and
+            unlimited mode whenever you want extra reps.
           </p>
           <div className="mt-8 grid gap-6 sm:grid-cols-2">
             <div className="rounded-xl border border-primary/30 bg-card p-6">
               <div className="flex items-center gap-3">
                 <Infinity className="h-7 w-7 text-primary" />
                 <h3 className="font-heading text-lg font-semibold text-foreground">
-                  Minute Cryptic Unlimited
+                  Unlimited Mode
                 </h3>
               </div>
               <ul className="mt-4 space-y-2 text-sm text-muted-foreground">
@@ -263,7 +243,7 @@ export default async function MinuteCrypticUnlimitedPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="mt-1 text-primary">✓</span>
-                  Random puzzle selection from full library
+                  Random unsolved clues from the published library
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="mt-1 text-primary">✓</span>
@@ -271,11 +251,7 @@ export default async function MinuteCrypticUnlimitedPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="mt-1 text-primary">✓</span>
-                  Ideal for focused practice and skill building
-                </li>
-                <li className="flex items-start gap-2">
-                  <span className="mt-1 text-primary">✓</span>
-                  Free, no account required
+                  Free in your browser with no account required
                 </li>
               </ul>
             </div>
@@ -283,29 +259,25 @@ export default async function MinuteCrypticUnlimitedPage() {
               <div className="flex items-center gap-3">
                 <Zap className="h-7 w-7 text-muted-foreground" />
                 <h3 className="font-heading text-lg font-semibold text-foreground">
-                  Daily Minute Cryptic
+                  Daily Mode
                 </h3>
               </div>
               <ul className="mt-4 space-y-2 text-sm text-muted-foreground">
                 <li className="flex items-start gap-2">
                   <span className="mt-1">✓</span>
-                  One new clue published each day
+                  One fresh clue published every day
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="mt-1">✓</span>
-                  Builds a consistent daily solving habit
+                  Same daily puzzle for every solver to compare
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="mt-1">✓</span>
-                  Same progressive hint system
+                  Same 4-level progressive hint flow
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="mt-1">✓</span>
-                  Ideal for maintaining a lightweight routine
-                </li>
-                <li className="flex items-start gap-2">
-                  <span className="mt-1">✓</span>
-                  Free, no account required
+                  Archived permanently by date for later review
                 </li>
               </ul>
             </div>
@@ -313,15 +285,15 @@ export default async function MinuteCrypticUnlimitedPage() {
         </div>
       </section>
 
-      {/* Section 5: Tips — white bg, 4-col cards */}
+      {/* Section 5: Tips — white bg, 4-col cards with concrete mini-examples */}
       <section className="py-12">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <h2 className="font-heading text-2xl font-bold text-foreground sm:text-3xl">
-            Tips for Minute Cryptic Unlimited Puzzles
+            Quick Cheat Sheet for the Four Core Clue Types
           </h2>
           <p className="mt-4 leading-relaxed text-muted-foreground">
-            Each clue type in minute cryptic unlimited has its own logic. Here
-            are quick pointers for the four main types you will encounter.
+            Spot the mechanism first and most clues fall apart cleanly. Here is
+            what each family looks like in practice:
           </p>
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             <div className="rounded-xl border border-border bg-card p-5">
@@ -329,10 +301,10 @@ export default async function MinuteCrypticUnlimitedPage() {
                 Anagrams
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                Look for indicator words like &quot;mixed&quot;,
-                &quot;broken&quot;, or &quot;arranged&quot;. Count the fodder
-                letters carefully — every letter must be used exactly once in
-                your minute cryptic unlimited answer.
+                Watch for shuffle signals like &ldquo;broken&rdquo;,
+                &ldquo;wild&rdquo;, or &ldquo;mixed&rdquo;, then verify the
+                fodder matches the letter count exactly (e.g.{" "}
+                <em>CARTHORSE</em> → <strong>ORCHESTRA</strong>).
               </p>
             </div>
             <div className="rounded-xl border border-border bg-card p-5">
@@ -340,9 +312,9 @@ export default async function MinuteCrypticUnlimitedPage() {
                 Charades
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                Split the clue into short chunks. Map each chunk to an
-                abbreviation, synonym, or letter segment, then concatenate in
-                reading order to form the minute cryptic unlimited answer.
+                Break the wordplay into short building blocks and join them in
+                reading order — such as <strong>CAR</strong> +{" "}
+                <strong>GO</strong> → <strong>CARGO</strong>.
               </p>
             </div>
             <div className="rounded-xl border border-border bg-card p-5">
@@ -350,9 +322,10 @@ export default async function MinuteCrypticUnlimitedPage() {
                 Containers
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                Find the outer and inner parts, then apply insertion order
-                exactly as the clue signals. Position matters more than first
-                impressions in minute cryptic unlimited container clues.
+                Signals like &ldquo;holding&rdquo;, &ldquo;inside&rdquo;, or
+                &ldquo;swallowing&rdquo; tuck one piece inside another (e.g.{" "}
+                <strong>L</strong> inside <strong>FEET</strong> →{" "}
+                <strong>FLEET</strong>).
               </p>
             </div>
             <div className="rounded-xl border border-border bg-card p-5">
@@ -360,9 +333,9 @@ export default async function MinuteCrypticUnlimitedPage() {
                 Double Definitions
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                The clue contains two separate definitions for the same word.
-                Identify where the clue splits and find a word that satisfies
-                both meanings in your minute cryptic unlimited solve.
+                Short clues with no indicator word often hide two straight
+                meanings side by side — like <em>&ldquo;Brand new herb (4)&rdquo;</em>{" "}
+                → <strong>MINT</strong>.
               </p>
             </div>
           </div>
@@ -373,30 +346,15 @@ export default async function MinuteCrypticUnlimitedPage() {
       <section className="border-y border-border bg-muted/30 py-12">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="font-heading text-2xl font-bold text-foreground sm:text-3xl">
-            Track Your Minute Cryptic Unlimited Progress
+            Streaks, Local Progress &amp; Replay
           </h2>
-
-          <h3 className="mt-8 font-heading text-xl font-semibold text-foreground">
-            Solve Count and Streaks
-          </h3>
-          <p className="mt-3 leading-relaxed text-muted-foreground">
-            Minute cryptic unlimited tracks three metrics locally in your
-            browser: total puzzles solved, your current consecutive correct
-            streak, and your all-time best streak. These numbers appear in the
-            stats bar above the puzzle area. Watching your streak grow is a
-            simple motivator that keeps minute cryptic unlimited sessions
-            focused and rewarding.
-          </p>
-
-          <h3 className="mt-8 font-heading text-xl font-semibold text-foreground">
-            Reset and Replay
-          </h3>
-          <p className="mt-3 leading-relaxed text-muted-foreground">
-            If you want a fresh start, the reset button clears your solved
-            history and stats. This lets you replay the entire minute cryptic
-            unlimited library from scratch. Revisiting clues you solved weeks
-            ago is a strong way to test whether your pattern recognition has
-            genuinely improved or whether you simply remembered the answer.
+          <p className="mt-4 leading-relaxed text-muted-foreground">
+            Your solve count, active streak, and all-time best streak are saved
+            directly in your browser — no login required. Solving without
+            clicking <strong>Reveal</strong> extends your streak; clicking
+            <strong> Reset</strong> clears your solved history whenever you want
+            to replay the library from scratch and test how much faster your
+            parsing has become.
           </p>
         </div>
       </section>
@@ -429,20 +387,18 @@ export default async function MinuteCrypticUnlimitedPage() {
       <section className="bg-[#b8d8fa] py-12">
         <div className="mx-auto max-w-3xl px-4 text-center sm:px-6 lg:px-8">
           <h2 className="font-heading text-2xl font-bold text-slate-900 sm:text-3xl">
-            Start Playing Minute Cryptic Unlimited
+            Ready for Your Next Clue?
           </h2>
           <p className="mt-4 text-slate-700">
-            Use one hint if needed, check your answer, read the explanation, and
-            then hit Next Puzzle. After five solves, you will already notice
-            patterns repeating across clue types. That recognition is the core
-            skill that minute cryptic unlimited builds.
+            Jump back to the board above, test your parse before opening a hint,
+            and see how long you can keep your winning streak alive.
           </p>
           <a
             href="#top"
             className="mt-6 inline-flex items-center gap-2 rounded-lg bg-slate-900 px-6 py-3 text-sm font-semibold text-white transition hover:bg-slate-800"
           >
             <ArrowUp className="h-4 w-4" />
-            Play Minute Cryptic Unlimited Now
+            Play Minute Cryptic Unlimited
           </a>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-4 text-sm">
             <Link
