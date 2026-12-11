@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-09T19:13:25.209Z",
+  "lastUpdated": "2026-12-11T22:18:44.541Z",
   "puzzles": [
+    {
+      "id": 2001,
+      "printDate": "2026-12-11",
+      "status": "published",
+      "solution": "emlsY2g=",
+      "hint1": "This word starts with one of the rarest letters.",
+      "hint2": "The word starts with Z and has 1 vowel.",
+      "hint3": "Z _ L _ H"
+    },
     {
       "id": 1999,
       "printDate": "2026-12-09",
