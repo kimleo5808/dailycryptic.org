@@ -1,6 +1,18 @@
 {
-  "lastUpdated": "2026-12-09T22:44:44.832Z",
+  "lastUpdated": "2026-12-11T00:39:32.032Z",
   "puzzles": [
+    {
+      "id": 2928,
+      "printDate": "2026-12-10",
+      "status": "published",
+      "sides": [
+        "TIB",
+        "UKO",
+        "ANQ",
+        "DRL"
+      ],
+      "solution": "WyJEQUlRVUlSSSIsIklOS0JMT1QiXQ=="
+    },
     {
       "id": 2927,
       "printDate": "2026-12-09",
