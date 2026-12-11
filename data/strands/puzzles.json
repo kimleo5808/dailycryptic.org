@@ -1,6 +1,25 @@
 {
-  "lastUpdated": "2026-12-09T19:17:55.244Z",
+  "lastUpdated": "2026-12-11T22:22:44.082Z",
   "puzzles": [
+    {
+      "id": 1217,
+      "printDate": "2026-12-11",
+      "status": "published",
+      "clue": "Grape expectations ...",
+      "hint": "Think about what all these words have in common with the theme",
+      "theme": "RiBSIFUgSSBUIE8gRiBUIEggRSBWIEkgTiBF",
+      "spangram": "RlJVSVRPRlRIRVZJTkU=",
+      "spangramDirection": "horizontal",
+      "spangramLetterCount": 14,
+      "themeWords": [
+        "SlVJQ1k=",
+        "UExVTVA=",
+        "Uk9VTkQ=",
+        "U0VFRExFU1M=",
+        "U01PT1RI",
+        "U1dFRVQ="
+      ]
+    },
     {
       "id": 1218,
       "printDate": "2026-12-09",
