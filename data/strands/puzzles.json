@@ -1,6 +1,25 @@
 {
-  "lastUpdated": "2026-12-11T22:22:44.082Z",
+  "lastUpdated": "2026-12-12T21:00:42.733Z",
   "puzzles": [
+    {
+      "id": 1225,
+      "printDate": "2026-12-12",
+      "status": "published",
+      "clue": "Why not both?",
+      "hint": "Think about what all these words have in common with the theme",
+      "theme": "SCBJIEcgSCBBIE4gRCBEIFIgWQ==",
+      "spangram": "SElHSEFORERSWQ==",
+      "spangramDirection": "vertical",
+      "spangramLetterCount": 10,
+      "themeWords": [
+        "QVJJRA==",
+        "REVIWURSQVRFRA==",
+        "RUxFVkFURUQ=",
+        "TE9GVFk=",
+        "UEFSQ0hFRA==",
+        "VEFMTA=="
+      ]
+    },
     {
       "id": 1217,
       "printDate": "2026-12-11",
