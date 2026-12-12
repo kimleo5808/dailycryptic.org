@@ -1,6 +1,18 @@
 {
-  "lastUpdated": "2026-12-12T00:48:03.629Z",
+  "lastUpdated": "2026-12-12T23:21:07.816Z",
   "puzzles": [
+    {
+      "id": 2930,
+      "printDate": "2026-12-12",
+      "status": "published",
+      "sides": [
+        "RHI",
+        "EMU",
+        "TCQ",
+        "POS"
+      ],
+      "solution": "WyJDSE9NUCIsIlBSRVJFUVVJU0lURSJd"
+    },
     {
       "id": 2929,
       "printDate": "2026-12-11",
