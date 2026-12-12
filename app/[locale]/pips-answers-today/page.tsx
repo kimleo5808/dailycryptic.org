@@ -89,7 +89,7 @@ export async function generateMetadata({
 
   return constructMetadata({
     page: "PipsAnswersToday",
-    title: `NYT Pips Answers & Hints Today — Easy, Medium, Hard ${dateStr}`,
+    title: `NYT Pips Answers Today (${dateStr}) — Easy, Medium, Hard`,
     description: `Today's NYT Pips answers and hints for Easy, Medium and Hard. Spoiler-free strategy first, then the full solved board. Updated daily, free.`,
     keywords: [
       "nyt pips answers today",

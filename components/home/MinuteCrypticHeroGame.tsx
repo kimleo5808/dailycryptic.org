@@ -1,5 +1,6 @@
 "use client";
 
+import { trackEvent } from "@/lib/analytics";
 import dayjs from "dayjs";
 import { Check, Delete, HelpCircle } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
@@ -134,6 +135,11 @@ export default function MinuteCrypticHeroGame({
       setFeedback("correct");
       setSolved(true);
       setMessage(isEs ? "¡Correcto!" : "Correct.");
+      trackEvent("puzzle_solved", {
+        game: "minute_cryptic_daily",
+        locale,
+        hints_used: revealedHintLevel,
+      });
       return;
     }
 
@@ -148,6 +154,8 @@ export default function MinuteCrypticHeroGame({
     expectedLength,
     guess,
     isEs,
+    locale,
+    revealedHintLevel,
     solved,
     triggerIncorrectFeedback,
   ]);
@@ -155,9 +163,17 @@ export default function MinuteCrypticHeroGame({
   const handleRevealHint = useCallback(() => {
     if (solved) return;
     if (!maxHintLevel) return;
-    setRevealedHintLevel((prev) => Math.min(prev + 1, maxHintLevel));
+    const nextLevel = Math.min(revealedHintLevel + 1, maxHintLevel);
+    if (nextLevel !== revealedHintLevel) {
+      setRevealedHintLevel(nextLevel);
+      trackEvent("puzzle_hint_reveal", {
+        game: "minute_cryptic_daily",
+        locale,
+        hint_level: nextLevel,
+      });
+    }
     setMessage("");
-  }, [maxHintLevel, solved]);
+  }, [locale, maxHintLevel, revealedHintLevel, solved]);
 
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {

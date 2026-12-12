@@ -12,6 +12,7 @@
     "lint": "next lint",
     "validate:minute-cryptic": "node scripts/validate-minute-cryptic.mjs",
     "validate:criptico-es": "node scripts/validate-criptico-es.mjs",
+    "submit:indexnow": "node scripts/submit-indexnow.mjs",
     "build:criptico-es": "node scripts/build-criptico-es.mjs && node scripts/validate-criptico-es.mjs",
     "add:minute-cryptic": "node scripts/add-minute-cryptic-puzzles.mjs",
     "add:linkedin": "node scripts/add-linkedin-day.mjs",

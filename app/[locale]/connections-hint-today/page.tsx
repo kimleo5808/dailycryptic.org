@@ -84,7 +84,7 @@ export async function generateMetadata({
 
   return constructMetadata({
     page: "ConnectionsHintToday",
-    title: `NYT Connections Hints Today — Clues and Answers ${dateStr}`,
+    title: `NYT Connections Hints Today (${dateStr}) — Clues & Answers`,
     description: `Free hints and answers for today's NYT Connections puzzle. Progressive clues for all four color groups — yellow, green, blue, and purple. Updated daily.`,
     keywords: [
       "connections hint",

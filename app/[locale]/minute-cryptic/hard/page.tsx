@@ -57,7 +57,7 @@ export async function generateMetadata({
 
   return constructMetadata({
     page: "HardMinuteCryptic",
-    title: "Hard Minute Cryptic Clues: Advanced Daily Practice with Explanations",
+    title: "Hard Minute Cryptic Clues — Advanced Practice & Hints",
     description:
       "Challenge yourself with hard minute cryptic clues and use explanations to improve advanced solving technique.",
     keywords: [

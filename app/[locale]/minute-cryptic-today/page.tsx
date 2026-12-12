@@ -123,7 +123,7 @@ export async function generateMetadata({
 
   return constructMetadata({
     page: "MinuteCrypticToday",
-    title: `Minute Cryptic Today — Answer, Hints & Daily Cryptic Clue for ${dateStr}`,
+    title: `Minute Cryptic Today (${dateStr}) — Hints & Answer`,
     description:
       "Find the minute cryptic answer today with progressive hints and an instant answer check. Solve the daily cryptic clue for free — no account needed.",
     keywords: [

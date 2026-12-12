@@ -35,7 +35,7 @@ export async function generateMetadata({
 
   return constructMetadata({
     page: "Daily",
-    title: `Minute Cryptic for ${formattedDate} (Daily Cryptic Clue #${puzzle.id})`,
+    title: `Minute Cryptic ${formattedDate} — Clue #${puzzle.id} Hints`,
     description: `Solve minute cryptic clue #${puzzle.id} for ${formattedDate} in our daily cryptic archive, with progressive hints, answer check, and full explanation.`,
     keywords: [
       `minute cryptic ${date}`,

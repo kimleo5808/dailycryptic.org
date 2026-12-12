@@ -41,7 +41,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const dateText = latest ? formatSpanishDate(latest.printDate) : "Hoy";
 
   return {
-    title: `Críptico del Día (${dateText}) — Juego Diario en Español`,
+    title: `Críptico del Día (${dateText}) — Juego Diario Gratis`,
     description:
       "Juega gratis al críptico del día en español. Resuelve el acertijo diario con 4 pistas progresivas, explicación completa, archivo anterior y modo críptico ilimitado.",
     keywords: [

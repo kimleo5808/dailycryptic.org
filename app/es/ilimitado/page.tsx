@@ -25,7 +25,7 @@ const FAQ_ITEMS = [
 ];
 
 export const metadata: Metadata = {
-  title: "Críptico Ilimitado — Juega Acertijos Crípticos Infinitos Gratis",
+  title: "Críptico Ilimitado — Acertijos Crípticos Gratis Online",
   description:
     "Juega al críptico ilimitado gratis en español. Resuelve acertijos crípticos infinitos con pistas progresivas, filtro por dificultad y seguimiento de racha.",
   keywords: [

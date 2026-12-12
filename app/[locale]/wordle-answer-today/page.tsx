@@ -85,7 +85,7 @@ export async function generateMetadata({
 
   return constructMetadata({
     page: "WordleAnswerToday",
-    title: `Wordle Answer and Hints Today — ${dateStr} (#${puzzle?.id ?? ""})`,
+    title: `Wordle Answer Today (${dateStr}) — Hints & Clue`,
     description: `Today's Wordle answer with progressive hints. Get 3 levels of clues before revealing the solution. Wordle #${puzzle?.id ?? ""} for ${dateStr}.`,
     keywords: [
       "wordle answer today",

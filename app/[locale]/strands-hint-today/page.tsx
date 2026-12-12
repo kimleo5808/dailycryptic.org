@@ -110,7 +110,7 @@ export async function generateMetadata({
 
   return constructMetadata({
     page: "StrandsHintToday",
-    title: `NYT Strands Hints Today -- Spangram, Theme Words and Answers ${dateStr}`,
+    title: `NYT Strands Hints Today (${dateStr}) — Spangram & Answers`,
     description: `Free hints and answers for today's NYT Strands puzzle. Progressive spangram clues, theme word reveals, and expert strategies. Updated daily.`,
     keywords: [
       "strands hint",

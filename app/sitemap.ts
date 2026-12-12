@@ -128,7 +128,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.6,
   }))
 
-  // Connections hint pages (rolling 90-day index window)
+  // Connections hint pages (rolling 30-day index window)
   const allConnections = await getAllConnectionsPuzzles()
   const connectionsPages = allConnections
     .filter(puzzle => isWithinArchiveIndexWindow(puzzle.printDate))
@@ -139,7 +139,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.6,
     }))
 
-  // Strands hint pages (rolling 90-day index window)
+  // Strands hint pages (rolling 30-day index window)
   const allStrands = await getAllStrandsPuzzles()
   const strandsPages = allStrands
     .filter(puzzle => isWithinArchiveIndexWindow(puzzle.printDate))
@@ -150,7 +150,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.6,
     }))
 
-  // Spelling Bee answer pages (rolling 90-day index window)
+  // Spelling Bee answer pages (rolling 30-day index window)
   const allSpellingBee = await getAllSpellingBeePuzzles()
   const spellingBeePages = allSpellingBee
     .filter(puzzle => isWithinArchiveIndexWindow(puzzle.printDate))
@@ -161,7 +161,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.6,
     }))
 
-  // Pips answer pages (rolling 90-day index window)
+  // Pips answer pages (rolling 30-day index window)
   const allPips = await getAllPipsPuzzles()
   const pipsPages = allPips
     .filter(puzzle => isWithinArchiveIndexWindow(puzzle.printDate))
@@ -172,7 +172,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.6,
     }))
 
-  // Letter Boxed answer pages (rolling 90-day index window)
+  // Letter Boxed answer pages (rolling 30-day index window)
   const allLetterBoxed = await getAllLetterBoxedPuzzles()
   const letterBoxedPages = allLetterBoxed
     .filter(puzzle => isWithinArchiveIndexWindow(puzzle.printDate))
@@ -183,7 +183,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.6,
     }))
 
-  // Wordle answer pages (rolling 90-day index window)
+  // Wordle answer pages (rolling 30-day index window)
   const allWordle = await getAllWordlePuzzles()
   const wordlePages = allWordle
     .filter(puzzle => isWithinArchiveIndexWindow(puzzle.printDate))
@@ -231,7 +231,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.6,
   }))
 
-  // LinkedIn game archive pages (rolling 90-day index window)
+  // LinkedIn game archive pages (rolling 30-day index window)
   const linkedinArchivePages = (
     await Promise.all(
       LINKEDIN_GAMES.map(async game => {

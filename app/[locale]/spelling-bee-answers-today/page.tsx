@@ -94,7 +94,7 @@ export async function generateMetadata({
 
   return constructMetadata({
     page: "SpellingBeeAnswersToday",
-    title: `NYT Spelling Bee Answers & Hints Today — Pangram ${dateStr}`,
+    title: `NYT Spelling Bee Answers Today (${dateStr}) — Pangram`,
     description: `Today's NYT Spelling Bee answers, hints and pangram. Spoiler-free clues first, then the full word list plus Genius and Queen Bee tips. Updated daily, free.`,
     keywords: [
       "spelling bee answers today",

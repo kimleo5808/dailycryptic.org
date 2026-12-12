@@ -20,7 +20,7 @@ import Link from "next/link";
 export async function generateMetadata(): Promise<Metadata> {
   const all = await getAllCripticoEs();
   return {
-    title: "Archivo de Crípticos — Crípticos Anteriores con Pistas y Respuestas",
+    title: "Archivo de Crípticos — Pistas y Respuestas Anteriores",
     description: `Explora el archivo gratuito con ${all.length} crípticos diarios en español. Juega acertijos de días anteriores con pistas progresivas y explicaciones completas.`,
     keywords: [
       "criptico archivo",

@@ -15,8 +15,8 @@ import Link from "next/link";
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
   title: {
-    default: "Críptico del Día — Juego Diario de Acertijos Crípticos | dailycryptic",
-    template: "%s | dailycryptic",
+    default: "Críptico del Día — Juego Diario en Español | dailycryptic",
+    template: "%s",
   },
   description:
     "Juega gratis al críptico del día en español. Resuelve un acertijo críptico diario con pistas progresivas, modo ilimitado y archivo completo sin registro.",

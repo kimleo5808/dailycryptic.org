@@ -1,8 +1,8 @@
-export const ARCHIVE_INDEX_WINDOW_DAYS = 90;
+export const ARCHIVE_INDEX_WINDOW_DAYS = 30;
 
 /**
  * Returns true if a YYYY-MM-DD puzzle date falls within the recent rolling
- * index window (default 90 days).
+ * index window (default 30 days).
  *
  * Used for third-party daily answer archives (NYT and LinkedIn games) so
  * older zero-traffic date pages stay accessible to visitors while outputting

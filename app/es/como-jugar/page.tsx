@@ -62,7 +62,7 @@ const FAQ_ITEMS = [
 ];
 
 export const metadata: Metadata = {
-  title: "Cómo Jugar Críptico — Reglas, Tipos de Pistas e Indicadores",
+  title: "Cómo Jugar Críptico — Reglas, Pistas e Indicadores",
   description:
     "Aprende cómo resolver un críptico en español paso a paso: definición, indicadores, anagramas, palabras ocultas, inversiones y dobles definiciones con ejemplos.",
   keywords: [

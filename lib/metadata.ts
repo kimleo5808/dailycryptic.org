@@ -39,13 +39,15 @@ export async function constructMetadata({
   const normalizedTitle = pageTitle.toLowerCase()
   const normalizedSiteName = siteConfig.name.toLowerCase()
 
+  const brandSuffix = ` | ${siteConfig.name}`
   const finalTitle = page === 'Home'
     ? (pageTitle.includes('|') || normalizedTitle.includes(homeTagLine.toLowerCase())
       ? pageTitle
       : `${pageTitle} - ${homeTagLine}`)
-    : (normalizedTitle.includes(normalizedSiteName)
+    : (normalizedTitle.includes(normalizedSiteName) ||
+        pageTitle.length + brandSuffix.length > 65
       ? pageTitle
-      : `${pageTitle} | ${siteConfig.name}`)
+      : `${pageTitle}${brandSuffix}`)
 
   const imageUrls = images.length > 0
     ? images.map(img => ({

@@ -1,5 +1,6 @@
 "use client";
 
+import { trackEvent } from "@/lib/analytics";
 import { Check, Delete, HelpCircle, ArrowRight, RotateCcw } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
@@ -238,6 +239,13 @@ export default function UnlimitedGame({
       setStats(newStats);
       saveSolvedIds(idsKey, newIds);
       saveStats(statsKey, newStats);
+      trackEvent("puzzle_solved", {
+        game: "minute_cryptic_unlimited",
+        locale,
+        puzzle_id: current.id,
+        difficulty: current.difficulty,
+        hints_used: revealedHintLevel,
+      });
     } else {
       triggerIncorrectFeedback(
         isEs ? "Aún no — inténtalo de nuevo." : "Not quite — try again."
@@ -253,6 +261,8 @@ export default function UnlimitedGame({
     triggerIncorrectFeedback,
     solvedIds,
     current.id,
+    current.difficulty,
+    revealedHintLevel,
     stats,
     idsKey,
     statsKey,
@@ -265,6 +275,12 @@ export default function UnlimitedGame({
     setMessage(isEs ? "Respuesta revelada." : "Answer revealed.");
     setSolved(true);
     setRevealed(true);
+    trackEvent("puzzle_answer_reveal", {
+      game: "minute_cryptic_unlimited",
+      locale,
+      puzzle_id: current.id,
+      difficulty: current.difficulty,
+    });
     const newIds = solvedIds.includes(current.id)
       ? solvedIds
       : [...solvedIds, current.id];
@@ -278,7 +294,7 @@ export default function UnlimitedGame({
     setStats(newStats);
     saveSolvedIds(idsKey, newIds);
     saveStats(statsKey, newStats);
-  }, [solved, expected, isEs, solvedIds, current.id, stats, idsKey, statsKey]);
+  }, [solved, expected, isEs, locale, solvedIds, current.id, current.difficulty, stats, idsKey, statsKey]);
 
   const handleNextPuzzle = useCallback(() => {
     const next = pickRandom(filteredPuzzles, solvedIds, current.id);
@@ -289,7 +305,11 @@ export default function UnlimitedGame({
     setSolved(false);
     setRevealed(false);
     setRevealedHintLevel(0);
-  }, [filteredPuzzles, solvedIds, current.id]);
+    trackEvent("unlimited_next_clue", {
+      locale,
+      difficulty_filter: difficultyFilter,
+    });
+  }, [filteredPuzzles, solvedIds, current.id, locale, difficultyFilter]);
 
   const handleFilterChange = useCallback(
     (nextFilter: string) => {
@@ -320,9 +340,16 @@ export default function UnlimitedGame({
 
   const handleShowHint = useCallback(() => {
     if (revealedHintLevel < maxHintLevel) {
-      setRevealedHintLevel((prev) => prev + 1);
+      const nextLevel = revealedHintLevel + 1;
+      setRevealedHintLevel(nextLevel);
+      trackEvent("puzzle_hint_reveal", {
+        game: "minute_cryptic_unlimited",
+        locale,
+        puzzle_id: current.id,
+        hint_level: nextLevel,
+      });
     }
-  }, [revealedHintLevel, maxHintLevel]);
+  }, [revealedHintLevel, maxHintLevel, locale, current.id]);
 
   useEffect(() => {
     function onKeyDown(e: KeyboardEvent) {

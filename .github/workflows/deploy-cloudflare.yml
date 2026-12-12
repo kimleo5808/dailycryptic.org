@@ -51,3 +51,7 @@ jobs:
 
       - name: Build and deploy with OpenNext
         run: pnpm run deploy
+
+      - name: Notify IndexNow (Bing & partner engines)
+        continue-on-error: true
+        run: pnpm run submit:indexnow
