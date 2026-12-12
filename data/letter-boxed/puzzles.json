@@ -1,6 +1,18 @@
 {
-  "lastUpdated": "2026-12-11T00:39:32.032Z",
+  "lastUpdated": "2026-12-12T00:48:03.629Z",
   "puzzles": [
+    {
+      "id": 2929,
+      "printDate": "2026-12-11",
+      "status": "published",
+      "sides": [
+        "NHD",
+        "WFR",
+        "SPO",
+        "IYG"
+      ],
+      "solution": "WyJTV09SREZJU0giLCJIWVBJTkciXQ=="
+    },
     {
       "id": 2928,
       "printDate": "2026-12-10",
