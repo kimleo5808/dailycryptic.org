@@ -1,6 +1,57 @@
 {
-  "lastUpdated": "2026-12-12T20:55:27.158Z",
+  "lastUpdated": "2026-12-13T20:08:36.843Z",
   "puzzles": [
+    {
+      "id": 1281,
+      "printDate": "2026-12-13",
+      "status": "published",
+      "groups": [
+        {
+          "color": "yellow",
+          "name": "IkJZRSEi",
+          "hint": "These words all belong to the same category",
+          "words": [
+            "Q0hFRVJJTw==",
+            "UEVBQ0U=",
+            "TEFURVI=",
+            "VE9PRExFUw=="
+          ]
+        },
+        {
+          "color": "green",
+          "name": "RkFDQURF",
+          "hint": "These words all belong to the same category",
+          "words": [
+            "U0NSRUVO",
+            "Q09WRVI=",
+            "RElTR1VJU0U=",
+            "RlJPTlQ="
+          ]
+        },
+        {
+          "color": "blue",
+          "name": "VEhJTkdTIFdJVEggRk9BTVkgVE9QUw==",
+          "hint": "Think about objects or actions that share a trait",
+          "words": [
+            "QkVFUg==",
+            "QlVCQkxFIEJBVEg=",
+            "V0hJVEVDQVA=",
+            "Q0FQUFVDQ0lOTw=="
+          ]
+        },
+        {
+          "color": "purple",
+          "name": "S0lORFMgT0YgR09HR0xFUw==",
+          "hint": "Think about different goggles",
+          "words": [
+            "U0FGRVRZ",
+            "U1dJTU1JTkc=",
+            "U0tJ",
+            "TklHSFQgVklTSU9O"
+          ]
+        }
+      ]
+    },
     {
       "id": 1280,
       "printDate": "2026-12-12",
