@@ -1,6 +1,18 @@
 {
-  "lastUpdated": "2026-12-12T23:21:07.816Z",
+  "lastUpdated": "2026-12-13T23:06:57.775Z",
   "puzzles": [
+    {
+      "id": 2931,
+      "printDate": "2026-12-13",
+      "status": "published",
+      "sides": [
+        "ETB",
+        "ILM",
+        "RVP",
+        "CAU"
+      ],
+      "solution": "WyJNVUxUSVZBUklBQkxFIiwiRVBJQyJd"
+    },
     {
       "id": 2930,
       "printDate": "2026-12-12",
