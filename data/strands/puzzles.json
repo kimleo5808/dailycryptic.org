@@ -1,6 +1,24 @@
 {
-  "lastUpdated": "2026-12-12T21:00:42.733Z",
+  "lastUpdated": "2026-12-13T20:19:25.091Z",
   "puzzles": [
+    {
+      "id": 1223,
+      "printDate": "2026-12-13",
+      "status": "published",
+      "clue": "How thoughtless",
+      "hint": "Think about what all these words have in common with the theme",
+      "theme": "SSBUIFMgQSBOIE8gQiBSIEEgSSBOIEUgUg==",
+      "spangram": "SVRTQU5PQlJBSU5FUg==",
+      "spangramDirection": "horizontal",
+      "spangramLetterCount": 13,
+      "themeWords": [
+        "QU5FTU9ORQ==",
+        "QkFDVEVSSVVN",
+        "SkVMTFlGSVNI",
+        "TVVNTVk=",
+        "U05BSUw="
+      ]
+    },
     {
       "id": 1225,
       "printDate": "2026-12-12",
