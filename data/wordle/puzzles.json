@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-13T20:15:38.215Z",
+  "lastUpdated": "2026-12-14T23:13:12.783Z",
   "puzzles": [
+    {
+      "id": 2004,
+      "printDate": "2026-12-14",
+      "status": "published",
+      "solution": "dmlzdGE=",
+      "hint1": "This word begins with a vibrating consonant.",
+      "hint2": "The word starts with V and has 2 vowels.",
+      "hint3": "V _ S _ A"
+    },
     {
       "id": 2003,
       "printDate": "2026-12-13",
