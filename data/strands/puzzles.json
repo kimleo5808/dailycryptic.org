@@ -1,6 +1,24 @@
 {
-  "lastUpdated": "2026-12-13T20:19:25.091Z",
+  "lastUpdated": "2026-12-14T23:21:01.099Z",
   "puzzles": [
+    {
+      "id": 1224,
+      "printDate": "2026-12-14",
+      "status": "published",
+      "clue": "Keep on the sunny side",
+      "hint": "Think about what all these words have in common with the theme",
+      "theme": "TCBPIE8gSyBGIE8gUiBXIEEgUiBE",
+      "spangram": "TE9PS0ZPUldBUkQ=",
+      "spangramDirection": "vertical",
+      "spangramLetterCount": 11,
+      "themeWords": [
+        "Q0hFRVJZ",
+        "SE9QRUZVTA==",
+        "T1BUSU1JU1RJQw==",
+        "UE9TSVRJVkU=",
+        "VVBCRUFU"
+      ]
+    },
     {
       "id": 1223,
       "printDate": "2026-12-13",
