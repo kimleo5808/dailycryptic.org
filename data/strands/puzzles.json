@@ -1,6 +1,24 @@
 {
-  "lastUpdated": "2026-12-14T23:21:01.099Z",
+  "lastUpdated": "2026-12-16T01:30:30.614Z",
   "puzzles": [
+    {
+      "id": 1226,
+      "printDate": "2026-12-16",
+      "status": "published",
+      "clue": "Door-to-door delivery",
+      "hint": "Think about what all these words have in common with the theme",
+      "theme": "TSBBIEkgTCBDIEEgUiBSIEkgRSBS",
+      "spangram": "TUFJTENBUlJJRVI=",
+      "spangramDirection": "vertical",
+      "spangramLetterCount": 11,
+      "themeWords": [
+        "RkxZRVI=",
+        "TEVUVEVS",
+        "TUFHQVpJTkU=",
+        "UEVOTllTQVZFUg==",
+        "UE9TVENBUkQ="
+      ]
+    },
     {
       "id": 1224,
       "printDate": "2026-12-14",
