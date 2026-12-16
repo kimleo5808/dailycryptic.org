@@ -1,6 +1,18 @@
 {
-  "lastUpdated": "2026-12-16T03:11:16.128Z",
+  "lastUpdated": "2026-12-16T18:21:54.675Z",
   "puzzles": [
+    {
+      "id": 2934,
+      "printDate": "2026-12-16",
+      "status": "published",
+      "sides": [
+        "HUP",
+        "MCS",
+        "KTD",
+        "OAI"
+      ],
+      "solution": "WyJQT0RJVU0iLCJNQVRDSFNUSUNLIl0="
+    },
     {
       "id": 2933,
       "printDate": "2026-12-15",
