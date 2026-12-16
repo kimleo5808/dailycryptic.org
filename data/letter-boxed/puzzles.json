@@ -1,6 +1,18 @@
 {
-  "lastUpdated": "2026-12-15T04:01:44.209Z",
+  "lastUpdated": "2026-12-16T03:11:16.128Z",
   "puzzles": [
+    {
+      "id": 2933,
+      "printDate": "2026-12-15",
+      "status": "published",
+      "sides": [
+        "RPF",
+        "OAQ",
+        "DUZ",
+        "SNI"
+      ],
+      "solution": "WyJRVUlQUyIsIlNGT1JaQU5ETyJd"
+    },
     {
       "id": 2932,
       "printDate": "2026-12-14",
