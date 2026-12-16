@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-14T23:13:12.783Z",
+  "lastUpdated": "2026-12-16T01:28:24.427Z",
   "puzzles": [
+    {
+      "id": 2006,
+      "printDate": "2026-12-16",
+      "status": "published",
+      "solution": "bGF5dXA=",
+      "hint1": "This word starts with a liquid consonant.",
+      "hint2": "The word starts with L and has 2 vowels.",
+      "hint3": "L _ Y _ P"
+    },
     {
       "id": 2004,
       "printDate": "2026-12-14",
