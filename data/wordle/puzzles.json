@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-16T01:28:24.427Z",
+  "lastUpdated": "2026-12-17T11:52:15.923Z",
   "puzzles": [
+    {
+      "id": 2007,
+      "printDate": "2026-12-17",
+      "status": "published",
+      "solution": "dnJvb20=",
+      "hint1": "This word contains a double letter.",
+      "hint2": "The word starts with V and has 2 vowels.",
+      "hint3": "V _ O _ M"
+    },
     {
       "id": 2006,
       "printDate": "2026-12-16",
