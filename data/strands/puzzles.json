@@ -1,6 +1,24 @@
 {
-  "lastUpdated": "2026-12-16T01:30:30.614Z",
+  "lastUpdated": "2026-12-17T11:53:44.813Z",
   "puzzles": [
+    {
+      "id": 1227,
+      "printDate": "2026-12-17",
+      "status": "published",
+      "clue": "What a breeze!",
+      "hint": "Think about what all these words have in common with the theme",
+      "theme": "RSBBIFMgWSBEIE8gRSBTIEkgVA==",
+      "spangram": "RUFTWURPRVNJVA==",
+      "spangramDirection": "horizontal",
+      "spangramLetterCount": 10,
+      "themeWords": [
+        "Q0xFQVI=",
+        "RUZGT1JUTEVTUw==",
+        "RUxFTUVOVEFSWQ==",
+        "T0JWSU9VUw==",
+        "U0lNUExF"
+      ]
+    },
     {
       "id": 1226,
       "printDate": "2026-12-16",
