@@ -1,6 +1,57 @@
 {
-  "lastUpdated": "2026-12-16T01:25:37.655Z",
+  "lastUpdated": "2026-12-17T11:49:04.378Z",
   "puzzles": [
+    {
+      "id": 1285,
+      "printDate": "2026-12-17",
+      "status": "published",
+      "groups": [
+        {
+          "color": "yellow",
+          "name": "RkFJTCBUTyBJTkNMVURF",
+          "hint": "These words all belong to the same category",
+          "words": [
+            "T1ZFUkxPT0s=",
+            "TUlTUw==",
+            "U0tJUA==",
+            "T01JVA=="
+          ]
+        },
+        {
+          "color": "green",
+          "name": "VEhJTkdTIFRIQVQgTUFLRSBBIENMQUNLSU5HIFNPVU5E",
+          "hint": "Think about objects or actions that share a trait",
+          "words": [
+            "S05JVFRJTkcgTkVFRExFUw==",
+            "VFlQRVdSSVRFUg==",
+            "TUFISk9ORyBUSUxFUw==",
+            "VEFQIFNIT0VT"
+          ]
+        },
+        {
+          "color": "blue",
+          "name": "VEhJTkdTIFlPVSBTQVkgV0hFTiBZT1UgRE8gVEhFIFNBTUUgVEhJTkcgQVMgU09NRU9ORSBFTFNF",
+          "hint": "Think about objects or actions that share a trait",
+          "words": [
+            "SklOWA==",
+            "VFdJTlM=",
+            "R1JFQVQgTUlORFM=",
+            "U0FNRQ=="
+          ]
+        },
+        {
+          "color": "purple",
+          "name": "RU5ESU5HIElOIExJUVVPUlM=",
+          "hint": "Pay attention to the letters in each word",
+          "words": [
+            "SE9QU0NPVENI",
+            "UkVEUlVN",
+            "VklSR0lO",
+            "RlJZRQ=="
+          ]
+        }
+      ]
+    },
     {
       "id": 1284,
       "printDate": "2026-12-16",
