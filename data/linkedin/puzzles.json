@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T18:56:25.963Z",
+  "lastUpdated": "2026-12-18T14:58:09.285Z",
   "days": [
     {
       "date": "2026-08-12",
@@ -2411,6 +2411,28 @@
           "RmluZCBhIHJvdyBhbHJlYWR5IGhvbGRpbmcgdHdvIG9mIHRoZSBzYW1lIHN5bWJvbCBpbiBhIHJvdy4=",
           "RWFjaCByb3cgYW5kIGNvbHVtbiBuZWVkcyBhbiBlcXVhbCBjb3VudCBvZiBzdW5zIGFuZCBtb29ucy4=",
           "VGhlID0gYW5kIMOXIHNpZ25zIHNldHRsZSB0aGUgbGFzdCBzdHViYm9ybiBwYWlyLg=="
+        ]
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "tango": {
+        "solution": "WyJNU01TTVMiLCJTU01NU00iLCJTTVNNTVMiLCJNTVNTTVMiLCJNU01TU00iLCJTTVNNU00iXQ==",
+        "hints": [
+          "RmluZCBhIHJvdyBhbHJlYWR5IGhvbGRpbmcgdHdvIG9mIHRoZSBzYW1lIHN5bWJvbCBpbiBhIHJvdy4=",
+          "RWFjaCByb3cgYW5kIGNvbHVtbiBuZWVkcyBhbiBlcXVhbCBjb3VudCBvZiBzdW5zIGFuZCBtb29ucy4=",
+          "VGhlID0gYW5kIMOXIHNpZ25zIHNldHRsZSB0aGUgbGFzdCBzdHViYm9ybiBwYWlyLg=="
+        ]
+      },
+      "crossclimb": {
+        "rungs": "W3siY2x1ZSI6IlJvdyAyIChUaWUgdXAsIG9yIGEgZGlmZmljdWx0IHNpdHVhdGlvbikiLCJhbnN3ZXIiOiJCSU5EIn0seyJjbHVlIjoiUm93IDMgKE9uZSBtaWdodCBpbmNsdWRlIGEgZ3VpdGFyaXN0LCBiYXNzaXN0IGFuZCBkcnVtbWVyKSIsImFuc3dlciI6IkJBTkQifSx7ImNsdWUiOiJSb3cgNCAoSG91cmdsYXNzJ3MgY29udGVudHMpIiwiYW5zd2VyIjoiU0FORCJ9LHsiY2x1ZSI6IlJvdyA1IChPZiBzb3VuZCBtaW5kKSIsImFuc3dlciI6IlNBTkUifV0=",
+        "order": "WyJCSU5EIiwiQkFORCIsIlNBTkQiLCJTQU5FIl0=",
+        "top": "QklSRA==",
+        "bottom": "R0FNRQ==",
+        "hints": [
+          "U29sdmUgdGhlIGVhc2llc3QgY2x1ZSBmaXJzdCBhbmQgbGV0IHRoZSBsZXR0ZXJzIHNwcmVhZC4=",
+          "TmVpZ2hib3VyaW5nIHJ1bmdzIGRpZmZlciBieSBleGFjdGx5IG9uZSBsZXR0ZXIu",
+          "VGhlIHRvcCBhbmQgYm90dG9tIHdvcmRzIGZvcm0gYSBzaW5nbGUgcGhyYXNlIHRvZ2V0aGVyLg=="
         ]
       }
     }
