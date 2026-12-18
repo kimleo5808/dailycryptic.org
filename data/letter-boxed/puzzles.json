@@ -1,6 +1,18 @@
 {
-  "lastUpdated": "2026-12-17T14:36:48.176Z",
+  "lastUpdated": "2026-12-18T14:22:48.377Z",
   "puzzles": [
+    {
+      "id": 2936,
+      "printDate": "2026-12-18",
+      "status": "published",
+      "sides": [
+        "SYG",
+        "EIO",
+        "RFN",
+        "LVU"
+      ],
+      "solution": "WyJWRVJTSUZZIiwiWU9VTkdMSU5HIl0="
+    },
     {
       "id": 2935,
       "printDate": "2026-12-17",
