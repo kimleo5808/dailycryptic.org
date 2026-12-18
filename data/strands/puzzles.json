@@ -1,6 +1,25 @@
 {
-  "lastUpdated": "2026-12-17T11:53:44.813Z",
+  "lastUpdated": "2026-12-18T11:36:16.461Z",
   "puzzles": [
+    {
+      "id": 1228,
+      "printDate": "2026-12-18",
+      "status": "published",
+      "clue": "Best. News. Ever.",
+      "hint": "Think about what all these words have in common with the theme",
+      "theme": "SCBBIEwgTCBFIEwgVSBKIEEgSCBDIEggTyBSIFUgUw==",
+      "spangram": "SEFMTEVMVUpBSENIT1JVUw==",
+      "spangramDirection": "vertical",
+      "spangramLetterCount": 16,
+      "themeWords": [
+        "QlJBVk8=",
+        "SFVaWkFI",
+        "V09PSE9P",
+        "V09XWkE=",
+        "WUFIT08=",
+        "Wk9XSUU="
+      ]
+    },
     {
       "id": 1227,
       "printDate": "2026-12-17",
