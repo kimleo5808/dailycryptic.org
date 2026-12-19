@@ -1,6 +1,18 @@
 {
-  "lastUpdated": "2026-12-18T14:22:48.377Z",
+  "lastUpdated": "2026-12-19T13:34:28.505Z",
   "puzzles": [
+    {
+      "id": 2937,
+      "printDate": "2026-12-19",
+      "status": "published",
+      "sides": [
+        "QTO",
+        "NEJ",
+        "IBY",
+        "ALU"
+      ],
+      "solution": "WyJKT0lOQUJMRSIsIkVRVUlUWSJd"
+    },
     {
       "id": 2936,
       "printDate": "2026-12-18",
