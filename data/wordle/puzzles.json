@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-18T11:33:25.083Z",
+  "lastUpdated": "2026-12-19T10:57:19.037Z",
   "puzzles": [
+    {
+      "id": 2009,
+      "printDate": "2026-12-19",
+      "status": "published",
+      "solution": "c3R1Y2s=",
+      "hint1": "This word has a sharp ending sound.",
+      "hint2": "The word starts with S and has 1 vowel.",
+      "hint3": "S _ U _ K"
+    },
     {
       "id": 2008,
       "printDate": "2026-12-18",
