@@ -1,6 +1,24 @@
 {
-  "lastUpdated": "2026-12-18T11:36:16.461Z",
+  "lastUpdated": "2026-12-19T10:58:41.946Z",
   "puzzles": [
+    {
+      "id": 1235,
+      "printDate": "2026-12-19",
+      "status": "published",
+      "clue": "\"These are a few of my ...\"",
+      "hint": "Think about what all these words have in common with the theme",
+      "theme": "RiBBIFYgTyBSIEkgVCBFIFQgSCBJIE4gRyBT",
+      "spangram": "RkFWT1JJVEVUSElOR1M=",
+      "spangramDirection": "horizontal",
+      "spangramLetterCount": 14,
+      "themeWords": [
+        "R0VFU0U=",
+        "S0VUVExFUw==",
+        "TUlUVEVOUw==",
+        "UE9OSUVT",
+        "U0NITklUWkVM"
+      ]
+    },
     {
       "id": 1228,
       "printDate": "2026-12-18",
