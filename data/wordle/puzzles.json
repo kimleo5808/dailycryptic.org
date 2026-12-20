@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-19T10:57:19.037Z",
+  "lastUpdated": "2026-12-20T11:03:31.178Z",
   "puzzles": [
+    {
+      "id": 2010,
+      "printDate": "2026-12-20",
+      "status": "published",
+      "solution": "bmV4dXM=",
+      "hint1": "This word starts with a nasal consonant.",
+      "hint2": "The word starts with N and has 2 vowels.",
+      "hint3": "N _ X _ S"
+    },
     {
       "id": 2009,
       "printDate": "2026-12-19",
