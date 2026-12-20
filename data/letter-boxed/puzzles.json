@@ -1,6 +1,18 @@
 {
-  "lastUpdated": "2026-12-19T13:34:28.505Z",
+  "lastUpdated": "2026-12-20T13:46:00.393Z",
   "puzzles": [
+    {
+      "id": 2938,
+      "printDate": "2026-12-20",
+      "status": "published",
+      "sides": [
+        "LOY",
+        "AIC",
+        "PFJ",
+        "HRT"
+      ],
+      "solution": "WyJGQUpJVEEiLCJBUE9DUllQSEFMIl0="
+    },
     {
       "id": 2937,
       "printDate": "2026-12-19",
