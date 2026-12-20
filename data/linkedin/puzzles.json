@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T18:16:18.706Z",
+  "lastUpdated": "2026-12-20T14:26:47.422Z",
   "days": [
     {
       "date": "2026-08-12",
@@ -2460,6 +2460,37 @@
         "order": "WyJCRVNUIiwiQlVTVCIsIkJVU0giLCJCQVNIIiwiQ0FTSCJd",
         "top": "VEVTVA==",
         "bottom": "Q0FTRQ==",
+        "hints": [
+          "U29sdmUgdGhlIGVhc2llc3QgY2x1ZSBmaXJzdCBhbmQgbGV0IHRoZSBsZXR0ZXJzIHNwcmVhZC4=",
+          "TmVpZ2hib3VyaW5nIHJ1bmdzIGRpZmZlciBieSBleGFjdGx5IG9uZSBsZXR0ZXIu",
+          "VGhlIHRvcCBhbmQgYm90dG9tIHdvcmRzIGZvcm0gYSBzaW5nbGUgcGhyYXNlIHRvZ2V0aGVyLg=="
+        ]
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "queens": {
+        "size": 8,
+        "solution": "W3sicm93IjoxLCJjb2wiOjEsImNvbG9yIjoiYW1iZXIifSx7InJvdyI6MiwiY29sIjozLCJjb2xvciI6ImFtYmVyIn0seyJyb3ciOjMsImNvbCI6NiwiY29sb3IiOiJhbWJlciJ9LHsicm93Ijo0LCJjb2wiOjgsImNvbG9yIjoiYW1iZXIifSx7InJvdyI6NSwiY29sIjo0LCJjb2xvciI6ImFtYmVyIn0seyJyb3ciOjYsImNvbCI6NywiY29sb3IiOiJhbWJlciJ9LHsicm93Ijo3LCJjb2wiOjUsImNvbG9yIjoiYW1iZXIifSx7InJvdyI6OCwiY29sIjoyLCJjb2xvciI6ImFtYmVyIn1d",
+        "hints": [
+          "U3RhcnQgd2l0aCB0aGUgc21hbGxlc3QgY29sb3VyIHJlZ2lvbiDigJQgaXQgZm9yY2VzIGEgY3Jvd24gZmFzdGVzdC4=",
+          "UmVtZW1iZXIgY3Jvd25zIG1heSBuZXZlciB0b3VjaCwgbm90IGV2ZW4gZGlhZ29uYWxseS4=",
+          "T25lIHJvdyBzdGlsbCBoYXMgb25seSBhIHNpbmdsZSBzcXVhcmUgbGVmdCBvcGVuLg=="
+        ]
+      },
+      "tango": {
+        "solution": "WyJTU01NU00iLCJTTU1TU00iLCJNTVNTTVMiLCJTU01NU00iLCJNU1NNTVMiLCJNTVNTTVMiXQ==",
+        "hints": [
+          "RmluZCBhIHJvdyBhbHJlYWR5IGhvbGRpbmcgdHdvIG9mIHRoZSBzYW1lIHN5bWJvbCBpbiBhIHJvdy4=",
+          "RWFjaCByb3cgYW5kIGNvbHVtbiBuZWVkcyBhbiBlcXVhbCBjb3VudCBvZiBzdW5zIGFuZCBtb29ucy4=",
+          "VGhlID0gYW5kIMOXIHNpZ25zIHNldHRsZSB0aGUgbGFzdCBzdHViYm9ybiBwYWlyLg=="
+        ]
+      },
+      "crossclimb": {
+        "rungs": "W3siY2x1ZSI6Ik1pZGRsZSB3b3JkIDEiLCJhbnN3ZXIiOiJIQU5EWSJ9LHsiY2x1ZSI6Ik1pZGRsZSB3b3JkIDIiLCJhbnN3ZXIiOiJIQU5LWSJ9LHsiY2x1ZSI6Ik1pZGRsZSB3b3JkIDMiLCJhbnN3ZXIiOiJIQU5LUyJ9LHsiY2x1ZSI6Ik1pZGRsZSB3b3JkIDQiLCJhbnN3ZXIiOiJCQU5LUyJ9LHsiY2x1ZSI6Ik1pZGRsZSB3b3JkIDUiLCJhbnN3ZXIiOiJCQU5FUyJ9XQ==",
+        "order": "WyJIQU5EWSIsIkhBTktZIiwiSEFOS1MiLCJCQU5LUyIsIkJBTkVTIl0=",
+        "top": "Q0FORFk=",
+        "bottom": "Q0FORVM=",
         "hints": [
           "U29sdmUgdGhlIGVhc2llc3QgY2x1ZSBmaXJzdCBhbmQgbGV0IHRoZSBsZXR0ZXJzIHNwcmVhZC4=",
           "TmVpZ2hib3VyaW5nIHJ1bmdzIGRpZmZlciBieSBleGFjdGx5IG9uZSBsZXR0ZXIu",
