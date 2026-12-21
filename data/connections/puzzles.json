@@ -1,6 +1,57 @@
 {
-  "lastUpdated": "2026-12-20T10:58:48.976Z",
+  "lastUpdated": "2026-12-21T13:22:05.899Z",
   "puzzles": [
+    {
+      "id": 1289,
+      "printDate": "2026-12-21",
+      "status": "published",
+      "groups": [
+        {
+          "color": "yellow",
+          "name": "SU5GT1JNQUwgV09SRFMgRk9SIEZPT0Q=",
+          "hint": "Look for what these four words have in common",
+          "words": [
+            "R1JVQg==",
+            "Q0hPVw==",
+            "Tk9TSA==",
+            "RUFUUw=="
+          ]
+        },
+        {
+          "color": "green",
+          "name": "UEFSVFMgT0YgQSBWSU9MSU4=",
+          "hint": "Think about parts that make up a whole",
+          "words": [
+            "QlJJREdF",
+            "TkVDSw==",
+            "U1RSSU5HUw==",
+            "UEVHUw=="
+          ]
+        },
+        {
+          "color": "blue",
+          "name": "R1lNTkFTVElDUyBKVU1QUw==",
+          "hint": "These words all belong to the same category",
+          "words": [
+            "U1RSQURETEU=",
+            "UElLRQ==",
+            "U1BMSVQ=",
+            "VFVDSw=="
+          ]
+        },
+        {
+          "color": "purple",
+          "name": "QU5JTUFMUyBUSEFUIENBTiBQUkVDRURFIFRIRSBXT1JEICJIT0xFIg==",
+          "hint": "These words all belong to the same category",
+          "words": [
+            "UkFCQklU",
+            "V09STQ==",
+            "Rk9Y",
+            "UElHRU9O"
+          ]
+        }
+      ]
+    },
     {
       "id": 1288,
       "printDate": "2026-12-20",
