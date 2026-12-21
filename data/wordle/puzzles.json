@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-20T11:03:31.178Z",
+  "lastUpdated": "2026-12-21T13:27:06.977Z",
   "puzzles": [
+    {
+      "id": 2011,
+      "printDate": "2026-12-21",
+      "status": "published",
+      "solution": "Zmx1c2g=",
+      "hint1": "This word ends with a hushing sound.",
+      "hint2": "The word starts with F and has 1 vowel.",
+      "hint3": "F _ U _ H"
+    },
     {
       "id": 2010,
       "printDate": "2026-12-20",
