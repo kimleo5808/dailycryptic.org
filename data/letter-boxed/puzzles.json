@@ -1,6 +1,18 @@
 {
-  "lastUpdated": "2026-12-21T17:12:08.950Z",
+  "lastUpdated": "2026-12-22T15:17:19.308Z",
   "puzzles": [
+    {
+      "id": 2940,
+      "printDate": "2026-12-22",
+      "status": "published",
+      "sides": [
+        "ILT",
+        "AUP",
+        "KRE",
+        "WNG"
+      ],
+      "solution": "WyJUV0lOS0lFIiwiRUFSUExVRyJd"
+    },
     {
       "id": 2939,
       "printDate": "2026-12-21",
