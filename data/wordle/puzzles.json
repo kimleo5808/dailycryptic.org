@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-22T12:55:56.835Z",
+  "lastUpdated": "2026-12-23T12:37:13.185Z",
   "puzzles": [
+    {
+      "id": 2013,
+      "printDate": "2026-12-23",
+      "status": "published",
+      "solution": "aGVkZ2U=",
+      "hint1": "This word begins with an aspirated sound.",
+      "hint2": "The word starts with H and has 2 vowels.",
+      "hint3": "H _ D _ E"
+    },
     {
       "id": 2012,
       "printDate": "2026-12-22",
