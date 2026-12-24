@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-23T12:37:13.185Z",
+  "lastUpdated": "2026-12-24T12:44:36.957Z",
   "puzzles": [
+    {
+      "id": 2014,
+      "printDate": "2026-12-24",
+      "status": "published",
+      "solution": "YWJvZGU=",
+      "hint1": "This word is vowel-heavy — think about open, flowing sounds.",
+      "hint2": "The word starts with A and has 3 vowels.",
+      "hint3": "A _ O _ E"
+    },
     {
       "id": 2013,
       "printDate": "2026-12-23",
