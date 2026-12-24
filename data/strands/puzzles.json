@@ -1,6 +1,24 @@
 {
-  "lastUpdated": "2026-12-23T12:39:31.727Z",
+  "lastUpdated": "2026-12-24T12:46:13.402Z",
   "puzzles": [
+    {
+      "id": 1232,
+      "printDate": "2026-12-24",
+      "status": "published",
+      "clue": "Let's get this straight",
+      "hint": "Think about what all these words have in common with the theme",
+      "theme": "RCBVIEMgSyBTIEkgTiBBIFIgTyBX",
+      "spangram": "RFVDS1NJTkFST1c=",
+      "spangramDirection": "horizontal",
+      "spangramLetterCount": 11,
+      "themeWords": [
+        "TUVUSE9ESUNBTA==",
+        "TkVBVA==",
+        "T1JHQU5JWkVE",
+        "U1lTVEVNQVRJQw==",
+        "VElEWQ=="
+      ]
+    },
     {
       "id": 1234,
       "printDate": "2026-12-23",
