@@ -1,6 +1,18 @@
 {
-  "lastUpdated": "2026-12-24T15:06:10.647Z",
+  "lastUpdated": "2026-12-25T15:10:54.272Z",
   "puzzles": [
+    {
+      "id": 2942,
+      "printDate": "2026-12-25",
+      "status": "published",
+      "sides": [
+        "CIO",
+        "RAT",
+        "ZDQ",
+        "PEU"
+      ],
+      "solution": "WyJQUk9UT1pPQSIsIkFDUVVJUkVEIl0="
+    },
     {
       "id": 2943,
       "printDate": "2026-12-24",
