@@ -1,6 +1,62 @@
 {
-  "lastUpdated": "2026-12-24T14:59:26.569Z",
+  "lastUpdated": "2026-12-25T14:59:23.990Z",
   "puzzles": [
+    {
+      "id": 28090,
+      "printDate": "2026-12-25",
+      "status": "published",
+      "centerLetter": "l",
+      "outerLetters": [
+        "a",
+        "c",
+        "r",
+        "t",
+        "u",
+        "y"
+      ],
+      "answers": [
+        "Y3VsdHVyYWxseQ==",
+        "YWNjcnVhbA==",
+        "YWN0dWFs",
+        "YWN0dWFsbHk=",
+        "YWxsYXk=",
+        "YWxseQ==",
+        "YWx0YXI=",
+        "YXVyYWw=",
+        "YXVyYWxseQ==",
+        "Y2FsbA==",
+        "Y2FsbGE=",
+        "Y2FycnlhbGw=",
+        "Y2F0Y2FsbA==",
+        "Y2F1bA==",
+        "Y2xheQ==",
+        "Y3VsbA==",
+        "Y3VsdA==",
+        "Y3VsdHVyYWw=",
+        "Y3VybA==",
+        "Y3VybHk=",
+        "Y3VydGx5",
+        "bGFjeQ==",
+        "bHVhdQ==",
+        "bHVsbA==",
+        "bHVsdQ==",
+        "cmFsbHk=",
+        "cmF0dGx5",
+        "cnVyYWw=",
+        "cnVyYWxseQ==",
+        "dGFjdHVhbA==",
+        "dGFsYw==",
+        "dGFsbA==",
+        "dGFsbHk=",
+        "dGFydGx5",
+        "dGF1dGx5",
+        "dHJ1bHk=",
+        "dWx0cmE="
+      ],
+      "pangrams": [
+        "Y3VsdHVyYWxseQ=="
+      ]
+    },
     {
       "id": 27877,
       "printDate": "2026-12-24",
