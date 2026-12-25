@@ -1,6 +1,57 @@
 {
-  "lastUpdated": "2026-12-24T12:40:41.017Z",
+  "lastUpdated": "2026-12-25T12:27:19.361Z",
   "puzzles": [
+    {
+      "id": 1293,
+      "printDate": "2026-12-25",
+      "status": "published",
+      "groups": [
+        {
+          "color": "yellow",
+          "name": "RkFNT1VTTFkgVU5JUVVFIFRISU5HUw==",
+          "hint": "Look for what these four words have in common",
+          "words": [
+            "4p2E77iP",
+            "RklOR0VSUFJJTlQ=",
+            "WkVCUkEgU1RSSVBFUw==",
+            "RE5B"
+          ]
+        },
+        {
+          "color": "green",
+          "name": "RkVFTCBBIFNUUk9ORyBERVNJUkUgKEZPUik=",
+          "hint": "Look for what these four words have in common",
+          "words": [
+            "8J+Msg==",
+            "TE9ORw==",
+            "WUVBUk4=",
+            "QUNIRQ=="
+          ]
+        },
+        {
+          "color": "blue",
+          "name": "V09SRFMgSU4gVkVSQiBURU5TRSBOQU1FUw==",
+          "hint": "Look for what these four words have in common",
+          "words": [
+            "8J+OgQ==",
+            "UEVSRkVDVA==",
+            "RlVUVVJF",
+            "UEFTVA=="
+          ]
+        },
+        {
+          "color": "purple",
+          "name": "RklSU1QgV09SRFMgSU4gVS5TLiBTVEFURSBDQVBJVEFMIE5BTUVT",
+          "hint": "Look for what these four words have in common",
+          "words": [
+            "8J+OhfCfj7s=",
+            "TElUVExF",
+            "U0FJTlQ=",
+            "QkFUT04="
+          ]
+        }
+      ]
+    },
     {
       "id": 1292,
       "printDate": "2026-12-24",
