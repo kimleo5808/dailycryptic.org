@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-25T12:32:43.775Z",
+  "lastUpdated": "2026-12-26T11:54:00.447Z",
   "puzzles": [
+    {
+      "id": 2016,
+      "printDate": "2026-12-26",
+      "status": "published",
+      "solution": "cmVhY3Q=",
+      "hint1": "This word begins with a rolling sound.",
+      "hint2": "The word starts with R and has 2 vowels.",
+      "hint3": "R _ A _ T"
+    },
     {
       "id": 2015,
       "printDate": "2026-12-25",
