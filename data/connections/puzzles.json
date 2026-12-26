@@ -1,6 +1,57 @@
 {
-  "lastUpdated": "2026-12-25T12:27:19.361Z",
+  "lastUpdated": "2026-12-26T11:49:15.831Z",
   "puzzles": [
+    {
+      "id": 1294,
+      "printDate": "2026-12-26",
+      "status": "published",
+      "groups": [
+        {
+          "color": "yellow",
+          "name": "TkVHQVRJVkUgUFJFRklYRVM=",
+          "hint": "Look for what these four words have in common",
+          "words": [
+            "Tk9O",
+            "RElT",
+            "VU4=",
+            "QU5USQ=="
+          ]
+        },
+        {
+          "color": "green",
+          "name": "TU9WRSBVUCBBTkQgRE9XTg==",
+          "hint": "Look for what these four words have in common",
+          "words": [
+            "Qk9C",
+            "Tk9E",
+            "Qk9Q",
+            "Qk9VTkNF"
+          ]
+        },
+        {
+          "color": "blue",
+          "name": "S0lORFMgT0YgSkVBTlM=",
+          "hint": "Think about different jeans",
+          "words": [
+            "TU9N",
+            "QkxVRQ==",
+            "U0tJTk5Z",
+            "Qk9ZRlJJRU5E"
+          ]
+        },
+        {
+          "color": "purple",
+          "name": "VU5JVCBPRiBBIFBPVEFUTy1CQVNFRCBTTkFDSw==",
+          "hint": "Look for what these four words have in common",
+          "words": [
+            "RlJZ",
+            "VE9U",
+            "U0tJTg==",
+            "Q0hJUA=="
+          ]
+        }
+      ]
+    },
     {
       "id": 1293,
       "printDate": "2026-12-25",
