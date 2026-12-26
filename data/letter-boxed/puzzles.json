@@ -1,6 +1,18 @@
 {
-  "lastUpdated": "2026-12-25T15:10:54.272Z",
+  "lastUpdated": "2026-12-26T14:26:34.349Z",
   "puzzles": [
+    {
+      "id": 2944,
+      "printDate": "2026-12-26",
+      "status": "published",
+      "sides": [
+        "CIB",
+        "DSO",
+        "VRL",
+        "AUT"
+      ],
+      "solution": "WyJDQVJESU9WQVNDVUxBUiIsIlJPQk9UIl0="
+    },
     {
       "id": 2942,
       "printDate": "2026-12-25",
