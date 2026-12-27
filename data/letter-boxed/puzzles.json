@@ -1,6 +1,18 @@
 {
-  "lastUpdated": "2026-12-26T14:26:34.349Z",
+  "lastUpdated": "2026-12-27T14:47:24.372Z",
   "puzzles": [
+    {
+      "id": 2945,
+      "printDate": "2026-12-27",
+      "status": "published",
+      "sides": [
+        "AEI",
+        "CDF",
+        "GLK",
+        "NHB"
+      ],
+      "solution": "WyJCQUNLSEFORCIsIkRFRklMSU5HIl0="
+    },
     {
       "id": 2944,
       "printDate": "2026-12-26",
