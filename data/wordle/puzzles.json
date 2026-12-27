@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-26T11:54:00.447Z",
+  "lastUpdated": "2026-12-27T11:59:23.232Z",
   "puzzles": [
+    {
+      "id": 2017,
+      "printDate": "2026-12-27",
+      "status": "published",
+      "solution": "Z3VpbHQ=",
+      "hint1": "This word starts with a letter that can be hard or soft.",
+      "hint2": "The word starts with G and has 2 vowels.",
+      "hint3": "G _ I _ T"
+    },
     {
       "id": 2016,
       "printDate": "2026-12-26",
