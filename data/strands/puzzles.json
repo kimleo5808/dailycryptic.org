@@ -1,6 +1,25 @@
 {
-  "lastUpdated": "2026-12-26T11:54:43.740Z",
+  "lastUpdated": "2026-12-27T12:03:29.094Z",
   "puzzles": [
+    {
+      "id": 1239,
+      "printDate": "2026-12-27",
+      "status": "published",
+      "clue": "Going electric",
+      "hint": "Think about what all these words have in common with the theme",
+      "theme": "RyBVIEkgVCBBIFIgQSBDIEMgRSBTIFMgTyBSIFk=",
+      "spangram": "R1VJVEFSQUNDRVNTT1JZ",
+      "spangramDirection": "vertical",
+      "spangramLetterCount": 15,
+      "themeWords": [
+        "QU1QTElGSUVS",
+        "Q0FCTEU=",
+        "UElDSw==",
+        "U1RBTkQ=",
+        "U1RSQVA=",
+        "VFVORVI="
+      ]
+    },
     {
       "id": 1238,
       "printDate": "2026-12-26",
