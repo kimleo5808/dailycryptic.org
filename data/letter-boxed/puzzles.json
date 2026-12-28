@@ -1,6 +1,18 @@
 {
-  "lastUpdated": "2026-12-27T14:47:24.372Z",
+  "lastUpdated": "2026-12-28T18:10:19.038Z",
   "puzzles": [
+    {
+      "id": 2946,
+      "printDate": "2026-12-28",
+      "status": "published",
+      "sides": [
+        "NOE",
+        "APL",
+        "MHT",
+        "ZUR"
+      ],
+      "solution": "WyJNT1JQSCIsIkhBWkVMTlVUIl0="
+    },
     {
       "id": 2945,
       "printDate": "2026-12-27",
