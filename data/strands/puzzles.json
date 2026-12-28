@@ -1,6 +1,26 @@
 {
-  "lastUpdated": "2026-12-27T12:03:29.094Z",
+  "lastUpdated": "2026-12-28T14:48:41.144Z",
   "puzzles": [
+    {
+      "id": 1241,
+      "printDate": "2026-12-28",
+      "status": "published",
+      "clue": "Capricorny",
+      "hint": "The theme connects quite a few words — think broadly about the category",
+      "theme": "VCBIIEUgRyBPIEEgVA==",
+      "spangram": "VEhFR09BVA==",
+      "spangramDirection": "horizontal",
+      "spangramLetterCount": 7,
+      "themeWords": [
+        "QkVBUkQ=",
+        "SE9PVkVT",
+        "SE9STlM=",
+        "TVVaWkxF",
+        "VURERVI=",
+        "V0FUVExFUw==",
+        "V0lUSEVSUw=="
+      ]
+    },
     {
       "id": 1239,
       "printDate": "2026-12-27",
