@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T18:48:11.049Z",
+  "lastUpdated": "2026-12-28T18:56:48.405Z",
   "days": [
     {
       "date": "2026-08-12",
@@ -2666,6 +2666,17 @@
       "date": "2026-12-27",
       "tango": {
         "solution": "WyJTTVNNTVMiLCJNTVNNU1MiLCJNU01TU00iLCJTTU1TTVMiLCJNU1NNU00iLCJTU01TTU0iXQ==",
+        "hints": [
+          "RmluZCBhIHJvdyBhbHJlYWR5IGhvbGRpbmcgdHdvIG9mIHRoZSBzYW1lIHN5bWJvbCBpbiBhIHJvdy4=",
+          "RWFjaCByb3cgYW5kIGNvbHVtbiBuZWVkcyBhbiBlcXVhbCBjb3VudCBvZiBzdW5zIGFuZCBtb29ucy4=",
+          "VGhlID0gYW5kIMOXIHNpZ25zIHNldHRsZSB0aGUgbGFzdCBzdHViYm9ybiBwYWlyLg=="
+        ]
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "tango": {
+        "solution": "WyJNU01NU1MiLCJTTVNTTU0iLCJNU1NNU00iLCJNU01NU1MiLCJTTVNTTU0iLCJTTU1TTVMiXQ==",
         "hints": [
           "RmluZCBhIHJvdyBhbHJlYWR5IGhvbGRpbmcgdHdvIG9mIHRoZSBzYW1lIHN5bWJvbCBpbiBhIHJvdy4=",
           "RWFjaCByb3cgYW5kIGNvbHVtbiBuZWVkcyBhbiBlcXVhbCBjb3VudCBvZiBzdW5zIGFuZCBtb29ucy4=",
