@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-27T11:59:23.232Z",
+  "lastUpdated": "2026-12-28T14:44:55.628Z",
   "puzzles": [
+    {
+      "id": 2018,
+      "printDate": "2026-12-28",
+      "status": "published",
+      "solution": "c2xlZXQ=",
+      "hint1": "This word contains a double letter.",
+      "hint2": "The word starts with S and has 2 vowels.",
+      "hint3": "S _ E _ T"
+    },
     {
       "id": 2017,
       "printDate": "2026-12-27",
