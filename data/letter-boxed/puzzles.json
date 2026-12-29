@@ -1,6 +1,18 @@
 {
-  "lastUpdated": "2026-12-28T18:10:19.038Z",
+  "lastUpdated": "2026-12-29T15:57:05.480Z",
   "puzzles": [
+    {
+      "id": 2958,
+      "printDate": "2026-12-29",
+      "status": "published",
+      "sides": [
+        "FVR",
+        "XLA",
+        "GEI",
+        "OPT"
+      ],
+      "solution": "WyJBUEVSSVRJRiIsIkZPWEdMT1ZFIl0="
+    },
     {
       "id": 2946,
       "printDate": "2026-12-28",
