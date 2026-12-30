@@ -1,6 +1,18 @@
 {
-  "lastUpdated": "2026-12-29T15:57:05.480Z",
+  "lastUpdated": "2026-12-30T15:33:20.921Z",
   "puzzles": [
+    {
+      "id": 2954,
+      "printDate": "2026-12-30",
+      "status": "published",
+      "sides": [
+        "TOG",
+        "IBR",
+        "WNU",
+        "ALH"
+      ],
+      "solution": "WyJCQUlMT1VUIiwiVEhST1dJTkciXQ=="
+    },
     {
       "id": 2958,
       "printDate": "2026-12-29",
