@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-29T13:52:17.734Z",
+  "lastUpdated": "2026-12-30T13:04:49.685Z",
   "puzzles": [
+    {
+      "id": 2020,
+      "printDate": "2026-12-30",
+      "status": "published",
+      "solution": "dGltaWQ=",
+      "hint1": "This word begins with a sharp tap sound.",
+      "hint2": "The word starts with T and has 2 vowels.",
+      "hint3": "T _ M _ D"
+    },
     {
       "id": 2019,
       "printDate": "2026-12-29",
