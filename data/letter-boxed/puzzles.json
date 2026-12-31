@@ -1,6 +1,18 @@
 {
-  "lastUpdated": "2026-12-30T15:33:20.921Z",
+  "lastUpdated": "2026-12-31T15:43:51.897Z",
   "puzzles": [
+    {
+      "id": 2947,
+      "printDate": "2026-12-31",
+      "status": "published",
+      "sides": [
+        "SCE",
+        "KAU",
+        "QIV",
+        "JLR"
+      ],
+      "solution": "WyJRVUlDS1NJTFZFUiIsIlJBSiJd"
+    },
     {
       "id": 2954,
       "printDate": "2026-12-30",
