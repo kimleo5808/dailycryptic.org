@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-30T13:04:49.685Z",
+  "lastUpdated": "2026-12-31T13:24:48.820Z",
   "puzzles": [
+    {
+      "id": 2021,
+      "printDate": "2026-12-31",
+      "status": "published",
+      "solution": "c2hpbnk=",
+      "hint1": "This word ends with a common suffix.",
+      "hint2": "The word starts with S and has 1 vowel.",
+      "hint3": "S _ I _ Y"
+    },
     {
       "id": 2020,
       "printDate": "2026-12-30",
