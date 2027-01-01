@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-31T13:24:48.820Z",
+  "lastUpdated": "2027-01-01T13:54:09.534Z",
   "puzzles": [
+    {
+      "id": 2022,
+      "printDate": "2027-01-01",
+      "status": "published",
+      "solution": "bHlyaWM=",
+      "hint1": "This word starts with a liquid consonant.",
+      "hint2": "The word starts with L and has 1 vowel.",
+      "hint3": "L _ R _ C"
+    },
     {
       "id": 2021,
       "printDate": "2026-12-31",
