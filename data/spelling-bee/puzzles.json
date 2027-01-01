@@ -1,6 +1,41 @@
 {
-  "lastUpdated": "2026-12-31T15:35:13.175Z",
+  "lastUpdated": "2027-01-01T15:57:31.327Z",
   "puzzles": [
+    {
+      "id": 28059,
+      "printDate": "2027-01-01",
+      "status": "published",
+      "centerLetter": "x",
+      "outerLetters": [
+        "c",
+        "e",
+        "i",
+        "l",
+        "p",
+        "t"
+      ],
+      "answers": [
+        "ZXhwbGljaXQ=",
+        "ZXhjZWw=",
+        "ZXhjZXB0",
+        "ZXhjaXRl",
+        "ZXhlYw==",
+        "ZXhpbGU=",
+        "ZXhpdA==",
+        "ZXhwZWN0",
+        "ZXhwZWw=",
+        "ZXhwZWxsZWU=",
+        "cGl4ZWw=",
+        "cGl4aWU=",
+        "dGVsZXRleHQ=",
+        "dGVsZXg=",
+        "dGV4dA==",
+        "dGV4dGlsZQ=="
+      ],
+      "pangrams": [
+        "ZXhwbGljaXQ="
+      ]
+    },
     {
       "id": 27992,
       "printDate": "2026-12-31",
