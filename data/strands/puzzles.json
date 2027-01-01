@@ -1,6 +1,26 @@
 {
-  "lastUpdated": "2026-12-31T13:27:22.276Z",
+  "lastUpdated": "2027-01-01T13:56:02.841Z",
   "puzzles": [
+    {
+      "id": 1240,
+      "printDate": "2027-01-01",
+      "status": "published",
+      "clue": "Let it all out",
+      "hint": "The theme connects quite a few words — think broadly about the category",
+      "theme": "QiBJIEcgRiBFIEUgTCBJIE4gRyBT",
+      "spangram": "QklHRkVFTElOR1M=",
+      "spangramDirection": "vertical",
+      "spangramLetterCount": 11,
+      "themeWords": [
+        "QVJET1I=",
+        "QkxJU1M=",
+        "RlVSWQ==",
+        "TUlTRVJZ",
+        "UEFOSUM=",
+        "UkFQVFVSRQ==",
+        "U1BJVEU="
+      ]
+    },
     {
       "id": 1244,
       "printDate": "2026-12-31",
